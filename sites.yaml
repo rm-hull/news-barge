@@ -97,7 +97,7 @@ sites:
     slug: harrogate-town-council
     listing_urls:
       - https://harrogatetowncouncil.gov.uk/news-and-notices/
-    listing_link_pattern: /\d{4}/\d{2}/
+    listing_link_pattern: /\d{4}/\d{2}/.+
     limit: 100
     categories: [Local, Harrogate, Government]
 
