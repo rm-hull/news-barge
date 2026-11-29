@@ -1,0 +1,85 @@
+---
+title: Downing Street shelves immediate plans to strip Lord Mandelson of peerage
+source_url: https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss
+source_site: BBC News
+source_slug: bbc
+description: The move comes despite a pledge from ex-prime minister Sir Keir Starmer
+  to strip the peer of his title
+image: https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/bbc5/live/f8f7a8c0-ebee-11f1-a13d-afbe46c7013a.png
+published: '2026-11-29T00:00:00Z'
+scraped_at: '2026-11-29T17:46:07Z'
+categories:
+- UK
+- News & Politics
+- Arts & Culture
+people:
+- Jeffrey Epstein
+- Keir Starmer
+- Lord Mandelson
+- Lucy Powell
+- Pete Wishart
+- Peter Mandelson
+locations:
+- Downing Street
+- US
+- Washington
+organisations:
+- Act of Parliament
+- Commons
+- EU
+- House of Lords
+- Labour
+- No 10
+- SNP
+- Sky News
+- Sunday Times
+---
+
+![He wears tortoiseshell glasses and a navy anorak with a yellow and orange scarf. He is clean shaven and has floppy medium-length grey hair.](https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bbc5/live/f8f7a8c0-ebee-11f1-a13d-afbe46c7013a.png)
+
+Lord Mandelson was sacked as British ambassador to Washington last year
+
+**Downing Street has shelved immediate plans to strip Lord Mandelson of his peerage, despite a pledge from former prime minister Sir Keir Starmer to bring forward rapid legislation.**
+
+Lord Mandelson was sacked as US ambassador last year, following revelations about the extent of his relationship with the late convicted sex offender Jeffrey Epstein.
+
+However, his title can only be removed by an Act of Parliament, and despite MPs being told in February the government would move quickly, No 10 now wants to focus on other legislation.
+
+No 10 insists it will change the law, but has not committed to a timeframe for doing so.
+
+A spokesman said: "We are absolutely committed to removing peerages from disgraced peers - including Peter Mandelson. This Government will bring forward legislation to do so."
+
+It is understood the work to do this is continuing and seen inside government as complex and ministers would rather devote parliamentary time in the short term to measures they say will help with the cost of living.
+
+The initial plan, when Sir Keir was Prime Minister, was to legislate specifically to remove Lord Mandelson's peerage.
+
+The then Prime Minister told the Commons in February, external: "I have instructed my team to draft legislation to strip Mandelson of his title, and wider legislation to remove disgraced peers."
+
+But in the King's Speech in May – which set out the government's planned new laws for the year or so ahead, Sir Keir's government only introduced plans for a broader law.
+
+The Removal of Peerages Bill , externalwould, the then government said, "create a mechanism for removing peerages from disgraced peers, without the need to introduce bespoke legislation for every individual case."
+
+The decision to drop swift plans to pass a new law was first reported by the Sunday Times.
+
+On Sunday, Education Secretary Lucy Powell told Sky News that rules on dealing with peers who had "disgraced themselves or have broken the rules" were not "robust" enough.
+
+"We're really clear that we want to see stronger measures in the House of Lords that can deal with those who bring the House into disrepute, effectively, and who break the rules or who behave in an inappropriate way," she said.
+
+But she acknowledged that legislative time was "precious" and decisions on how that time would be used would be taken "in the round".
+
+The government is prioritising legislation including leasehold reform and the post-Brexit reset with the EU.
+
+The former Labour peer formally took up the role of British ambassador to the US in February 2025 but he was sacked in September of that year.
+
+In January 2026, he offered a personal apology to the victims of Epstein over his decision to maintain a friendship with the late paedophile after his conviction.
+
+"I was wrong to believe him following his conviction and to continue my association with him afterwards. I apologise unequivocally for doing so to the women and girls who suffered."
+
+Lord Mandelson was arrested in February on suspicion of misconduct in public office.
+
+He has repeatedly let it be known he believes he has not acted criminally, did not act for personal gain and is cooperating with the police.
+
+The SNP's Pete Wishart said: "If the Prime Minister wants to shore up his credibility, he must bring forward the long-overdue legislation without further delay and strip Mandelson of his titles now."
+
+* + Published2 days ago![He wears tortoiseshell glasses and a navy anorak with a yellow and orange scarf. He is clean shaven and has floppy medium-length grey hair.](https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/812f/live/23b5af10-e99e-11f1-b880-15b494ba858d.png)
+* ![Lord Mandelson smiles alongside Prime Minister Sir Keir Starmer in February 2025.](https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/038a/live/5bccbf70-39a8-11f1-ba5b-c578881f2eba.jpg)

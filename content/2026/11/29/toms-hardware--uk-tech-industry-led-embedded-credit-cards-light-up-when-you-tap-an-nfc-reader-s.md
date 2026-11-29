@@ -1,0 +1,58 @@
+---
+title: LED-embedded credit cards light up when you tap an NFC reader — samples of
+  these LED-infused bank cards will be shown at Trustech in Paris this week
+source_url: https://www.tomshardware.com/uk/tech-industry/led-embedded-credit-cards-light-up-when-you-tap-an-nfc-reader-samples-of-these-led-infused-bank-cards-will-be-shown-at-trustech-in-paris-this-week
+source_site: Tom's Hardware
+source_slug: toms-hardware
+description: AUSTRIACARD is making payment cards with LEDs powered by NFC terminals
+  using Infineon's SECORA Pay solutions.
+image: https://cdn.mos.cms.futurecdn.net/bAF39Vwn8mv5F57AiHVaxS-2560-80.jpg
+published: '2026-11-29T00:00:00Z'
+scraped_at: '2026-11-29T17:45:23Z'
+categories:
+- Technology & Software
+- Hardware
+- Personal Finance & Investing
+people:
+- Jhet Borja
+- Tom
+locations:
+- Singapore
+organisations:
+- AUSTRIACARD
+- Composecure
+- Giesecke+Devrient
+- Google News
+- IDEMIA
+- Infineon Technologies
+- Internet of Things
+- LED
+- NFC
+- Razer Fintech
+- SECORA Pay
+- Thales
+---
+
+![Infineon glowing payment card](https://cdn.mos.cms.futurecdn.net/bAF39Vwn8mv5F57AiHVaxS-1920-80.jpg)
+
+Twinkling LEDs in payment cards could be a thing in the near future. Infineon, a German semiconductor company, and AUSTRIACARD, a payment card manufacturer, have teamed up to develop payment cards with built-in LEDs. The cards don't need a battery. Instead, they draw current from NFC card readers, lighting up when tapped at a payment terminal.
+
+NFC is already commonplace in payment cards, with swiping nearly obsolete and chip reading mainly for ATM transactions. While the NFC antennas in bank cards are completely passive, the card readers emit a small amount of electromagnetic energy, enough to read the NFC tag’s ID. The transferred energy is extremely small, typically in the milliwatt range—around 5 to 50mW. Infineon's blog states that only three white LEDs can be embedded at the most, likely due to the limited amount of energy available.
+
+Infineon Technologies is a semiconductor manufacturer that specializes in power systems and Internet of Things (IoT) solutions. It introduced the SECORA Pay family as part of its security and smart card solutions in 2023, including the LED-inlay solution. AUSTRIACARD is the company that takes Infineon’s supplied SECORA Pay technologies and turns them into a finished card for financial institutions to provide to their customers. Infineon’s blog states that it will be at Trustech 2026 this Tuesday to Thursday, showcasing its SECORA Pay solutions, including the sparkling LED-inlaid payment cards.
+
+Admittedly, glowing payment cards aren’t new. Razer Fintech released a prepaid Visa card in Singapore with a glowing green Razer logo, made by IDEMIA, a security company that also makes payment cards. The limited edition card was opened to 1337 selected users from October 2020 to January 2021.
+
+While glowing payment cards are not widespread, Giesecke+Devrient, Thales, and Composecure have also introduced their LED payment cards in recent years. These companies and AUSTRIACARD may make this a more common sight in the coming years.
+
+These cards are likely to be issued in large quantities with designs intended for increased brand awareness. There’s little going around for end-user customizability or custom-order cards. It's also unlikely that the LEDs will have controllers to change colors or be used to show a confirmed payment.
+
+
+
+*Download the Tom's Hardware app for up-to-the-minute updates on* * iOS* * and* * Android**. Also follow* * Tom's Hardware on Google News**, or* * add us as a preferred source**, to get our latest news, analysis, & reviews in your feeds.*
+
+Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
+
+![Jhet Borja](https://cdn.mos.cms.futurecdn.net/niBNJTDN6c99Ri7HD5zNZ8-140-80.png)
+
+Jhet Borja is a serial hobbyist who was taking apart toys from childhood and sketching inventions. He now loves doing DIY projects ranging from designing custom 3D-printed parts, building PCs and keyboards, all the way to woodworking. If he's not getting his hands dirty, he's probably brainstorming his next project.
