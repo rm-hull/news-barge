@@ -1,0 +1,105 @@
+---
+title: Gas giant releases millions of kilograms of carcinogenic air pollutant into
+  atmosphere near Darwin
+source_url: https://www.theguardian.com/environment/2026/dec/01/gas-giant-releases-millions-of-kilograms-of-carcinogenic-air-pollutant-into-atmosphere-near-darwin
+source_site: The Guardian
+source_slug: guardian
+description: Equipment designed to stop benzene from being released from Inpex liquefied
+  natural gas plant was switched off, analysis finds
+image: https://i.guim.co.uk/img/media/5d28bdfe8c9ad6eeb7a6bfb66ec043ee02b17267/136_110_1001_800/master/1001.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=51f1e2b52e0168bb0028d2ba6a96e3c9
+published: '2026-11-30T00:00:00Z'
+scraped_at: '2026-11-30T22:27:05Z'
+categories:
+- UK
+- News & Politics
+- Science
+people:
+- Bill Townsend
+- Claire Snyder
+- Melissa Haswell
+- Monique Ryan
+locations:
+- Darwin
+- Ichthys LNG
+- Japan
+- New Zealand
+- Northern Territory
+- Palmerston
+organisations:
+- ACF
+- Australian Conservation Foundation
+- Climate Integrity
+- Darwin LNG
+- Ichthys
+- Inpex
+- Kooyong
+- NT EPA
+- NT Environment Protection Agency
+- Northern Territory
+- Piper Rollins
+- Queensland University of Technology
+- Santos
+- World Health Organization
+---
+
+Millions of kilograms of a carcinogenic air pollutant have been released untreated into the atmosphere near Darwin by the oil and gas giant Inpex, according to new analysis by the advocacy group Climate Integrity.
+
+The report found that equipment designed to stop benzene and other toxic waste gases from being released from Inpex’s Ichthys liquefied natural gas (LNG) plant was switched off more than half the time during gas processing over a seven-year period.
+
+Benzene is a known carcinogen linked to multiple blood cancers, for which the World Health Organization states “no safe level of exposure can be recommended”.
+
+Inpex said monitoring showed ambient air quality in the Darwin region was within government guidelines and there was no evidence of increased risk to health or the environment from operations at the facility.
+
+The Ichthys LNG plant, near Darwin and Palmerston in the Northern Territory, uses acid gas incinerators to burn off toxic waste gases including benzene. Each incinerator is attached to a “train” that converts gas piped from offshore into LNG.
+
+Climate Integrity’s analysis found that between July 2019 and June 2026, while the plant processed gas, its two acid gas incinerators were offline 56% of the time, allowing toxic air pollutants to be released untreated – a practice known as “hot venting”.
+
+The worst year was 2023–24, the report found, during which the two incinerators were offline for 86% and 97% of the time their respective trains were processing gas.
+
+“During these periods, all waste acid gas removed from the stream, including benzene, went straight to the air,” the report found.
+
+The executive director of Climate Integrity, Claire Snyder, described the hot venting as “a choice by Inpex – a choice for them to keep processing gas despite knowing that the equipment that could remove those toxic waste gases wasn’t working”.
+
+“I think the question that most people ask is: how is that allowed to happen?” she said. “They’ve been enabled to make that choice by lax regulation.”
+
+In its report, Climate Integrity accused the NT Environment Protection Agency (EPA) of “fail[ing] to adequately regulate the health risks of gas processing”.
+
+“It has overseen a licensing framework full of loopholes, allowing gas exporters … to vent benzene with very little public transparency on how much is in the air breathed by residents of Darwin and Palmerston,” the report said.
+
+Snyder said: “When these incinerators go offline, Inpex only has to tell the regulator – there’s no limit for how long they can be offline, and there’s no limit on how much benzene [is vented].”
+
+The analysis comes as footage captured by the Australian Conservation Foundation showed emissions being vented from the Ichthys facility over three consecutive days in November.
+
+The footage, captured by ACF campaigner and camera operator Piper Rollins using an optical gas imaging camera, showed emissions being released from an acid gas incinerator bypass vent, she said.
+
+“We were able to verify with 100% certainty via a confidential source familiar with Ichthys that we had captured Inpex venting toxic pollution – including cancer-causing benzene – directly into the air.”
+
+In July, the NT EPA published a review of the licences regulating air emissions from Ichthys and Santos’s Darwin LNG facility, which found the best practice was for acid gas incinerators to be “operational for 99.5% of the time”.
+
+In August, the EPA announced it was prosecuting Inpex in relation to “significant under-reporting of emissions” of benzene and toluene from the Ichthys facility between 2019 and 2024.
+
+after newsletter promotion
+
+An EPA spokesperson said that “substantially revised emissions estimates provided by Inpex in 2025 changed the regulator’s understanding of emissions from the Ichthys facility and its approach to regulation”.
+
+“The emissions estimates are significant, and the NT EPA has been clear that regulation of, and pollution management at, these facilities need to improve,” they said.
+
+The EPA said it had endorsed all 23 recommendations of the licence review, including on emission limits, continuous monitoring of major emission sources, and stronger controls on hot venting.
+
+Prof Melissa Haswell, of the Queensland University of Technology, said that “of all the volatile organic compounds … that are supposed to be incinerated, benzene is certainly the one that is most alarming”, pointing to its association with leukaemia and types of lung cancer.
+
+“The damage that it causes, that leads to cancer, doesn’t show up straight away,” Haswell said.
+
+“Besides cancer, there’s other harms like interfering with the development of foetuses.
+
+“There should be a comprehensive health study looking at what exposure actually could have happened to the community, but also any markers of that exposure.”
+
+The independent member for Kooyong, Dr Monique Ryan, said in a statement: “The regulators and NT government have failed to protect the health of Territorians for far too long.
+
+“The federal government must act to resource the national environment protection measures adequately. We need strict requirements for monitoring, and punishment of infractions, to get our air quality up to the sort of international standards mandated by New Zealand and Japan.”
+
+Inpex’s senior vice-president corporate, Bill Townsend, said the company was “participating constructively in the NT EPA’s licence review process and remains committed to transparency and continuous operational improvement”.
+
+Inpex had expanded its air quality monitoring network in the Darwin region by investing in three additional air quality monitoring stations, he said.
+
+“Monitoring confirms ambient air quality in the Darwin region remains well below government guidelines and, consistent with previous advice from the Northern Territory chief health officer and the NT EPA, there is no evidence of increased risk to health or the environment from operations at the Ichthys LNG facility.”
