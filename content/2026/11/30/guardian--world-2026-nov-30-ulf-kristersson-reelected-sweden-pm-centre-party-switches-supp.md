@@ -1,0 +1,55 @@
+---
+title: Ulf Kristersson re-elected as Swedish prime minister despite losing election
+source_url: https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support
+source_site: The Guardian
+source_slug: guardian
+description: Centre-right politician to lead minority government after key party in
+  left-leaning bloc switches sides
+image: https://i.guim.co.uk/img/media/d9ef8c805bb1eb504e5cea05452f2a3c96945c07/2107_227_2862_2290/master/2862.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8fbb255817f49c4ce505b3dd3bcd6554
+published: '2026-11-30T00:00:00Z'
+scraped_at: '2026-11-30T20:14:18Z'
+categories:
+- UK
+- News & Politics
+- Society & Culture
+people:
+- Elisabeth Thand Ringqvist
+- Magdalena Andersson
+- Ulf Kristersson
+locations:
+- Riksdag
+- Sweden
+organisations:
+- Centre and Left
+- Christian Democrats
+- Green
+- Moderate
+---
+
+Ulf Kristersson has been re-elected as Sweden’s prime minister to lead a new right-leaning minority government after a key party in a left-leaning bloc switched sides following the collapse of coalition talks within the group.
+
+Unlike Kristersson’s previous government, it will not be in an official agreement with the far-right Sweden Democrats but is likely to need their support to get legislation through parliament.
+
+It marks a triumph for Kristersson, who just two months ago resigned as prime minister after the right failed to win a majority in September’s general election, and a disappointment for the centre-left Social Democrats – who had celebrated their election win with four cakes as left-leaning parties took a narrow lead in parliament.
+
+![Ulf Kristersson gestures with one hand as he speaks into a microphone. He is in his early 60s with short brown hair and glasses, and is standing in front of a pale blue glass background.](https://i.guim.co.uk/img/media/c0395ec285b3165e5f81343ea4ebaeebd3f2d333/0_0_6476_5179/master/6476.jpg?width=445&dpr=1&s=none&crop=none)
+
+Despite months of talks, Magdalena Andersson’s Social Democrats were unable to come to a coalition agreement that satisfied both the Left party, which demanded ministerial positions, and the Centre party, which refused to sit in a government with the Left. The left-leaning bloc also includes the Green party.
+
+Over the weekend, the Centre voted to support Kristersson’s proposed government, which will join his Moderate party, the Liberals and Christian Democrats in a four-party coalition.
+
+Monday’s vote marked the third round of prime minister’s votes since the September election in which Andersson and the Centre party leader, Elisabeth Thand Ringqvist, lost in the first and second rounds.
+
+If Kristersson, who first became prime minister in 2022, had lost the vote, it would have gone to a fourth round – which if unsuccessful, would have resulted in another general election in the new year.
+
+![Andersson congratulates Kristersson in the Riksdag. They have their hands on each other’s shoulders and are smiling, face to face. ](https://i.guim.co.uk/img/media/a286b9a2722b4fb050aaac6e32ce8bef603cbe8d/0_0_3840_2560/master/3840.jpg?width=445&dpr=1&s=none&crop=none)
+
+The outcome is a significant moment for Swedish politics – particularly for the Centre party, which before the election told voters it would be joining a left-leaning coalition and would not work with the far-right, whom Kristersson’s coalition will depend on for support. The decision has split the party, with seven Centre MPs voting against Kristersson in parliament and two abstaining.
+
+after newsletter promotion
+
+It is also a testing moment for the Social Democrats, who again find themselves in opposition despite getting the most votes in the election. Andersson has faced criticism for her failure to manage the needs of the Centre and Left parties, and for failing to reach agreements before the election.
+
+She has said she plans to remain as party leader. “Yes, I can continue,” she said. “I was also clear before the election that these red lines could be complicated.” Andersson criticised the new coalition government: “Now Sweden will have a prime minister who the people do not want. A government that the people do not want. It will be historically weak and unstable.”
+
+While lengthy coalition talks are a regular feature of Swedish politics, there was mounting impatience over when a conclusion would be reached. But once the Sweden Democrats announced they would no longer be demanding ministerial posts, negotiations started to open up on the right.

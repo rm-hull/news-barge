@@ -1,0 +1,83 @@
+---
+title: Kitty Café statement over death threats and claims as they confirm big change
+source_url: https://www.leeds-live.co.uk/best-in-leeds/whats-on-news/kitty-cafe-statement-over-death-34986752
+source_site: Leeds Live
+source_slug: leeds-live
+description: They have said staff and their families have faced threats
+image: https://i2-prod.leeds-live.co.uk/article16285276.ece/ALTERNATES/s1200d/1_DQP_BEM_1440519CATS_08JPG.jpg
+published: '2026-11-30T00:00:00Z'
+scraped_at: '2026-11-30T20:14:25Z'
+categories:
+- Local
+- Leeds
+- News & Politics
+- Society & Culture
+- Business & Entrepreneurship
+people:
+- Alex Sobel
+- Kate Charles-Richards
+- Kitty Café
+- Ms Charles-Richards
+locations:
+- Headingley
+- Leeds
+- UK
+organisations:
+- Google
+- Kitty Cafe
+- Kitty Café
+- Kitty Café UK
+- Leeds Central
+- Leeds City Council
+- Leeds Kitty Cafe
+- LeedsLive
+- Reddit
+---
+
+# Kitty Café statement over death threats and online claims as they confirm big change
+
+## They have said staff and their families have faced threats
+
+Kitty Cafe has issued an online video statement after concerns were raised about the welfare of cats at the city centre venue.
+
+Kate Charles-Richards, senior management and owner of Kitty Café UK, issued a nine-minute video update thanking for everyone for their support over the past decade and said they have welcomed more than 2m visitors through their doors over the years. She also addressed online posts that have been made about the Leeds Kitty Cafe over recent days.
+
+Ms Charles-Richards said: "All the negativity around these posts have been taken well out of context and presented in such a way that makes rescue work look like something that it isn't. Some of which I have seen out there is pretty quite outlandish and when a little bit of thought is applied you can see that it just doesn't make sense.
+
+"We don't know why some people have suddenly started thinking that we do something different. We don't. We have been taking in cats, helping them and rehoming them for over a decade now.
+
+"We are a rescue and that means some of our cats are poorly and they are sick. They come to us sick because they have not had a great start in life and they can become sick.
+
+"That is literally what we do. We rescue, we rehabilitate and we rehome. And that is regardless of what health conditions might be presenting themselves. We will always do our best by that."
+
+She said that they are inspected by the councils and that has been the case for a number of years. Ms Charles-Richards said that means they are dictated to as to how their spaces are set up and how the back-of-house for the cats is also set up.
+
+She said they are also guided on how to set up for isolation. Ms Charles-Richards was responding to claims made by a person identifying themselves as a former supervisor at the café which were shared on Reddit and social media.
+
+*Did you know you can make LeedsLive a preferred source of Leeds news in Google, which will mean you get more of our breaking news, exclusives, and must-read stories straight away?*Here's more information* about what this means and how to do it - you can also do it by*clicking here*.*
+
+Her video details how she is a volunteer and is not paid for her role and does not take a dividend or salary from Kitty Cafe. She said she does the work as she genuinely enjoys it and loves being around the cats.
+
+"We love to see it grow and to develop it and improve it. Over the decade we have put our own money and finances into the Kitty Café to allow projects of improvement to happen.
+
+"The rescue work is why we do it. We employ people and we pay them a salary and we pay our taxes and business rates and we are very proud of that.
+
+"We also have to be honest about the toll it takes and the stress with the issues that people bring to us. We can have death threats for people who work with Kitty Café as well as their families which is quite shocking and we do report it to police.
+
+"Anyone who is that kind of person or does that we will be ensuring that we are taking as much action as we can. It does mean that sometimes we have considered whether we should just let the Kitty Café go. But what we truly want is for them to continue as that community resource and that resource for the cats."
+
+Announcing the big change she said that they are now going to turn Kitty Café into a fully UK registered charity. Ms Charles-Richards said it will then be overseen by an independent board of trustees and ensure that the charity is being run properly.
+
+She added: "If handing over to an independent board of trustees is the best way to keep it going then I am ready to do that and step back from being the overall management."
+
+She said she will start with Leeds and that the Leeds venue will be gifted to an new animal welfare charity with a new independent board of trustees drawn 'from the people of the Leeds community.' She said the board will then decide how funds generated by the café are used in terms of cat welfare, rescue and rehoming.
+
+Ms Charles-Richards appealed for anyone wanting to be on the board of trustees to get in touch, especially people with a background in animal welfare, veterinary care. But she also encouraged people without those skills to get in touch as they want the board to have a wide-range of different voices.
+
+A spokesperson for Leeds City Council said: “Leeds City Council’s environmental health team’s statutory role is to license and regulate the Kitty Café, including regulation of animal welfare and health and safety of customers and staff.
+
+“We are aware of the issues raised and the team are in contact with the business operator to ensure measures are being are being taken to resolve them. The team will continue to monitor the situation.”
+
+Leeds Central and Headingley MP Alex Sobel also said: "I am aware of the recent reports regarding Kitty Café, and I am concerned about the issues that have been raised with me. I have written to Leeds City Council to ask if it is aware of these concerns, and what steps, if any, are being taken to assess or investigate them.
+
+"I have also asked for further information about the Council’s approach to investigating animal welfare concerns at licensed premises."
