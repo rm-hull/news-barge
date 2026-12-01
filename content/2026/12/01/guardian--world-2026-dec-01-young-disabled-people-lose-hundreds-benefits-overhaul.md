@@ -1,0 +1,74 @@
+---
+title: Young disabled people could lose hundreds a month under benefits overhaul,
+  modelling shows
+source_url: https://www.theguardian.com/world/2026/dec/01/young-disabled-people-lose-hundreds-benefits-overhaul
+source_site: The Guardian
+source_slug: guardian
+description: Charities warn Milburn proposals to scrap disability benefits for most
+  under-25s risk deepening poverty and harming job prospects
+image: https://i.guim.co.uk/img/media/8d6a70f62bcd0eb75bc061ce40a3898fe7c628ff/1430_337_3054_2443/master/3054.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=bdf23f6f3cd112a0f2721985fe0ab4a0
+published: '2026-12-01T00:00:00Z'
+scraped_at: '2026-12-01T19:42:59Z'
+categories:
+- UK
+- News & Politics
+- Business & Entrepreneurship
+- Personal Finance & Investing
+people:
+- Alan Milburn
+- Peter Matejic
+- Shelley Hopkinson
+locations:
+- Denmark
+- England
+- Turn2us
+- Whitehall
+organisations:
+- House of Commons
+- JRF
+- Joseph Rowntree Foundation
+- Labour
+- Milburn and Timms
+- Turn2us
+- University of Liverpool
+---
+
+Young disabled people could lose hundreds of pounds a month, plunging them into poverty and reducing their job prospects, if proposals to scrap disability benefits for under-25s go ahead, according to new estimates.
+
+The Milburn review of youth employment last month urged ministers to scrap personal independence payments (Pip) and universal credit health benefits for most young people, with severely disabled people with lifelong needs guaranteed swift and unconditional support, and reinvest the £3.6bn in savings in a massive jobs and skills programme.
+
+It argued young people had become “trapped” in dependence on benefits and, while losing big chunks of that income would be painful, it would be outweighed by longer-term gains in income and wellbeing as they moved into work.
+
+However, modelling by the poverty charity Turn2us showed the scale of the losses faced by some disabled individuals and households could be dramatic, with a potential loss of more than £2,000 a month.
+
+They include a young couple – one working, one disabled – with a child, who would be £1,620 a month worse off without universal credit health and linked benefits, such as free childcare. Losing Pip could cost them a further £130 to £841 a month, with a further loss of £209 a month if the universal credit carer’s benefit is lost.
+
+In other examples modelled by Turn2us, a young person living independently would lose £217 a month from universal credit health alone, while the parents of an unemployed young person over 21 living at home would lose £96 a month from their universal credit as their child would be expected to contribute to bills.
+
+Shelley Hopkinson, the head of policy and influencing at Turn2us, said: “The government has repeatedly said it will avoid making ‘crude cuts’ to the benefits system. Yet that’s exactly what recommendations to cut health and disability related benefits risk becoming.
+
+“MPs should reject them, and focus on the personalised support that can unlock young people’s potential.”
+
+Separately, the Joseph Rowntree Foundation (JRF) warned half of under-25s potentially affected by the Milburn benefit proposals were already classified as being in a form of poverty called material deprivation.
+
+JRF is due to give evidence to a House of Commons inquiry into the Milburn review on Wednesday morning, and said crude and unevidenced benefit cuts would drive up poverty in young adults, while having little or no impact on overall youth employment levels.
+
+Peter Matejic, the chief analyst at JRF, said: “There are a lot of positive things in the Milburn review in terms of getting young people into work, but the ambition risks being lost by arbitrary disability benefit cuts.”
+
+Last month’s review of Neets (young people not in education, employment or training) by the former Labour MP Alan Milburn called for a radical multibillion-pound “new deal” to near-eradicate long-term youth unemployment, which stands at just under a million people, over the next decade.
+
+Alongside proposals for job and training guarantees and a new national youth opportunity service in England, Milburn called for an entirely new benefits system for young people, which would leave most disabled people reliant on it with a “youth allowance” of about £80 a week.
+
+Milburn also proposed some one-off protections and grants, and severely disabled young people who are never expected to work would be given a more generous long-term award.
+
+According to JRF analysis of the latest official data, about two in five young people potentially affected by the Milburn proposals already struggle to heat their home, pay bills, and eat regularly and healthily. About one in 10 of this cohort had used a food bank in the past 12 months.
+
+“Further cuts to financial support for already struggling disabled young people would be a counterproductive leap that appears disconnected from evidence,” it said.
+
+It cited new research from the University of Liverpool into a Danish government policy introduced in 2013 – one reportedly admired in parts of Whitehall – that reduced benefit spending by cutting access to disability cash support for people under 40.
+
+“Our findings suggest that withdrawing disability benefits from young people with limiting health conditions is likely to increase their poverty markedly and, by itself, to reduce rather than improve their employment,” the research said.
+
+“Effective active support could in principle offset some of these harms, but it would need to be more intensive, better targeted and more firmly evidence-based than the support introduced in Denmark.”
+
+A government spokesperson said: “We will consider the findings of the Milburn and Timms reviews together and set out the next steps on our reforms in the coming weeks, but we are clear that there will always be a strong safety net for those who need it.”
