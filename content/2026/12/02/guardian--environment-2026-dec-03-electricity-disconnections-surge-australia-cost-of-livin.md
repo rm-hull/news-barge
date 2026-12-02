@@ -1,0 +1,61 @@
+---
+title: Electricity disconnections surge, costing Australia $200m as households struggle
+  with cost of living
+source_url: https://www.theguardian.com/environment/2026/dec/03/electricity-disconnections-surge-australia-cost-of-living
+source_site: The Guardian
+source_slug: guardian
+description: Governments, counsellors and charities spent $114m supporting affected
+  households while energy companies bore lowest share of cost, report finds
+image: https://i.guim.co.uk/img/media/272fb213c4732f1b53c7e7f8e771d59ba9a909b6/250_0_2500_2000/master/2500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1c425b9b747c3c604ee6e7e4d82a0fee
+published: '2026-12-02T00:00:00Z'
+scraped_at: '2026-12-02T15:08:30Z'
+categories:
+- UK
+- News & Politics
+- Personal Finance & Investing
+people:
+- Anna Collyer
+- Brendan French
+- Jarrod Ball
+locations:
+- Australian Capital Territory
+- New South Wales
+- Queensland
+- South Australia
+- Tasmania
+- Victoria
+organisations:
+- AEMC
+- AER
+- Australian Energy Market Commission
+- Australian Energy Regulator
+- Energy Consumers Australia
+---
+
+Electricity disconnections have surged by 65% over the past year as cost-of-living pressures and rising power bills combine, costing Australia more than $200m annually, new data shows.
+
+Of the total sum, governments, financial counsellors and charities spent a combined $114m supporting affected households each year, research by Energy Consumers Australia has found. Disconnections cost households about $80m, while energy companies bore the lowest share at $13m, despite having control over the decision to disconnect.
+
+“Disconnections are a costly, outdated and harmful way to engage with consumers facing payment difficulties,” the group’s chief executive, Dr Brendan French, said. The report found that if disconnections were avoided, most of that money could be redirected towards helping vulnerable customers.
+
+Households disconnected from power and gas services could face further financial impacts – in addition to their energy debt – costing between $770 and $3,240 on average, the report found. Flow-on effects could include loss of income, food spoilage and late fees for other bills.
+
+The energy market rule maker, the Australian Energy Market Commission (AEMC), has warned that consumers could face a further 20% rise in electricity prices over the next 10 years unless new renewables, storage and transmission were delivered on time.
+
+Cost-of-living pressures have made basic services, such as electricity and gas, increasingly unaffordable for some households. Disconnections increased 65% last year, affecting more than 32,000 customers, a separate report released on Monday by the Australian Energy Regulator found.
+
+The AER’s annual report on retail electricity markets found that power bills went up in most regions in 2025-26, with increases ranging from 1.7 to 8.1% across New South Wales, South Australia and Queensland, and about 15% in the Australian Capital Territory, compared with the previous year. Bills fell slightly in Victoria and Tasmania.
+
+Gas bills also increased in South Australia and the eastern states, ranging from up to 2% in Queensland to 6.8% in Victoria.
+
+The AER’s report found nearly 5% of households experienced difficulty paying their power bills, including customers on hardship programs and those with debt at least 90 days overdue.
+
+Payment difficulties have become more widespread with the end of government rebates in 2025 amid other cost pressures. The number of households with electricity debt has risen 36% since 2021-22, while the average amount of debt grew by 54% over the same period, the AER found. Customers who were disconnected held an average debt of $2,673 at the time of the decision.
+
+after newsletter promotion
+
+AER board member Jarrod Ball advised customers who had payment difficulties to contact their retailer as soon as possible. “Ask about payment options, hardship assistance and any concessions or rebates you may be entitled to. Under the national energy laws, they must assist you,” he said.
+
+The AEMC chair, Anna Collyer, urged governments and industry to work together to remove barriers to household electrification, and ensure new wind and solar farms, batteries and network infrastructure continued to be built at pace.
+
+“A faster energy transition will be cheaper for consumers,” she said. “Ongoing supply bottlenecks which discourage renewable investment will contribute to household cost-of-living pressures. The clear solution is a rapid build out of renewable generation, transmission and storage, which will also reduce our exposure to global conflicts, weather events, demand shocks and coal outages.”

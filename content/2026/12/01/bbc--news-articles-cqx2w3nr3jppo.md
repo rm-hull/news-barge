@@ -1,0 +1,149 @@
+---
+title: Victims' groups and PM welcome Channel 4 dropping Huw Edwards documentary after
+  backlash
+source_url: https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss
+source_site: BBC News
+source_slug: bbc
+description: Andy Burnham believes Channel 4 made the "right decision" to pull its
+  documentary about the ex-BBC newsreader.
+image: https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6d87/live/49fe13c0-ee48-11f1-a094-5fdc692f3e33.jpg
+published: '2026-12-01T00:00:00Z'
+scraped_at: '2026-12-02T15:05:09Z'
+categories:
+- UK
+- News & Politics
+- Business & Entrepreneurship
+people:
+- Alex Burford
+- Andy Burnham
+- Chris Sherwood
+- Chris Tuck
+- Claire Waxman
+- Dorothy Byrne
+- Huw Edwards
+- Jess Phillips
+- Lisa Nandy
+- Louisa Compton
+- Priya Dogra
+- Rebecca Paul
+- Roger Bolton
+- Sonia Sodha
+- Viv Gordon
+locations:
+- Downing Street
+- England
+- Wales
+organisations:
+- BBC Breakfast
+- BBC News
+- BBC Radio 4
+- Channel 4
+- Channel Four
+- Edwards
+- NSPCC
+- News and Current Affairs
+- Observer
+- Substack
+- Survivors of Abuse Charity
+- Today
+- ex-BBC News
+- ex-BBC Panorama
+---
+
+Watch: Questions remain after Channel 4 'pause' Huw Edwards documentary
+
+**Channel 4's last-minute decision to pull its controversial documentary about disgraced ex-BBC News presenter Huw Edwards has been welcomed by victims' groups, although some have criticised the timing and how the programme was planned.**
+
+It was dropped two hours before it was due to be broadcast at 21:00 on Tuesday evening.
+
+The victims' commissioner for England and Wales, Claire Waxman, while endorsing the move, called it "deeply disappointing" that it took "until this late stage for the programme to be paused".
+
+Channel 4's head of news, Louisa Compton, had defended the film on Tuesday morning, but shortly before 19:00 GMT, the broadcaster's chief executive said it was being "paused" after "unprecedented levels of concern raised by victims' groups".
+
+Waxman said the "delay" in dropping the programme was "avoidable and has only caused further upset and distress to victims and survivors".
+
+Meanwhile, Prime Minister Andy Burnham believes Channel 4 made the "right decision" to pull its documentary about the ex-BBC newsreader.
+
+Asked for his reaction, the Prime Minister's spokesman said "Broadcasters have a clear moral and social responsibilities to consider the impact of their content on those affected by abuse and crime. Our thoughts are first and foremost with the victims of these horrendous crimes."
+
+The documentary had attracted growing criticism for featuring extensive interviews with Edwards, who was convicted in 2024 of making indecent images of children.
+
+Chief executive and founder of the Survivors of Abuse Charity, Chris Tuck, told BBC Radio 4's Today programme she was "really pleased that it's been paused".
+
+But she criticised Channel 4, saying: "They should have planned this right from the outset with victim and survivors and survivor organisations in mind."
+
+She added that before the programme was dropped, she had been "looking forward to analysing and dissecting the so-called documentary to raise awareness about any myths that might have come up through it, and actually explain the reality of the situation".
+
+Viv Gordon, a child abuse survivor, campaigner and artist, who organised an open letter to Channel 4, told the BBC: "The mood in our community is elation that we've been listened to.
+
+"More than that, we've been able to come together as a community and represent ourselves so strongly."
+
+Chris Sherwood, chief executive of children's charity the NSPCC, agreed that "pulling this documentary was absolutely the right decision".
+
+Culture Secretary Lisa Nandy said the same, adding: "They have clear moral and social responsibilities to consider the impact of their content on those affected by abuse and crime.
+
+"While decisions about individual programmes are ultimately editorial matters for broadcasters, it is important they listen to the concerns raised by victims' groups and campaigners."
+
+Former safeguarding minister Jess Phillips was critical of Channel 4, although she said it had "finally made the right decision" by pulling the programme.
+
+"The whole sorry affair is really unfortunate in that if they'd spoken to victims whilst they were making this... they almost certainly would not have faced the backlash they faced from child sex abuse victims and campaigners," she told BBC Breakfast.
+
+"This could have all been dealt with completely differently."
+
+Dorothy Byrne, former head of News and Current Affairs at Channel Four, told Today the broadcaster was "right to pause this film".
+
+"Like nearly everybody listening to this, I haven't seen it. Huw Edwards committed horrific crimes, and he's a man on the sex offenders register, so he needed to be overtly and and very, very strongly challenged.
+
+"And in the film, from what we hear, that didn't happen."
+
+![Huw Edwards outside court flanked by police with protesters behind him](https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b4be/live/c34888b0-ecc1-11f1-b324-798a232d0975.jpg)
+
+Edwards was given a suspended jail sentence after pleading guilty to making indecent images of children
+
+The programme, which was replaced by an episode of Grand Designs, was due to be Edwards' first TV interview since he pleaded guilty to three counts of making indecent images of children.
+
+That involved having 41 images and videos which were sent to him on WhatsApp – including one video showing a victim aged between seven and nine years old.
+
+Edwards, once the BBC's most senior news presenter, was also interviewed for a separate podcast that was released by the Observer newspaper on Tuesday.
+
+Following Channel 4's decision, the Observer issued a statement standing by the series and its newspaper story, saying it is "urgently in the public interest".
+
+The Channel 4 programme had already been shown to some journalists, and had been criticised for giving a platform to Edwards without sufficient challenge, and for not including the voices of experts or victims.
+
+Explaining the decision to drop it, chief executive Priya Dogra said that while they stood by their journalism, it was "vitally important that we listen to very serious and valid concerns, and are willing to make difficult decisions, both in our journalism and as an organisation".
+
+She added "the last thing I want our programming to do is cause unwarranted distress to victims", and said she would now discuss the concerns with the victims' commissioner and other groups."
+
+The channel "has a long history of working with victims' groups and raising issues relating to abuse of all forms" she said, and it "guards its editorial independence and protects its freedom to make judgements".
+
+![Huw Edwards seated and speaking with a microphone in front of him](https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2bb9/live/4a319ff0-edd1-11f1-99a1-253766e7ad8b.jpg)
+
+Edwards was also interviewed for a podcast by the Observer newspaper
+
+Edwards attacked the broadcaster for its decision, writing on his Substack blog that "Channel 4 caved to the mob".
+
+"And in so doing, it has destroyed its decades-long reputation as a courageous, independent broadcaster," he wrote.
+
+Earlier on Tuesday, a member of Channel 4's board, Alex Burford, resigned over the planned broadcast.
+
+Others speaking out against it included shadow culture secretary Rebecca Paul.
+
+While she also welcomed the move, she said "it should never have taken a huge public backlash for Channel 4 to realise that giving a convicted sex offender a primetime platform to launder his reputation was a disgraceful decision".
+
+![Huw Edwards looking off camera with one hand up to his chin in a still from the documentary](https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/da49/live/34ea4f70-ed9f-11f1-a094-5fdc692f3e33.jpg)
+
+Edwards was seen with a scar after having suspected cancer removed
+
+But others expressed concerns, including ex-BBC Panorama editor Roger Bolton, who said the move was "the wrong one" and "the worst of all worlds".
+
+He said the documentary could have been a "very good opportunity to explore these issues" around child abuse, for example with an accompanying programme in which critics and survivors could voice their concerns and explore the subject.
+
+Journalist and broadcaster Sonia Sodha told BBC News "there were very serious editorial questions to be asked" about the documentary.
+
+But she added: "If Channel 4 were going to pull it, they needed to take that decision much earlier, and not after the culture secretary had made it clear that the government had serious concerns about it.
+
+"I'm afraid that this now gives the appearance of Channel 4 making a decision in face of pressure from the government, and that is a very bad precedent to set for an independent public service broadcaster."
+
+* ![The outside of the Channel 4 offices, a giant green 4 can be seen and the building is grey and red.  ](https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4221/live/57cdbec0-ed89-11f1-97fd-45a1fb62e199.jpg)
+* + Published2 days ago![Huw Edwards, wearing a dark blue suit and sunglasses, is surrounded by police officers and members of the media as he gets into a car ](https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9ee4/live/23062040-ec32-11f1-8af5-9744093ca9e9.jpg)
+* + Published1 day ago![A woman with brown hair wearing a navy blue jacket and white shirt walks out of 10 Downing Street. ](https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8d39/live/0fc75000-ed6b-11f1-a094-5fdc692f3e33.jpg)
