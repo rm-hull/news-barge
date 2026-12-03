@@ -1,0 +1,100 @@
+---
+title: Tech companies issue urgent call for advanced security over AI threat
+source_url: https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss
+source_site: BBC News
+source_slug: bbc
+description: OpenAI, Anthropic, Microsoft and Google are among a group of tech giants
+  calling for organisations to strengthen encryption standards.
+image: https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/88f0/live/fa234780-ef0f-11f1-a094-5fdc692f3e33.jpg
+published: '2026-12-03T00:00:00Z'
+scraped_at: '2026-12-03T12:01:18Z'
+categories:
+- UK
+- News & Politics
+- Technology & Software
+- Business & Entrepreneurship
+people:
+- Ciaran Martin
+- Elon Musk
+- Matthew Prince
+- William Lovell
+locations:
+- UK
+organisations:
+- AI
+- Amazon
+- Anthropic
+- Apple
+- BBC
+- Bank of England
+- Cloudflare
+- Google
+- Microsoft
+- NCSC
+- NSA
+- National Cyber Security Centre
+- OpenAI
+- Oracle
+- US National Security Agency
+- post-AI
+---
+
+![A human hand reaching toward a glowing digital screen filled with streams of binary code. This striking image embodies the fusion of humanity and technology, representing artificial intelligence and data.](https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/88f0/live/fa234780-ef0f-11f1-a094-5fdc692f3e33.jpg)
+
+**A group of some of the world's biggest tech companies has urged organisations to update their security systems "as soon as possible".**
+
+OpenAI, Anthropic, Microsoft and Google are among eight major tech firms calling for stronger encryption standards - the technology used to keep data like bank transfers and WhatsApp conversations safe and private.
+
+The call comes after the US National Security Agency (NSA) warned, external recent, but undisclosed, discoveries by leading AI companies could pose "a significant threat" to encryption systems protecting sensitive information.
+
+The NSA said the findings do not pose an "immediate and widespread threat".
+
+Other signatories to the joint statement include Cloudflare, Amazon, Oracle and Apple.
+
+The companies have not revealed exactly what has been discovered, or how it could be used to undermine existing encryption systems.
+
+It has been known for some time that future quantum computers - incredibly powerful machines - could break the systems currently protecting sensitive data.
+
+But there are concerns advances in AI could accelerate the discovery of weaknesses in existing encryption.
+
+"Delaying modernisation exposes sensitive information, increases costs, and disrupts critical mission systems," the NSA said.
+
+The agency has been advising organisations to migrate to post-quantum cryptography - new encryption methods designed to withstand attacks from quantum computers - over a period of several years.
+
+The latest intervention appears to have been prompted by new discoveries by AI companies, although the NSA has not revealed what they are.
+
+The UK's National Cyber Security Centre (NCSC) said the NSA warning reflected the importance of its own advice that "organisations with high-value data, running critical systems" must migrate to the new security methods.
+
+## Industry reaction
+
+Matthew Prince, the chief executive of Cloudflare, a cybersecurity company, posted that organisations should "not ignore" or underestimate the warnings.
+
+"Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards."
+
+In a post on X, Elon Musk said: "Very important to upgrade your cryptography. Older protocols are no longer secure."
+
+Speaking to the BBC's Today programme, Ciaran Martin, former chief executive of the National Cyber Security Centre, called Prince's initial post on social media "grotesquely irresponsible".
+
+He pointed out that the NCSC's existing and unchanged guidance gives organisations until 2031 to complete the most urgent steps towards upgrading their encryption systems.
+
+"Keeping to these deadlines will significantly increase the likelihood that your systems will be protected from any potential threats," he said.
+
+"However, there are activities you can do now to build in protection. Those are the important points."
+
+Prince later qualified on X, external: "We're not doomed, the researchers have been responsible and we have time before any potential techniques are released, but this is no longer a drill".
+
+## AI threat to encryption
+
+On Monday, Anthropic said it had discovered that one of its latest models has found potential flaws in some of the world's most sophisticated encryption technology.
+
+The company said it did not pose a practical threat for "today's security systems".
+
+William Lovell, a technology adviser who authored the Bank of England's policy on AI, told the BBC he was "concerned" but "not worried".
+
+"What we're seeing now is that the latest generation of AI models has accelerated the ability of conventional computers to actually break open that encryption," he said.
+
+He said many companies had been preparing for "Q Day" - the day when someone would invent this quantum computer – and planning "how they were going to upgrade all of their cryptography to schemes that are actually resistant to these new techniques".
+
+"What the tech companies have said is, if you've got those plans, get them out and start executing them, maybe a bit faster than you were expecting," he said.
+
+![Your Voice banner image. Your Voice is written in white against a purple background. ](https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d048/live/80825d90-55a8-11f1-b682-cf91850925ea.png)
