@@ -1,0 +1,35 @@
+---
+title: Video. Film on alleged voter intimidation in Hungary wins Effie
+source_url: https://www.euronews.com/2026/12/04/film-on-alleged-voter-intimidation-in-hungary-wins-effie
+source_site: Euronews
+source_slug: euronews
+description: Video. A documentary alleging widespread vote-buying and intimidation
+  during Hungary's parliamentary elections has won the 2026 Effie for Democracy Award.
+image: https://images.euronews.com/articles/stories/10/02/01/54/1200x675_cmsv2_0c7fcc0a-f43e-5b0b-9021-6ab6c7a0f449-10020154.jpg
+published: '2026-12-04T00:00:00Z'
+scraped_at: '2026-12-04T20:44:13Z'
+categories:
+- Europe
+- News & Politics
+people:
+- Fidesz
+- Péter Magyar
+- Viktor Orbán
+- Áron Tímár
+locations:
+- Hungary
+organisations:
+- Euronews
+- Fidesz
+- Tisza
+---
+
+A documentary exposing widespread vote-buying and intimidation during Hungary's parliamentary elections has won the 2026 Effie for Democracy Award.
+
+*The Price of the Vote (A Szavazat Ára)* alleges that people in some of Hungary’s poorest rural communities were offered goods worth as little as five kilograms of potatoes in exchange for voting for Viktor Orbán’s Fidesz party.
+
+The filmmakers say up to 600,000 voters were targeted. Despite attempts by Fidesz, Viktor Orbán's party, to skew the results, Péter Magyar’s rival Tisza party won the election, ending 16 years of Fidesz party rule.
+
+Writer and director Áron Tímár tells Euronews that fear of reprisals made it difficult to get people to speak on camera. "This was a country of fear," he says, recalling that two of the three mayors featured in the film asked to remain anonymous.
+
+Tímár says the documentary helped mobilise thousands of volunteers on election day in April 2026. He considers the result legitimate, but says that had the race been closer, vote buying could have tipped the result the other way.
