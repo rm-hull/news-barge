@@ -1,0 +1,93 @@
+---
+title: MI6 chief warns of ‘catastrophic risk’ of AI developing chemical weapons
+source_url: https://www.independent.co.uk/news/world/europe/mi6-ai-warning-russia-cyber-attacks-b3097272.html
+source_site: The Independent
+source_slug: independent
+description: ‘The peril is real,’ Britain’s spy chief warns of the rapidly accelerating
+  technology
+image: https://static.independent.co.uk/2026/12/05/13/2026-12-05T104229Z_88697638_RC21HIAYZ5NH_RTRMADP_3_BRITAIN-SECURITY-MI6.JPG?width=1200&height=800&crop=1200:800
+published: '2026-12-05T00:00:00Z'
+scraped_at: '2026-12-05T20:22:49Z'
+categories:
+- News & Politics
+- UK
+- Technology & Software
+people:
+- Andy Burnham
+- Blaise Metreweli
+- Emmanuel Macron
+- George Osborne
+- Jaan Tallinn
+- King Charles
+- Vladimir Putin
+locations:
+- Armenia
+- Britain
+- Buckingham Palace
+- Europe
+- France
+- Kaliningrad
+- Kremlin
+- Moldova
+- Montenegro
+- Moscow
+- Russia
+- Serbia
+- UK
+- Ukraine
+organisations:
+- AI
+- Anthropic
+- BBC
+- EU
+- Group of 20
+- MI6
+- Microsoft
+- OpenAI for Countries
+---
+
+Britain’s intelligence chief has warned that there is a serious threat of artificial intelligence speeding up the development of chemical weapons with “catastrophic risks”.
+
+Blaise Metreweli, the head of MI6, warned that AI is being used to “accelerate conflict and drive mistrust” and highlighted the risk of hostile actors such as Russia harnessing it for cyber attacks and sabotage campaigns.
+
+During a speech at the Doha Forum on Saturday, she said that the UK’s foreign intelligence agency is closely tracking “emerging, potentially catastrophic risks” where AI may be used to develop chemical, biological or autonomous weapons, as well as attacks on critical national infrastructure and the cryptography that underpins the global economy.
+
+She called for a global collective effort to limit the risks and said the UK will use its presidency of the Group of 20 leading industrial and developing nations to forge a global agreement to build what she termed “AI for Good”.
+
+![‘The peril is real,’ Britain’s spy chief Blaise Metreweli has warned](https://static.independent.co.uk/2026/12/05/13/2026-12-05T104229Z_88697638_RC21HIAYZ5NH_RTRMADP_3_BRITAIN-SECURITY-MI6.JPG?quality=75&width=640&auto=webp)
+
+MI6 was an early adopter of AI and is focused on how it is “being used and abused”, whether by states or rogue actors, she explained, adding that the agency is focused on the technology’s “unprecedented leaps” in capability.
+
+She said: “We’re in the room for debates about safety and sovereignty, we’re with the labs, we are alive to the algorithms. That gives us an unusual and privileged view of both the promise and the peril. And the peril is real.
+
+“With imminent recursive self-improvement we must have the mechanisms in place to ensure AI capabilities don’t surge beyond our ability to oversee or control them.”
+
+During the speech, she also stressed that Britain was neither seeking nor planning “the strategic defeat of Russia”, who she accused of carrying out sabotage operations and cyber attacks in Europe.
+
+She added: “Despite large-scale covert interference, Russia has been unable to sway elections in Moldova, Armenia or Serbia, or to undermine Montenegro’s EU path.”
+
+She said Vladimir Putin’s forces had lost a staggering 1.6 million casualties on the battlefield since the war in Ukraine began, with more than 600,000 killed. Up to 50,000 have been killed or wounded monthly for a gain of just 0.3 per cent of Ukrainian territory this year, she added.
+
+Her comments come in the week that the prime minister, Andy Burnham, warned that AI development is in danger of speeding beyond human control and the world urgently needs to build guardrails.
+
+King Charles also gathered industry executives to unveil a set of principles for the “responsible development” of AI.
+
+![King Charles speaks to George Osborne, head of OpenAI for Countries, during a reception at Buckingham Palace on 4 December 2026](https://static.independent.co.uk/2026/12/05/09/2307581881..?quality=75&width=640&auto=webp)
+
+“They both recognise that regulation will lag the exponential development of this technology, and so containing the growing threats requires us not to wait to be compelled, but to develop an adaptive moral framework,” Ms Metreweli said in a rare public outing. “If we are to retain human sovereignty, and reap the benefits, what we all do next really counts.”
+
+She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions.
+
+“The risks posed by AI and how we respond to them are global,” she said. “No nation can make this exponential tech safe alone. A model released anywhere can pose a risk everywhere.”
+
+The spy chief also highlighted a fake story spread by Russia this week about a call supposedly held between Mr Burnham and the French president, Emmanuel Macron. The transcript, originally published in a mysterious Japanese blog, contained threats to annex Russian territory in the exclave of Kaliningrad. The UK and France dismissed the call as false, despite the Kremlin summoning ambassadors of both countries in Moscow.
+
+Anthropic investor Jaan Tallinn, meanwhile, told the BBC that AI will cause human extinction within the next few years, if it is not regulated.
+
+“I do think there is kind of increased awareness among the governments, but I think they’re still like nowhere,” Mr Tallinn told the BBC.
+
+“I don’t think any government on this planet has now realised what is actually going to happen in the next few years unless they do something about it.”
+
+When asked what would happen if there were no government action, he said: “If there isn’t action, I expect human extinction in the next few years.”
+
+It followed a warning from a coalition of companies this week including Microsoft, OpenAI and Anthropic that the threats were now “no longer a drill”.
