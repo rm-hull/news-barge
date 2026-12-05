@@ -1,0 +1,98 @@
+---
+title: 'Rivalries, rifts and an electoral rout: the chaotic demise of Podemos'
+source_url: https://www.theguardian.com/world/2026/dec/05/demise-podemos-spain-election
+source_site: The Guardian
+source_slug: guardian
+description: Pablo Iglesias and his anti-austerity party upended Spain’s bipartisan
+  political system. Then everything fell apart
+image: https://i.guim.co.uk/img/media/eeaea936c7a65aa490f9fb29abed64f6f189b0d3/162_0_4109_3289/master/4109.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e81ca905706ad3a953c42f58f544715e
+published: '2026-12-05T00:00:00Z'
+scraped_at: '2026-12-05T11:49:36Z'
+categories:
+- UK
+- News & Politics
+- Society & Culture
+people:
+- Astrid Barrio
+- De Miguel
+- Ione Belarra
+- Irene Montero
+- Irene de Miguel
+- Iñigo Errejón
+- Pablo Iglesias
+- Pedro Sánchez
+- Podemos
+locations:
+- Agila
+- Extremadura
+- Madrid
+- Spain
+organisations:
+- Broad Front
+- Guardian
+- MEP
+- Más Madrid
+- Podemos
+- Socialists
+- University of Valencia
+---
+
+In January 2020, a ponytailed, leftwing former university lecturer with a nice line in rallying cries – “you don’t take heaven by consensus, you take it by force” – cemented his party’s extraordinary rise from protest camps to parliament by becoming one of Spain’s deputy prime ministers.
+
+Over the course of six short years, Pablo Iglesias and his anti-austerity Podemos party had succeeded in upending the country’s bipartisan political system and had even briefly threatened to overtake the Socialists as the dominant party of the Spanish left.
+
+But recent times have been less kind to the party whose name translates as “we can”. After seeing its support dwindle amid internal splits and spats – not to mention a fraught and antagonistic relationship with the Socialists and other parties on the left – Podemos failed to win a single seat in last Sunday’s snap election, securing just 0.32% of the vote.
+
+The drubbing led its leader, Ione Belarra, to announce on Friday that she was stepping down but would remain in post until her successor is chosen by party members at a meeting next March. Belarra said a period of reflection and regrouping would help “renew our strength and our collective energy”.
+
+It came days after the MEP and former equality minister Irene Montero, who had run as the party’s lead candidate in the general election, said she was leaving politics.
+
+![Irene Montero and Ione Belarra walk outside followed by cameramen filming](https://i.guim.co.uk/img/media/67b1db3a83d8c1ac14a598a67fa8f466331984ee/349_0_3592_2875/master/3592.jpg?width=445&dpr=1&s=none&crop=none)
+
+Iglesias, who abandoned politics in May 2021, was blunt in his assessment of the party’s performance. “Podemos has effectively vanished as an electoral force,” he said on Monday, adding that it needed to “evolve into something else”.
+
+Forged in the fury of the *indignados* movement that erupted in response to austerity measures, corruption, unemployment and economic crisis, Podemos broke through in 2014’s European elections and went on to enter the Spanish parliament the following year, winning 69 seats and 21% of the vote.
+
+In November 2019, Iglesias and Spain’s Socialist prime minister, Pedro Sánchez, reached a deal that resulted in the country’s first coalition government for 80 years.
+
+As Iglesias told the Guardian in 2014, Podemos’s philosophy was far from complex. “It’s citizens doing politics,” he said. “If the citizens don’t get involved in politics, others will. And that opens the door to them robbing you of democracy, your rights and your wallet.”
+
+But for all its beguilingly simple and noble aims, the party has always been rife with factionalism. In the words of one commentator back in 2016, Podemos was “a half-formed political animal, a coalition of pretty varied interests that’s kept together by electoral success and by the drive to occupy new space”.
+
+![Pablo Iglesias speaks into a microphone while gesturing, surrounded by a large campaign rally crowd](https://i.guim.co.uk/img/media/33dd436711c8cca9db94ab0b753c0058561e0ce1/0_0_4113_3012/master/4113.jpg?width=445&dpr=1&s=none&crop=none)
+
+Other less charitable observers might also have added that it has often been too busy staking out the moral high ground to keep an eye on the political foreground.
+
+Podemos’s internal divisions became more apparent as time went on: while Iglesias spent a long time arguing that his party needed to stay true to its roots as a popular protest movement, his then No 2, Iñigo Errejón, advocated a more pragmatic approach to winning political power.
+
+Errejón, who co-founded Podemos, stepped down as an MP for the party in 2019 and joined the leftwing Más Madrid platform. He eventually abandoned politics in October 2024 after facing sexual assault allegations, which he has denied.
+
+![Iñigo Errejón smiles and claps while speaking at a podium in parliament](https://i.guim.co.uk/img/media/99fd79b935ec96743f62a10ffc5e20c76da29915/0_0_4703_3140/master/4703.jpg?width=445&dpr=1&s=none&crop=none)
+
+Astrid Barrio, a political science professor at the University of Valencia, said the rifts and rivalries within the party had damaged its standing and its refusal to run alongside the leftwing Broad Front coalition in Sunday’s election had backfired.
+
+“The fact that they ran separately … proved very costly,” she said. “Projecting internal division to the electorate always yields negative results. Looking at the longer term, Podemos has suffered from numerous internal rifts and breakups; some of its founders have even left.”
+
+Barrio also questioned the wisdom of Iglesias’s decision to step down as deputy prime minister in 2021 in order to launch an unsuccessful campaign to become president of the Madrid region. “That’s highly unusual; you’re either working within the institutions or agitating from the streets, so trying to do both is inherently contradictory, and the electorate saw it that way,” she said.
+
+Podemos went on to find itself the target of intense scrutiny and anger after the sexual consent law that Montero championed during her time as equality minister led to some convicted offenders having their sentences reduced.
+
+![Pablo Iglesias claps beside Irene Montero, with a cheering crowd and flags behind them at night](https://i.guim.co.uk/img/media/6f5787a1294890287a140447a3c7ca084788f5e6/1221_19_4108_3286/master/4108.jpg?width=445&dpr=1&s=none&crop=none)
+
+“There’s a whole range of factors that explain why a party that achieved such magnificent results during the electoral cycle between 2015 and 2019 now finds itself on the verge of disappearing,” Barrio said.
+
+Irene de Miguel, who has quit as Podemos’s leader in the south-west region of Extremadura, said the party had been profoundly shaken by the sheer scale of mud-slinging, harassment and lawfare directed at it.
+
+“I think all the attacks the party has faced – in the media, the courts and the political arena; all the falsehoods, lies, disinformation and accusations – caused a great deal of damage,” she said. “And that affected not only public opinion but also the party leadership, which has become increasingly isolated.”
+
+De Miguel, who is launching a new leftwing party in Extremadura called Agila, said Podemos’s refusal to run on a joint ticket with the Broad Front had angered many grassroots members. She also said the party had lost its way and become “an increasingly self-referential space with a narrower vision that speaks only to a minority”.
+
+![Irene de Miguel speaks at a wooden podium during a parliamentary debate](https://i.guim.co.uk/img/media/dbaac9163283481055118e2286a2660af7661489/0_0_5388_3591/master/5388.jpg?width=445&dpr=1&s=none&crop=none)
+
+She said she left Podemos because it had become inflexible, centralised and unwilling to listen to regional voices, and said all those who had been involved with the party, herself included, needed to engage in some refection and self-criticism.
+
+“There are still many people who want this country to be one with more rights and more freedoms,” she said. “And in that sense I think this experience offers us some valuable lessons.”
+
+After Podemos’s disastrous performance on Sunday, heaven suddenly appears more impregnable than ever. But whatever its future prospects, no one can deny that the party did, for a while at least, live up to the promise of its name.
+
+“The early years of Podemos were incredible,” De Miguel said. “There was such political fervour … and we showed it really is possible to enter a parliament that had been tightly locked shut by a two-party system, and to throw open the doors and windows to let in some fresh air.”
