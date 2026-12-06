@@ -1,0 +1,162 @@
+---
+title: Last year it was the site of Australia’s worst terror attack. This year Bondi
+  beach saw tears, laughter – and defiance
+source_url: https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb
+source_site: The Guardian
+source_slug: guardian
+description: Anthony Albanese tells crowd ‘you do not stand alone’ as thousands come
+  to remember lives lost at Hanukah celebration on 14 December
+image: https://i.guim.co.uk/img/media/348ac046ccbe014f00c14e6ad6b1183522d9478a/13_0_1350_1080/master/1350.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=72111bf717dc2ed5011b588010090281
+published: '2026-12-06T00:00:00Z'
+scraped_at: '2026-12-06T11:45:28Z'
+categories:
+- UK
+- News & Politics
+- Comedy & Entertainment
+people:
+- Ahmed Al Ahmed
+- Alana Wright
+- Alex Ryvchin
+- Angus Taylor
+- Anthony Albanese
+- Anthony Minichiello
+- Boris
+- Cesar Barraza
+- Chris Minns
+- Eli Schlanger
+- Gefen Bitton
+- Hanukah
+- Michele Goldman
+- Nathan
+- Nicole
+- Pauline Hanson
+- Rabbi Leibel Lazaroff
+- Rabbi Yehoram Ulman
+- Reuven Morrison
+- Sam Mostyn
+- Sofia Gurman
+- Terror
+- Trent Robinson
+locations:
+- Australia
+- Berlin
+- Bondi Beach
+- Bondi Beach Park
+- Brandenburg
+- Campbell Parade
+- Central Park
+- Chabad of Bondi
+- Chanukah
+- NSW
+- New York
+- South Africa
+- Sydney Opera House
+- Tehran
+organisations:
+- Chabad of Bondi
+- Executive Council of Australian Jewry
+- Guardian Australia
+- Jewish Education Matters
+- NSW Jewish Board of Deputies
+- Sydney Roosters
+---
+
+Twelve months ago, a Hanukah celebration at Sydney’s Bondi beach became the site of Australia’s worst terror attack. On Sunday, the same place was home to the largest Jewish gathering in the nation’s history.
+
+About 15,000 people gathered at Bondi Beach Park on Sunday evening for the event, titled “We Are One – From Darkness to Light”. Thousands of others gathered in areas outside the park.
+
+They were there to remember the lives lost in the 14 December attack, and find a way through collective grief to a celebration of Jewish identity.
+
+Fifteen people were killed in a terrorist attack at the Chanukah by the Sea event on 14 December. A 90-year-old Holocaust survivor, one of dozens injured in the attack, died last month.
+
+![Prime minister Anthony Albanese and governor general Sam Mostyn arrive.](https://i.guim.co.uk/img/media/45b9eb10df86ea26ad8449c32c8155eb6a6c6ed1/0_0_1047_698/master/1047.jpg?width=445&dpr=1&s=none&crop=none)
+
+The commemorations began with a minute of silence for the victims, introduced by Bondi survivor Alana Wright and beamed to televisions across the nation.
+
+The loved ones of the people who died sat in the front row alongside survivors, united forever by that fateful day.
+
+The prime minister, Anthony Albanese, was among those to address the crowd. Albanese was booed when attending a commemoration event soon after the shooting, but not on this occasion.
+
+Albanese told the crowd: “you do not stand alone”.
+
+“Tonight we should have been in the midst of just another Chanukah by the Sea … Both beautiful and beautifully unremarkable. But it is not,” he said. “You are a remarkable part of our country and you should never have known pain like this.
+
+“The menorah has been lit in the world’s most iconic places for all to see, from Central Park in New York to the Brandenburg gate in Berlin, and right here at Bondi beach. Last year, hatred tried to take away this moment from you. This year we are bringing that light back.”
+
+![Prime minister Anthony Albanese attempted to light a menorah candle.](https://i.guim.co.uk/img/media/a9c20d48b265ed97f0e5102d76c45f7922fcbc29/106_0_1064_851/master/1064.jpg?width=445&dpr=1&s=none&crop=none)
+
+## NSW premier and opposition leader address crowd
+
+The premier, Chris Minns, said to resounding cheers that attendees had fulfilled the wish of the organisers – they had “reclaimed Bondi Beach”. This year’s event was organised by the Chabad of Bondi centre, the same organisers behind last year’s Chanukah by the Sea event.
+
+“With your attendance, with your defiance, with your strength, you’ve shown that these hateful people will not win,” he said.
+
+Minns received a standing ovation.
+
+The opposition leader, Angus Taylor, made a fiery address where he promised to “rid this nation of the evil of antisemitism”.
+
+“Let me assure you of my resolve. The antisemitic marches will end. The hate preachers will be booted out and kept out. And Tehran’s agents of influence must be stopped.”
+
+![Pauline Hanson arrives at the event.](https://i.guim.co.uk/img/media/ad78afea0b6a962d506d95b834bb493f33ee8318/126_0_1261_1009/master/1261.jpg?width=445&dpr=1&s=none&crop=none)
+
+## ‘Terror tried to tear us apart’
+
+Rabbi Yehoram Ulman, the chief rabbi of the Chabad of Bondi, addressed the crowd as the sun began to set, and recalled the loss of his friends and son-in-law, Rabbi Eli Schlanger.
+
+“This attack was aimed at Jews, but it has wounded our whole nation, and in the face of it I have seen Australians come together in ways we must never lose,” he said.
+
+“Terror tried to tear us apart. Look around you tonight. We’ve come together in greater numbers than ever.
+
+“The loved ones that were lost would want us to sing, to smile and to live. When we celebrate life, we are not leaving them behind. We are carrying them with us.”
+
+With that, the menorah was lit, and musicians took to the stage. It was time to dance.
+
+![Thousands gathered for the event.](https://i.guim.co.uk/img/media/89273cb594e6a035e478c25fff68a850b9f683e1/157_0_4686_3750/master/4686.jpg?width=445&dpr=1&s=none&crop=none)
+
+## ‘Life is about joy’
+
+After the musical performance, Alex Ryvchin, co-chief executive of the Executive Council of Australian Jewry and host, returned wearing a festive woollen jumper which read “let’s get lit” above a menorah.
+
+after newsletter promotion
+
+“I was filled with doubt as to whether I should wear this but … Hanukah is about joy,” he said. “Life is about joy. Otherwise what the hell’s the point of it all?”
+
+As the crowds filtered in from 5pm, they were greeted by children from Jewish Education Matters in colourful T-shirts and kippahs, handing out stickers reading “I did a mitzvah”, and volunteers distributing jam donuts.
+
+Among them was 11-year-old Nathan, who delivered one of the blessings. He and his mother, Nicole migrated to Australia from South Africa and were due to receive their citizenship next week.
+
+“Giving kindness to the world is how we light up the world,” Nicole said. “That’s all we can do … We arrived in Australia at a very hard time to be Jewish. It shook us, but we’ve got a strong community, and we have to hope that continues.”
+
+The governor general, Sam Mostyn, also addressed the crowd, as did Sydney Roosters full-back, Anthony Minichiello, and the team’s head coach Trent Robinson. Medals and certificates were presented to Israeli national Gefen Bitton, Ahmed Al Ahmed and detective senior constable Cesar Barraza for their bravery during the attack.
+
+Boris and Sofia Gurman and Reuven Morrison received posthumous honours.
+
+![Attendees watch musical performances during the event.](https://i.guim.co.uk/img/media/717a3065b82f825c66e96c4a8f4bf7311492897a/129_0_1293_1035/master/1293.jpg?width=445&dpr=1&s=none&crop=none)
+
+The event concluded with a musical performance from Rabbi Leibel Lazaroff, a Texan who was one of the organisers of last year’s event. He helped a wounded police officer before being repeatedly shot. Eight days later, he was discharged from hospital and went straight to the Sydney Opera House to play onstage at a national day of mourning.
+
+Lazaroff promised last year he would return to Australia for Hanukah – this time, for a celebration of survival. Amid tears and hugs, children danced to the music on their parents’ shoulders. Friends waved their phone lights in the air and embraced. There was laughter amid the tears.
+
+## ‘We have to choose how we live our lives’
+
+Ahead of the event Ryvchin said some Jewish Australians would feel “apprehensive” to attend public gatherings but added “ultimately, we have to choose how we live our lives”.
+
+A major tactical operation was in place at Bondi from Sunday afternoon, with dozens of police officers stationed throughout the area, including armed response command carrying long arms weapons and snipers stationed at adjacent buildings.
+
+![Police snipers positioned on the roof of the Bondi Pavilion.](https://i.guim.co.uk/img/media/e5d955514893bf6f2b8f95d15491cfd7dee2ae1c/0_0_1583_1055/master/1583.jpg?width=445&dpr=1&s=none&crop=none)
+
+At about 3pm, parts of Campbell Parade were shut off to the public as specialist officers from the rescue and bomb disposal unit attended and examined a fridge in the park and a car parked on the street.
+
+A 32-year-old man was arrested, and the area was deemed safe. Curious tourists in wet bathers were directed away from the stage, and police helicopters circled overhead – the new normal for a part of Sydney that had been better known for its crisp blue water and laid-back village community.
+
+NSW police are deploying more than 2,000 officers across the state for the Hanukah period, which began on Friday, until the anniversary of the attack.
+
+“From a safety point of view, this will be the safest place you could be in the country,” Ryvchin told reporters at Bondi on Sunday morning. “In the Jewish tradition, 12 months after a death, you are compelled to cease to mourn. That means we’ll never forget what happened here … but it’s time to start experiencing joy once more.”
+
+The CEO of the NSW Jewish Board of Deputies, Michele Goldman, told Guardian Australia on the sidelines of the event that it had been a “very challenging year”, and there was still a lot of “pain, grief, loss and trauma in the community”.
+
+But she said Hanukah was a celebration of light – a time for joy.
+
+“I think it will really feed the souls of the community to come together,” she said.
+
+“It’s a challenging thing to balance a festival that is about joy and celebration with something so horrific that happened at this time and in this place. But unfortunately, the Jewish community has had lots of practice at doing this over thousands of years.”

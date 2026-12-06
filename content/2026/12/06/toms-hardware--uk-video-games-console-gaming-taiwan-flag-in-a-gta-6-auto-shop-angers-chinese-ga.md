@@ -1,0 +1,71 @@
+---
+title: Taiwan flag in a GTA 6 auto shop angers Chinese gamers — state media outlet
+  Global Times criticizes a game that's illegal to purchase or play in China
+source_url: https://www.tomshardware.com/uk/video-games/console-gaming/taiwan-flag-in-a-gta-6-auto-shop-angers-chinese-gamers-state-media-outlet-global-times-criticizes-a-game-thats-illegal-to-purchase-or-play-in-china
+source_site: Tom's Hardware
+source_slug: toms-hardware
+description: Chinese gamers, who officially do not have access to the GTA franchise
+  because it's not licensed in China, are complaining about the presence of a Taiwanese
+  flag in a minor auto shop in Vice City.
+image: https://cdn.mos.cms.futurecdn.net/HhSDJvHi67B94YDpvtNjcN-1920-80.png
+published: '2026-12-06T00:00:00Z'
+scraped_at: '2026-12-06T11:45:24Z'
+categories:
+- Technology & Software
+- Hardware
+- Video Gaming
+people:
+- Emilio
+- Jason
+- Jowi Morales
+- Lectro
+- Lucia
+- Tom
+locations:
+- Argentina
+- Austria
+- Brazil
+- Canada
+- China
+- Colombia
+- Costa Rica
+- Cuba
+- Downtown Vice City
+- Emilio’s Auto Center
+- France
+- Italy
+- Rockridge
+- Taiwan
+- Venezuela
+- Vice City
+organisations:
+- GTA VI
+- Global Times
+- Google News
+- Jowi Morales
+- KFC Spain
+- National Library of France
+- Rockstar
+---
+
+![Emilio&#039;s Auto Center in Vice City](https://cdn.mos.cms.futurecdn.net/HhSDJvHi67B94YDpvtNjcN-1920-80.png)
+
+GTA VI has been thrust into tensions over international geopolitics after gamers discovered an auto shop in Vice City that featured a Taiwanese flag alongside the flags of other countries, leading the country's state mouthpiece Global Times to run a story about the complaints. The GTA franchise is known for the various controversies it has been through, including the egregious amounts of violence in the game, as well as hidden sexual content that modders were able to unlock. GTA VI, its latest and biggest release, is no stranger to this, with some people complaining about GTA VI’s relationship mechanics, among other things. But the flag of Taiwan has raised another type of issue in China, where the game can't even be legally purchased or played.
+
+Players can see Taiwan’s flag in Emilio’s Auto Center in Rockridge, northwest of Downtown Vice City, alongside the flags of other nations including Cuba, Italy, Costa Rica, Argentina, Colombia, Austria, France, Venezuela, Brazil, Canada, and a couple more that don’t seem to be national flags. This raised the ire of some Chinese gamers, saying that a “regional” flag should not be placed among other national flags. On the other hand, some Taiwanese gamers celebrated being represented in the game. The shop itself is not a major plot point in the title — aside from letting Jason or Lucia gas up their vehicle, the only other special thing about it is that Emilio’s Lectro, a Standout Race Bike, could be found in a locked garage behind it.
+
+The only reason the issue has become contentious is that some gamers noticed it and posted about it on social media, which was subsequently picked up by some Chinese gamers who aired their grievances. It reportedly took about a few more days before mainstream Chinese media saw the story, which led to state mouthpiece Global Times running a story about the complaints.
+
+What’s ironic, though, is that the GTA franchise never received a license to be distributed in China because of violence, drugs, sexual content, and swearing, meaning it’s not even officially available there. Rockstar has not said anything about the issue yet, but it would make sense for a shop placed in a region with a significant number of immigrants to have flags based on its customer base. It remains to be seen if the company will address the issue and change or remove the Taiwan flag, but doing so will likely elicit a passionate response from its player base.
+
+The backlash from Chinese gamers is just another controversy that GTA will add to its belt, much like how its disc-less launch led to KFC Spain making disc-shaped fried chicken to assuage the feelings of broken-hearted fans. However, this also shows the cultural impact of the game across the globe, with the company recognizing this and submitting its unseen archive to the National Library of France for preservation.
+
+
+
+*Download the Tom's Hardware app for up-to-the-minute updates on* * iOS* * and* * Android**. Also follow* * Tom's Hardware on Google News**, or* * add us as a preferred source**, to get our latest news, analysis, & reviews in your feeds.*
+
+Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
+
+![Jowi Morales](https://cdn.mos.cms.futurecdn.net/gM7E2WSDg2wgCFoaDPz9yK-140-80.jpg)
+
+Jowi Morales is a tech enthusiast with years of experience working in the industry. He’s been writing with several tech publications since 2021, where he’s been interested in tech hardware and consumer electronics.
