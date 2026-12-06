@@ -1,0 +1,72 @@
+---
+title: At least 300 companies routed $108 million in Nvidia GPUs to Russia despite
+  sanctions — chips later found in AI drones and cruise missiles, Jetson chips discovered
+  in wreckage
+source_url: https://www.tomshardware.com/uk/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage
+source_site: Tom's Hardware
+source_slug: toms-hardware
+description: Over 300 companies have sent Nvidia chips into Russia, although most
+  of them have only exported the products once.
+image: https://cdn.mos.cms.futurecdn.net/yosPLoq34bH7MmNchxwuse-1920-80.jpg
+published: '2026-12-06T00:00:00Z'
+scraped_at: '2026-12-06T20:24:33Z'
+categories:
+- Technology & Software
+- Hardware
+- Business & Entrepreneurship
+people:
+- Jensen Huang
+- Jowi Morales
+- Tom
+locations:
+- China
+- Finland
+- Hong Kong
+- Kremlin
+- Moscow
+- Russia
+- Serbia
+- Thailand
+- U.S
+- Ukraine
+- United Arab Emirates
+- Washington
+organisations:
+- AI
+- AMD
+- Analog Devices
+- Eaton
+- Google News
+- House
+- Infineon Technologies
+- Intel
+- Jowi Morales
+- Kyocera
+- Nvidia
+- ON Semiconductor
+- PCB
+- Senate
+- Texas Instruments
+- U.S. Congress
+- Yle
+---
+
+![a PCB found from a wreckage of a Russian cruise missile that hit Ukraine](https://cdn.mos.cms.futurecdn.net/yosPLoq34bH7MmNchxwuse-1920-80.jpg)
+
+Nvidia is facing a massive investigation into how China can get its most advanced chips despite Washington’s efforts to control their exports. However, it seems this isn’t the company’s only problem, as an investigation sponsored by Finland's public broadcaster Yle [machine translated] discovered that at least $108 million worth of Nvidia parts have ended up in Russia, despite sanctions. The report cited customs data showing the chips that Russia needed for the production of drones, missiles, satellites, and military AI were being routed through intermediaries circumventing Western sanctions.
+
+While these parts may not be the most powerful AI chips like those Chinese tech companies covet, they’ve apparently been used in Russia’s invasion of Ukraine, with the Ukraine intelligence agency noting that at least nine Nvidia components have been found in AI drones and cruise missiles that have hit the country. The report does not directly implicate Nvidia in sanction busting, though. Instead, it noted that at least 300 companies from the United Arab Emirates, Thailand, Serbia, China, and even Finland itself have imported Nvidia chips to Moscow. However, the publication said that most of the firms that were investigated “carried out only one export of Nvidia products to Russia,” indicating the sophistication of the Kremlin’s smuggling operations.
+
+Chip smuggling into Russia isn’t exactly news, as this has been reported as far back as 2024, when it was reported that the country bought $1.7 billion worth of Intel and AMD chips in 2023, while an additional $4 billion of U.S. chips shipped to Moscow were traced to a Hong Kong address. Still, this isn’t a welcome development for the company, especially as the company and its founder, Jensen Huang, are facing intense scrutiny presently, from both the House and Senate as the U.S. Congress is looking into allegations of chip diversion into China.
+
+It’s unclear which Nvidia chips made their way into Russia, but Ukrainian intelligence found several Nvidia Jetson chips from the wreckage of Russian drones and missiles. While these may not be as potent as the H100 or GB300 chips that often make headlines, they’re still powerful enough for edge AI applications, giving Russian weapons more capability to strike targets. Nvidia chips aren’t the only components from an American company that have been found in Russian weapons. Parts from Texas Instruments, ON Semiconductor, Analog Devices, Infineon Technologies, Kyocera, Eaton, and more are also listed in the Ukrainian database, meaning this is a wider problem involving export controls and not just an issue with a single company.
+
+
+
+*Download the Tom's Hardware app for up-to-the-minute updates on* * iOS* * and* * Android**. Also follow* * Tom's Hardware on Google News**, or* * add us as a preferred source**, to get our latest news, analysis, & reviews in your feeds.*
+
+Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
+
+![Jowi Morales](https://cdn.mos.cms.futurecdn.net/gM7E2WSDg2wgCFoaDPz9yK-140-80.jpg)
+
+Jowi Morales is a tech enthusiast with years of experience working in the industry. He’s been writing with several tech publications since 2021, where he’s been interested in tech hardware and consumer electronics.

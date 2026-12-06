@@ -1,0 +1,67 @@
+---
+title: Father of man who died from apricot kernel poisoning calls for ban in UK
+source_url: https://www.theguardian.com/uk-news/2026/dec/06/apricot-kernel-poisoning-father-calls-for-ban-sale-uk
+source_site: The Guardian
+source_slug: guardian
+description: Joe Robinson, 26, died from cyanide poisoning after accidentally overdosing
+  on health supplement containing kernel extract
+image: https://i.guim.co.uk/img/media/11c71f0032f9b5c43fee2074c614ce877ef8756c/386_0_4320_3456/master/4320.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=805d2290dc475cad79c4fc45b92873f1
+published: '2026-12-06T00:00:00Z'
+scraped_at: '2026-12-06T20:24:36Z'
+categories:
+- UK
+- News & Politics
+- Science
+people:
+- Joe Robinson
+- Phil Robinson
+- Sarah Murphy
+locations:
+- Australia
+- Cheshire
+- England
+- Leighton
+- New Zealand
+- UK
+organisations:
+- Cheshire
+- DHSC
+- Daily Mail
+- Department of Health and Social Care
+- FSA
+- Food Standards Agency
+- Robinson
+- UK HealthHouse
+---
+
+The father of a 26-year-old man who died after consuming too many apricot kernels in a health supplement has called for them to be banned from sale in the UK.
+
+Joe Robinson accidentally overdosed on capsules containing apricot kernel extract, leading to his death by cyanide poisoning.
+
+An inquest in August heard that on the evening of 26 January, Robinson became unwell, cold and shivery and vomited. He was found unresponsive with his head close to the open door of his bedroom.
+
+Paramedics attended and took Robinson to Leighton hospital in Cheshire where medics heard he had been taking apricot kernels, which are marketed as a natural superfood product with claimed skin exfoliation properties, “as he believed they would benefit his health”. Despite resuscitation attempts, he died the following morning.
+
+Sarah Murphy, an assistant coroner for Cheshire, said: “There was no warning on the label of the apricot kernels or on the site where he purchased the apricot kernels, that there was a risk of cyanide poisoning if they were taken in excess of the recommended dosage.”
+
+After concluding the inquest, Murphy issued a prevention of future deaths report to the Department of Health and Social Care (DHSC) and to UK HealthHouse, a health and wellness retailer.
+
+Murphy wrote: “I am concerned about the labelling on apricot kernels and that there is no legal requirement under the Food Supplements (England) Regulations 2003 to state on the label that there is a risk of cyanide poisoning if the recommended dosage is exceeded.”
+
+But Robinson’s father told the Daily Mail his family would like to see apricot kernels banned from sale entirely in the UK.
+
+Phil Robinson said: “I agree with what the coroner said to the government but we’re not happy with the government response so far. They are not doing anything. We would like them banned here like they are in New Zealand and Australia.”
+
+His son had been health-conscious and fit, he said. “Joe was into supplements and he went to the gym. He only drank bottled water and was into health and fitness. He had seen online that these were beneficial. He did eat a lot of them.”
+
+The DHSC said last month that while a range of regulatory safeguards and consumer advice were already in place for apricot kernels, the Food Standards Agency (FSA) was “considering” whether existing information on the risk of cyanide poisoning could be made more accessible.
+
+after newsletter promotion
+
+It added that the FSA had not been made aware of additional deaths or illnesses from exposure to hydrogen cyanide.
+
+The DHSC said the label on the product Robinson bought complied with labelling requirements to set out the recommended daily dose and a warning not to exceed that dose.
+
+UK HealthHouse told the coroner it had limited the amount of apricot-kernel capsules people could buy and added two warnings, one on the label and one on the listing, about cyanide.
+
+It also lowered the daily dosage from one to two capsules to one capsule, which it said was “well below the recommended allowance” according to FSA guidance.
