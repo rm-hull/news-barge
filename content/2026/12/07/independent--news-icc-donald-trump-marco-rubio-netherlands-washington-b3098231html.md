@@ -1,0 +1,77 @@
+---
+title: ICC is willing to talk to the US about sanctions but will not concede independence
+source_url: https://www.independent.co.uk/news/icc-donald-trump-marco-rubio-netherlands-washington-b3098231.html
+source_site: The Independent
+source_slug: independent
+description: The International Criminal Court is open to talks with the United States
+  to ease sanctions imposed by the Trump administration
+image: https://static.independent.co.uk/2026/12/07/16/Netherlands_ICC_Annual_Meeting_56748.jpg?width=1200&height=800&crop=1200:800
+published: '2026-12-07T00:00:00Z'
+scraped_at: '2026-12-08T04:18:45Z'
+categories:
+- News & Politics
+- UK
+- Society & Culture
+people:
+- De Hoon
+- Deborah Ruiz Verduzco
+- Donald Trump
+- Marco Rubio
+- Marieke de Hoon
+- Osvaldo Zavala Giler
+- Tomoko Akane
+locations:
+- Afghanistan
+- Chad
+- The Hague
+- U.S
+- US
+- United States
+- Washington
+organisations:
+- AP
+- European Central Bank
+- ICC
+- International Criminal Court
+- The Associated Press
+- Trust Fund for Victims
+- University of Amsterdam
+---
+
+The International Criminal Court is open to talks with the United States in an effort to ease the Trump administration's crippling sanctions but won’t compromise its independence, according to a resolution passed Monday.
+
+The global tribunal wrapped up its annual governance meeting with a unanimous resolution creating a group to encourage “constructive and inclusive dialogue” with countries outside the court. Supporters had worried for weeks that diplomats might offer substantial concessions to Washington, which has threatened to dismantle the court.
+
+“It took more than half a century to build, brick by brick, a permanent international court dedicated to ending impunity. Today, that court is under attack, as are the civil society organizations that helped bring it into being,” the court’s president, Tomoko Akane, said in her opening address last week. She echoed language by Secretary of State Marco Rubio, who said the U.S. wanted to dismantle the court “brick by brick.”
+
+The US has sanctioned the entire institution
+
+The ICC was established in 2002 as the world’s permanent court of last resort to prosecute suspects accused of the most heinous atrocities: genocide, war crimes, crimes against humanity and the crime of aggression.
+
+One of President Donald Trump’s first moves after taking office for the second time was to issue an executive order sanctioning the court’s then-chief prosecutor. Trump objected to the court’s investigations into U.S. military actions in Afghanistan and its arrest warrants issued for top Israeli officials.
+
+Hundreds of diplomats, lawyers and activists gathered in The Hague last week for the annual gathering. Thirteen current and former court staff members are under sanctions that restrict their access to financial services and bar them from entering the United States. In October, the U.S. hit the court as a whole with sanctions.
+
+The outcome of the meeting is seen as a refusal to concede
+
+"This draws a very clear line that it's unacceptable to sanction judges like they are terrorists,” Marieke de Hoon, professor of international criminal law at the University of Amsterdam, told The Associated Press.
+
+There were concerns that some countries might push for concessions. Talking points were circulated that included restricting the court’s jurisdiction and removing the ability to prosecute sitting heads of state, demands that the U.S. has made.
+
+De Hoon said the final resolution leaves room for the court to explore ways to ease the sanctions. A six-month grace period for the most severe measures ends in April.
+
+While the court has made strides in insulting itself from the impact of the sanctions — all staff members now have a European bank account and the institution is only using euros for transactions — it has yet to finalize a backup plan when the ICC loses access to its own bank account in four months.
+
+The court and its advocates are looking to the European Central Bank as an alternative. In his opening address, the court's registrar, Osvaldo Zavala Giler, urged member states “to provide the court with a sovereign banking solution that would ensure access to the most essential financial services.”
+
+On Sunday, about 100 supporters marched across The Hague from the convention center where the annual meeting was held to the court in a show of solidarity.
+
+Trump’s sanctions are already hitting the court and crime victims
+
+The sanctions cut the court off from U.S.-based financial and technology services, prevent it from using U.S. dollars and have delayed payments to victims of crimes.
+
+“Victims who have waited for years for justice are continuing to wait,” Deborah Ruiz Verduzco, the director of the court’s Trust Fund for Victims, told the AP. Her team oversees the implementation of reparation orders at the court, ensuring that victims and communities get the financial compensation that is owed to them.
+
+One project to provide medical services to victims was delayed by more than a year after a partner organization had to withdraw because of sanctions.
+
+In the past year, seven countries have announced plans to withdraw from the court. Chad specifically cited U.S. pressure in its decision to leave.

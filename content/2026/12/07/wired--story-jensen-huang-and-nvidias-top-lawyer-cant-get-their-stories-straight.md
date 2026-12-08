@@ -1,0 +1,66 @@
+---
+title: Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight
+source_url: https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/
+source_site: Wired
+source_slug: wired
+description: In congressional testimony released Monday, Tim Teter offered a more
+  cautious account than Jensen Huang of Nvidia’s efforts to comply with US export
+  controls.
+image: https://media.wired.com/photos/6b173000b057655168ceca47/191:100/w_1280,c_limit/7-Times-Nvidias-Top-Lawyer-Contradicted-Jensen-Huang-Business-2307294462.jpg
+published: '2026-12-07T00:00:00Z'
+scraped_at: '2026-12-08T04:20:07Z'
+categories:
+- Technology & Software
+- Science
+- Business & Entrepreneurship
+people:
+- Alice Huang
+- Donald Trump
+- Gregory Meeks
+- Jensen Huang
+- Megaspeed
+- Tim Teter
+locations:
+- China
+- Megaspeed
+- US
+organisations:
+- Chinese Communist Party
+- House Foreign Affairs Committee
+- Justice and Commerce Departments
+- Megaspeed
+- Nvidia
+- Select Committee
+---
+
+Nvidia general counsel Tim Teter’s account of how the chipmaker complied with US export controls differed in several key respects from that of CEO Jensen Huang, according to congressional testimony made public on Monday.
+
+Teter downplayed both his own responsibility for overseeing compliance and Nvidia’s ability to trace the location of its chips. He also offered a different account of what Huang knew about Megaspeed, an Nvidia customer that US authorities are investigating for potentially diverting semiconductors to China.
+
+Teter’s testimony last week before the House Foreign Affairs Committee and the Select Committee on the Chinese Communist Party raises fresh questions about Huang’s ability to lead Nvidia as it navigates increasingly complex national security challenges.
+
+Teter told lawmakers that Huang “has the broadest scope of any CEO I've ever heard” of in terms of the depth of technology, business, and geopolitical information he needs to remember. “From time to time, I have been surprised, I don't know why I should be, but surprised when I say something to him that I think he knows and he doesn't,” Teter added.
+
+Teter acknowledged having “personal feelings” about Huang’s failure to disclose his extramarital affairs before the media reported on them. But he said he hadn’t considered resigning over his frustration and expressed continued admiration for the CEO. “He is, no matter what you want to say about these events, he was—and is—a true visionary technologist, extraordinary,” Teter said.
+
+| Got a Tip? |
+| --- |
+| Are you a current or former Nvidia employee who has information to share? We’d like to hear from you. Using a nonwork phone or computer, contact the reporter securely on Signal at Peard33.24 |
+
+The general counsel testified last Wednesday, between Huang’s congressional hearings on Tuesday and Thursday. The CEO is scheduled to appear at another closed-door hearing this Thursday.
+
+Huang gave several conflicting answers during his two congressional appearances last week. Teter’s testimony further muddles the picture of what Nvidia’s leadership knew about potentially illicit chip sales and what the company did to try to stop them. Although US president Donald Trump has backed Huang’s return as CEO, he continues to face scrutiny on multiple legal and regulatory fronts.
+
+Teter repeatedly characterized export control compliance as a “team effort,” pushing back on Huang’s assertion that the chief counsel bore “ultimate responsibility” for it. “I would say the compliance committee [on Nvidia’s board] is the one that came closest to addressing compliance companywide,” Teter said.
+
+Teter also disputed Huang’s claim that Nvidia knew the location of every chip it sold to Megaspeed. “Every one? No,” Teter said. “These aren't products that have an inherent tracking mechanism in them.”
+
+Huang, who continued an affair with Megaspeed executive Alice Huang even after Nvidia barred sales to the company, told lawmakers he didn’t know when or why the restriction was imposed. But Teter said he had informed Huang “right away” when Nvidia imposed the ban in October 2025 and thought “the reason was pretty clear,” explaining that Megaspeed had denied Nvidia’s request to conduct an inventory inspection. (In a statement last month, the Justice and Commerce Departments said Nvidia banned Megaspeed in June 2025. The departments didn’t immediately respond to a request to clarify.)
+
+Teter and Huang also gave differing accounts of how rigorously Nvidia vetted prospective chip buyers and when the company began planning to strengthen its customer monitoring efforts. Nvidia recently announced it would hire its first chief compliance officer. Teter told lawmakers that the position would have a degree of independence from Huang.
+
+“That person will report to the CEO on day-to-day matters,” he said. “My expectation is that the chief compliance oﬃcer won't be able to be fired or hired or have their pay set unilaterally by the CEO, that the board will be required to give advice and consent. And the chief compliance oﬃcer will also report to the board.”
+
+Teter pushed back when Representative Gregory Meeks suggested that “it took an international scandal, which potentially threatens” national security for Nvidia to hire for the role.
+
+“It's a perfect time,” Teter responded. “Maybe a few years ago it wouldn't have made as much sense, but with who we are today and all the diﬀerent things we're involved in, it's just extraordinary. Nvidia seems to be in the middle of everything. It's almost dizzying.”

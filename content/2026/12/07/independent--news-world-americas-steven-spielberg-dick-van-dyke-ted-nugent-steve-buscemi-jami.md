@@ -1,0 +1,314 @@
+---
+title: Celebrity birthdays for the week of Dec. 13-19 include Taylor Swift, Steven
+  Spielberg and Alana Haim
+source_url: https://www.independent.co.uk/news/world/americas/steven-spielberg-dick-van-dyke-ted-nugent-steve-buscemi-jamie-foxx-b3098321.html
+source_site: The Independent
+source_slug: independent
+description: Celebrities having birthdays during the week of Dec. 13-19 include singer-songwriter
+  Taylor Swift, actor-comedian Jamie Foxx and TV personality Debbie Matenopoulos
+image: https://static.independent.co.uk/2026/12/07/18/2_26_Women_in_Entertainment_Breakfast_Gala_32911.jpg?width=1200&height=800&crop=1200:800
+published: '2026-12-07T00:00:00Z'
+scraped_at: '2026-12-08T04:18:41Z'
+categories:
+- News & Politics
+- UK
+- Comedy & Entertainment
+- Film & TV
+people:
+- A Chorus Line
+- Adam Brody
+- Alana Haim
+- Alejandro Sanz
+- Alison LaPlaca
+- Alyssa Milano
+- Amanda Setton
+- Amy Lee
+- Anna Popplewell
+- Archie Kao
+- Armin Mueller-Stahl
+- Ashley Benson
+- Avatar
+- Bananarama
+- Barry Livingston
+- Baywatch
+- Ben Goldwasser
+- Benjamin Bratt
+- Benny Andersson
+- Bill Pullman
+- Billie Eilish
+- Billy Gibbons
+- Boston Legal
+- Brad Pitt
+- Breaking Bad
+- Brian Dalyrimple
+- Bridgit Mendler
+- Brooklyn South
+- Brothers Phelps
+- Camilla Luddington
+- Carmine Appice
+- Casper Van Dien
+- Chelsea Hertford
+- Chris Matthews
+- Christina Aguilera
+- Cindy Birdsong
+- Claire Forlani
+- Cliff Williams
+- Cowboy Troy
+- Criss Angel
+- Cynthia Gibb
+- DJ Lethal
+- Daniel Cosgrove
+- Dave Clark
+- Dave Clark Five
+- Dave Rublin
+- Dawn
+- Debbie Matenopoulos
+- Dee Wallace
+- Dick Van Dyke
+- Don Johnson
+- Doug Phelps
+- Downton Abbey
+- Duane Propes
+- Eddie Fisher
+- Elaine Joyce
+- Elliot Easton
+- Emma Bell
+- Ernie Hudson
+- Eugene Levy
+- Evanescence
+- Family Affair
+- Forever
+- Frankie
+- Full House
+- Game of Thrones
+- Garrett Wang
+- Geoff Stults
+- George O. Gore II
+- Ghostbusters
+- Gilmore Girls
+- Giovanni Ribisi
+- Gossip Girl
+- Grace
+- Graham Rogers
+- Grey’s Anatomy
+- Guiding Light
+- Hallee Hirsh
+- Helen Slater
+- Heroes
+- Hot
+- Insurgent,” “Divergent
+- Isabella Crovetti
+- JAG
+- JB Smoove
+- Jackson Rathbone
+- Jake Gyllenhaal
+- James Kyson Lee
+- Jamie Foxx
+- Janie Fricke
+- Jeff “Skunk” Baxter
+- Jennifer Beals
+- Jessica Jones
+- Jim Bonfanti
+- Joel Brooks
+- John Davidson
+- John Larroquette Show
+- John McEuen
+- John Munson
+- Johnny Whitaker
+- Jon Tenney
+- Josh Dallas
+- Joyce Bulifant
+- Joyce Vincent-Wilson
+- Julie Taymor
+- Just Shoot Me
+- Justin Ross
+- KaDee Strickland
+- Kathy Garver
+- Katie Holmes
+- Keith Richards
+- Kimee Balmilero
+- Kito Trawick
+- Klaus Eichstadt
+- Kristy Swanson
+- Krysten Ritter
+- Laurie Holden
+- Lenny White
+- Leonard Maltin
+- Lesley Stahl
+- Limp Bizkit
+- Liv Ullmann
+- Lord of the Rings
+- Lusia Strus
+- Maisy Stella
+- Major Dad
+- Manifest
+- Marcel Spears
+- Marilyn Hassett
+- Marissa Ribisi
+- Marla Sokoloff
+- Mary Tyler Moore Show
+- Mary,” “Dumb and Dumber
+- Maude Apatow
+- Meet Joe Black
+- Melanie Chartoff
+- Mercy Street
+- Michael McCary
+- Michael Shanks
+- Michaela Watkins
+- Michelle Dockery
+- Mike Lookinland
+- Mike Mills
+- Mike Scott
+- Mikky Ekko
+- Milla Jovovich
+- Miranda Hart
+- Miranda Otto
+- Molly Price
+- Morris Day
+- Murder One
+- Murphy Brown
+- Nancy Valen
+- Nat Wolff
+- Natascha McElhone
+- Nathaniel Rateliff
+- NeNe Leakes
+- Nik Dodani
+- Paramore
+- Parker Lewis Can’t Lose
+- Paul Kaye
+- Paul Rodgers
+- Paul Simonon
+- Peter Farrelly
+- Peter “Spider
+- Pleasantville
+- Pretty Little Liars
+- Queen of the Damned
+- R.E.M
+- Rachel Griffiths
+- Raising Hope
+- Randy Houser
+- Randy Owen
+- Robert MacNaughton
+- Ron White
+- Rosa Blasi
+- Rugrats
+- Sam Robards
+- Sara Dallin
+- Sarah Paulson
+- Scott Cohen
+- Sean Patrick Thomas
+- Semisonic
+- Shannon Woodward
+- Sharon White
+- Shawn Christian
+- Shine
+- Sia
+- Sisters
+- Soul
+- Stacy
+- Star Trek
+- Stargate
+- Starship Troopers
+- Steely Dan
+- Stephan James
+- Steve Buscemi
+- Steve Forbert
+- Steven Spielberg
+- Stone Cold Steve Austin
+- Strong Medicine
+- Stuart Townsend
+- Sugar Ray
+- TV’s “Fame
+- Tara Summers
+- Taylor Swift
+- Taylor York
+- Ted Nugent
+- The Brady Bunch
+- The Closer
+- The Mayor
+- The Millers
+- The Pogues
+- Theo James
+- Third Watch
+- Tim Reid
+- Tom DeLonge
+- Tommy Steele
+- Tony Hicks
+- Tony Orlando
+- Tori Kelly
+- Tracy Byrd
+- Trophy Wife
+- Twilight
+- Tyson Beckford
+- Ugly Kid Joe
+- Ulee
+- Vampirina
+- Van Wilder
+- Vanessa Hudgens
+- Vanessa Zima
+- Vanilla Fudge
+- Wanda Hutchinson Vaughn
+- Waverly Place
+- Wendie Malick
+- Wes Studi
+- Wesley Watkins
+- Westworld
+- Wizards
+- Xander Berkeley
+- Zoe Jarman
+- Zoolander
+locations:
+- Alabama
+- Broadway
+- Chicago
+- Cleveland
+- Hawaii
+- Little Texas
+- Nashville
+- Quantico
+- The Clash
+- The O.C
+- The Time
+organisations:
+- ABBA
+- AC/DC
+- American Authors
+- Angels and Airwaves
+- Blink-182
+- Boyz II Men
+- MGMT
+- Nitty Gritty Dirt Band
+- OneRepublic
+- The Cars
+- The District
+- The Doobie Brothers
+- The Emotions
+- The Hollies
+- The Kentucky Headhunters
+- The Mindy Project
+- The Naked Brothers Band
+- The New Normal
+- The Practice
+- The Raspberries
+- The Real Housewives of Atlanta
+- The Rolling Stones
+- The Supremes
+- The Waterboys
+- The Whites
+---
+
+Celebrity birthdays for the week of Dec. 13-19:
+
+Dec. 13: Actor Dick Van Dyke is 101. Actor-singer John Davidson is 85. Actor Kathy Garver (“Family Affair”) is 81. Guitarist Jeff “Skunk” Baxter (The Doobie Brothers, Steely Dan) is 78. Singer Ted Nugent is 78. Country singer-guitarist Randy Owen of Alabama is 77. Actor Wendie Malick (“Hot in Cleveland,” “Just Shoot Me”) is 76. Singer Steve Forbert is 72. Singer Morris Day of The Time is 70. Actor Steve Buscemi is 69. Actor Johnny Whitaker (“Family Affair”) is 67. Bassist John Munson of Semisonic is 64. Reality TV star NeNe Leakes (“The New Normal,” “The Real Housewives of Atlanta”) is 60. Actor-comedian Jamie Foxx is 59. Actor Lusia Strus (“50 First Dates”) is 59. TV personality Debbie Matenopoulos is 52. Singer-guitarist Tom DeLonge of Blink-182 (and Angels and Airwaves) is 51. Actor James Kyson Lee (“Heroes”) is 51. Actor Kimee Balmilero (“Hawaii Five-0") is 47. Actor Chelsea Hertford (“Major Dad”) is 45. Singer Amy Lee of Evanescence is 45. Trumpeter Wesley Watkins of Nathaniel Rateliff and the Night Sweats is 39. Actor Marcel Spears (“The Mayor”) is 38. Singer Taylor Swift is 37. Actor Maisy Stella (“Nashville”) is 23.
+
+Dec. 14: Singer Joyce Vincent-Wilson of Tony Orlando and Dawn is 80. Actor Dee Wallace (“E.T.”) is 78. Bassist Cliff Williams of AC/DC is 77. Singer-guitarist Mike Scott of The Waterboys is 68. Singer-whistle player Peter “Spider” Stacy of The Pogues is 68. Actor Cynthia Gibb (TV’s “Fame”) is 63. Actor Nancy Valen (“Baywatch”) is 61. Actor Archie Kao (“CSI,” “Chicago P.D.”) is 57. Actor Natascha McElhone (TV’s “Californication,” film’s “The Truman Show”) is 57. Actor Michaela Watkins (“Trophy Wife,” “The New Adventures of Old Christine”) is 55. Actor Miranda Hart (“Call the Midwife”) is 54. Singer Brian Dalyrimple of Soul for Real is 51. Actor KaDee Strickland (“Private Practice”) is 51. Actor Jackson Rathbone (“Twilight” movies) is 42. Actor Vanessa Hudgens is 38. Singer Tori Kelly is 34.
+
+Dec. 15: Singer Cindy Birdsong of The Supremes is 87. Drummer Dave Clark of the Dave Clark Five is 84. Drummer Carmine Appice of Vanilla Fudge is 80. Actor Don Johnson is 77. Actor Melanie Chartoff (“Rugrats,” “Parker Lewis Can’t Lose”) is 76. Director Julie Taymor (Broadway’s “The Lion King”) is 74. Actor Justin Ross (“A Chorus Line”) is 72. Bassist Paul Simonon of The Clash is 71. Country singer Doug Phelps (The Kentucky Headhunters, Brothers Phelps) is 66. Actor Helen Slater is 63. Actor Paul Kaye (“Game of Thrones”) is 62. Actor Molly Price (“Third Watch”) is 61. Actor Garrett Wang (“Star Trek: Voyager”) is 58. Actor Michael Shanks (“Stargate SG-1”) is 56. Actor Stuart Townsend (“Queen of the Damned”) is 54. Actor Geoff Stults (“Grace and Frankie,” new “The Odd Couple”) is 50. Crowd-hyper Kito Trawick of Ghostown DJs is 49. Actor Adam Brody (“The O.C.”) is 47. Actor Michelle Dockery (“Downton Abbey”) is 45. Actor George O. Gore II (“My Wife and Kids”) is 44. Actor Camilla Luddington (“Grey’s Anatomy”) is 43. Guitarist Alana Haim of Haim is 35. Actor Maude Apatow (Film’s “Knocked Up,” TV’s “Euphoria”) is 29.
+
+Dec. 16: Actor Joyce Bulifant (“The Mary Tyler Moore Show”) is 89. Actor Liv Ullmann is 88. Journalist Lesley Stahl (“60 Minutes”) is 85. Guitarist Tony Hicks of The Hollies is 81. Singer Benny Andersson of ABBA is 80. Singer-guitarist Billy Gibbons of ZZ Top is 77. Actor Xander Berkeley (“The Walking Dead”) is 71. Actor Alison LaPlaca (“The John Larroquette Show”) is 67. Actor Sam Robards is 65. Actor Jon Tenney (“The Closer,” “Brooklyn South”) is 65. Actor Benjamin Bratt (“Private Practice,” “Law & Order”) is 63. Comedian JB Smoove (“The Millers,” “Curb Your Enthusiasm”) is 61. Actor Miranda Otto (“Lord of the Rings” films) is 59. Actor Daniel Cosgrove (“Van Wilder,” “Guiding Light”) is 56. Singer Michael McCary (Boyz II Men) is 55. Actor Krysten Ritter (“Jessica Jones,” “Breaking Bad”) is 45. Actor Zoe Jarman (“The Mindy Project”) is 44. Actor Theo James (“Insurgent,” “Divergent”) is 42. Actor Amanda Setton (“The Mindy Project,” “Gossip Girl”) is 41. Bassist Dave Rublin of American Authors is 40. Actor Hallee Hirsh (“JAG,” “ER”) is 39. Actor Anna Popplewell (“The Chronicles of Narnia” films) is 38. Actor Stephan James (“Race,” “Selma”) is 33.
+
+Dec. 17: Actor Armin Mueller-Stahl (“Shine”) is 96. Singer-actor Tommy Steele is 90. Actor Ernie Hudson (“Ghostbusters”) is 81. Former “Hardball” host Chris Matthews is 81. Actor-comedian Eugene Levy is 80. Actor Marilyn Hassett (“The Other Side of the Mountain”) is 79. Actor Wes Studi (“Avatar,” “Into the West”) is 79. Drummer Jim Bonfanti of The Raspberries is 78. Actor Joel Brooks (“Six Feet Under”) is 77. Singer Paul Rodgers is 77. Singer Wanda Hutchinson Vaughn of The Emotions is 75. Actor Barry Livingston (“My Three Sons”) is 73. Actor Bill Pullman is 73. Country singer Sharon White of The Whites is 73. Director-producer Peter Farrelly (“There’s Something About Mary,” “Dumb and Dumber”) is 70. Bassist Mike Mills of R.E.M. is 68. Singer Sara Dallin of Bananarama is 65. Country singer Tracy Byrd is 60. Bassist Duane Propes of Little Texas is 60. Actor Laurie Holden (“The Walking Dead”) is 57. DJ Homicide of Sugar Ray is 56. Actor Sean Patrick Thomas (“The District,” “Barbershop” films) is 56. Actor Claire Forlani (“Meet Joe Black,” “CSI: NY”) is 55. Drummer Eddie Fisher of OneRepublic is 53. Actor Sarah Paulson (“American Horror Story,” “12 Years a Slave”) is 52. Actor Giovanni Ribisi is 52. Actor Marissa Ribisi (“Pleasantville”) is 52. Actor Milla Jovovich (“Zoolander,” “The Fifth Element”) is 51. Singer Ben Goldwasser of MGMT is 44. Singer Mikky Ekko is 43. Actor Shannon Woodward (“Westworld,” “Raising Hope”) is 42. Actor Emma Bell (“The Walking Dead”) is 40. Actor Vanessa Zima (Film’s “Ulee’s Gold,” TV’s “Murder One”) is 40. Guitarist Taylor York of Paramore is 37. Actor Graham Rogers (“Quantico”) is 36. Actor-singer Nat Wolff (“The Naked Brothers Band,” “The Fault in Our Stars”) is 32.
+
+Dec. 18: Guitarist Keith Richards of The Rolling Stones is 83. Director Steven Spielberg is 80. Movie critic Leonard Maltin is 76. Guitarist Elliot Easton of The Cars is 73. Comedian Ron White is 70. Actor Brad Pitt is 63. Wrestler-actor Stone Cold Steve Austin (“Chain of Command”) is 62. Actor Shawn Christian (“Summerland,” “Days of Our Lives”) is 61. Actor Rachel Griffiths (“Brothers and Sisters,” “Six Feet Under”) is 58. Singer Alejandro Sanz is 58. Country singer Cowboy Troy is 56. Actor Casper Van Dien (“Starship Troopers”) is 54. DJ Lethal of Limp Bizkit is 54. Singer Sia is 51. Country singer Randy Houser is 50. Actor Josh Dallas (“Manifest,” “Once Upon a Time”) is 48. Actor Katie Holmes is 48. Singer Christina Aguilera is 46. Actor Ashley Benson (“Pretty Little Liars”) is 37. Actor Bridgit Mendler (“Wizards of Waverly Place”) is 34. Singer-songwriter Billie Eilish is 25. Actor Isabella Crovetti (“Vampirina”) is 22.
+
+Dec. 19: Actor Elaine Joyce is 83. Actor Tim Reid is 82. Musician John McEuen (Nitty Gritty Dirt Band) is 81. Country singer Janie Fricke is 79. Jazz drummer Lenny White of Return to Forever is 77. Actor Mike Lookinland (“The Brady Bunch”) is 66. Actor Scott Cohen (“Gilmore Girls”) is 65. Actor Jennifer Beals is 63. Actor Robert MacNaughton (“E.T.”) is 60. Magician Criss Angel is 59. Guitarist Klaus Eichstadt of Ugly Kid Joe is 59. Actor Kristy Swanson is 57. Model Tyson Beckford is 56. Actor Rosa Blasi (“Strong Medicine”) is 54. Actor Alyssa Milano is 54. Actor Tara Summers (“Mercy Street,” “Boston Legal”) is 47. Actor Jake Gyllenhaal is 46. Actor Marla Sokoloff (“The Practice,” “Full House”) is 46. Actor Nik Dodani (“Murphy Brown”) is 33.
