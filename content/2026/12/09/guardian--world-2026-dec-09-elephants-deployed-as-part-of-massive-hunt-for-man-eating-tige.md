@@ -1,0 +1,71 @@
+---
+title: Elephants deployed as part of massive hunt for man-eating tiger that escaped
+  zoo in India
+source_url: https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india
+source_site: The Guardian
+source_slug: guardian
+description: The Bengal tiger known as T37, but widely renamed on social media as
+  ‘Tiger Kumar’, slipped out of his enclosure at a Tamil Nadu zoo on Saturday
+image: https://i.guim.co.uk/img/media/5e5cbb36e59feb8aa9dc3c2064599345cffe9dd6/344_0_1739_1392/master/1739.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=4fea1c240cd540e913238a03081781da
+published: '2026-12-09T00:00:00Z'
+scraped_at: '2026-12-09T20:42:44Z'
+categories:
+- UK
+- News & Politics
+- Arts & Culture
+people:
+- Ranjith Kumar
+- Tiger Kumar
+locations:
+- Arignar Anna Zoological Park
+- Bengal
+- Chennai
+- India
+- Madras
+- Mudumalai Tiger Reserve
+- Nilgiris
+- Tamil Nadu
+organisations:
+- Forest
+- NSG
+- National Security Guard
+- Tamil Nadu
+---
+
+A vast operation to hunt down a man-eating tiger in south India has entered its fourth day as hundreds of personnel, including special ops teams, drones and several elephants, were deployed to capture the 12-year-old male who escaped from a zoo.
+
+The Bengal tiger – know officially as T37 but since widely renamed as “Tiger Kumar” on social media – slipped out of his cage at a zoo in Chennai, Tamil Nadu, on Saturday morning, after he managed to break through a rusty lock.
+
+![A trained search elephant](https://i.guim.co.uk/img/media/58aef6a0e4492b9381c822778477bd8b161e6d5b/0_0_6930_4620/master/6930.jpg?width=445&dpr=1&s=none&crop=none)
+
+Photograph: R Satish Babu/AFP/Getty Images
+
+The discovery caused significant alarm in the surrounding area. T37 had been captured by officials less than three months ago after he had gone on a rampage in August, killing and devouring two men in the Nilgiris hill range.
+
+Since his escape on Saturday, the Tamil Nadu forest department has deployed huge numbers of expert personnel and resources to try to find the tiger.
+
+![Forest officials search for a 12-year-old male tiger that escaped from its enclosure in Arignar Anna Zoological Park, also known as Vandalur Zoo.](https://i.guim.co.uk/img/media/ad71032bea79d7ecbb10f9f4b54a5c43f15d57a2/414_0_3758_2782/master/3758.jpg?width=445&dpr=1&s=none&crop=none)
+
+About 500 people, including police, forest department workers and vets have been brought in as part of the operation. A team has also deployed thermal drones to try to locate T37 in the thick forest brush where he is believed to be hiding.
+
+Commandos from the National Security Guard (NSG) – who are usually deployed for anti-terror ops – have been called in to help and are stationed around the forest perimeter. Two large tusker elephants, usually used in search operations for missing people, were also brought in to the area on Wednesday.
+
+T37 has been spotted four times since his escape on Saturday but has so far eluded capture. On Tuesday, after the tiger was spotted strolling around a main road, officials closed local schools as a precaution.
+
+Forest department officials said the aggression of T37 and the thick forest cover made his capture difficult. In a bid to lure the tiger into cages laid around the forest perimeter, officials have been playing female tiger sounds and sprinkling female tiger urine in the area, as well as laying out large quantities of meat.
+
+In a statement on X, Tamil Nadu’s forests minister, RV Ranjith Kumar, said: “NSG commandos have been positioned at 25 locations, supported by police personnel. Additional police forces have also been deployed along the forest boundary.
+
+“The tiger is under constant surveillance,” he added. “There is no need for the public to panic.”
+
+![Police erect fences around residential areas bordering the zoological park from which the tiger escaped.](https://i.guim.co.uk/img/media/0e96a93e0da642d9528701aefa84faae23b52218/0_0_6600_4400/master/6600.jpg?width=445&dpr=1&s=none&crop=none)
+
+On Tuesday, an order by the Madras high court directed that all attempts should be made to capture T37 alive. Tamil Nadu chief minister also said in a statement that he had ordered the tiger be taken alive.
+
+T37 was born in 2014 in the Mudumalai Tiger Reserve in Tamil Nadu. He did not attract the attention of the authorities until August, when he was blamed for two lethal attacks on men, who were dragged from their village homes in the Nilgiris.
+
+![Police guard a barricaded Chennai road while cars queue during a tiger search](https://i.guim.co.uk/img/media/72c40371259ed6f31a78838278085d8ef97d1cbc/0_0_7800_5200/master/7800.jpg?width=445&dpr=1&s=none&crop=none)
+
+It led to the forest department labelling the tiger as a “man eater” and prompted a three-week operation to capture him and bring him to Arignar Anna Zoological Park in Chennai in September.
+
+It is not the first time that inhabitants of the zoo have slipped out of their cages. A leopard went missing for 45 days in 2002, two pythons have escaped and a lion went astray from the safari enclosure last year, but was brought back three days later.

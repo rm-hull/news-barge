@@ -1,0 +1,83 @@
+---
+title: £1.3m food waste collection plan shelved in favour of gull-proof sacks
+source_url: https://www.yorkpress.co.uk/news/26800530.1-3m-food-waste-collection-plan-shelved-favour-gull-proof-sacks/
+source_site: York Press
+source_slug: york-press
+description: Plans for separate food waste collections in Scarborough, Whitby and
+  Filey have been shelved after North Yorkshire Council concluded the scheme could
+  cost up to £1.3 million a year and was unlikely to significantly reduce gull problems.
+image: https://www.yorkpress.co.uk/resources/images/21818030.jpg?type=og-image
+published: '2026-12-09T00:00:00Z'
+scraped_at: '2026-12-09T20:43:32Z'
+categories:
+- Local
+- York
+- Personal Finance & Investing
+people:
+- Cllr Liz Colling
+- Janet Jefferson
+- Phil Trumper
+- Tim Croot
+- Vikki Flowers
+locations:
+- Eastborough
+- Filey
+- Scarborough
+- Whitby
+organisations:
+- Coexist Project
+- Hull University
+- North Yorkshire Council
+- Scarborough and Whitby Area Committee
+- Seagull
+---
+
+![Seagull At Scarborough Harbour. Courtesy Seb Doe, Unsplash.](https://www.yorkpress.co.uk/resources/images/21818030.jpg?type=mds-article-962)
+
+Plans for separate food waste collections in Scarborough, Whitby and Filey have been shelved after North Yorkshire Council concluded the scheme could cost up to £1.3 million a year and was unlikely to significantly reduce gull problems.
+
+Instead, the authority is pressing ahead with a programme of gull-proof refuse sacks, specialist litter bins and public education campaigns as part of its Urban Gull Strategy.
+
+An update to councillors revealed a pilot food waste collection scheme covering the coastal towns would cost around £1 million a year, with the total potentially rising to between £1.1 million and £1.3 million once additional operational costs were included.
+
+Council officers also said there was limited evidence that separate food waste collections alone would deliver benefits beyond those already expected from measures contained within the gull strategy.
+
+Vikki Flowers, the council’s head of environmental protection, told councillors that the proposal had been examined following requests from members.
+
+She said colleagues in waste services had already looked at separate food waste collections but warned the costs would be substantial.
+
+“We’re not doing the pilot at the moment. It’s been looked at,” she recently told the Scarborough and Whitby Area Committee.
+
+**Read more**
+
+Instead, North Yorkshire Council is continuing with a range of other measures aimed at reducing food sources for gulls and limiting litter across coastal communities.
+
+A pilot scheme reintroducing gull-proof refuse sacks is now being launched in Scarborough’s Eastborough area.
+
+Tim Croot, divisional officer for environmental protection, said the authority hoped the initiative would help tackle waste sacks being ripped open by birds, although he acknowledged there were challenges because of the mix of residential properties, holiday lets, Airbnbs and businesses in the area.
+
+He said: “Eastborough is a trial, but if it works in Eastborough we’ve no reason to think that it won’t.”
+
+If successful, the council said the scheme could be extended across Scarborough, Whitby and Filey.
+
+The authority has also installed around a dozen gull-resistant litter bins in Scarborough and is considering introducing similar bins elsewhere along the coast.
+
+Committee chair Cllr Liz Colling supported the decision to prioritise other measures.
+
+She told officers: “I think it’s fair to say commercial waste and littering waste is more significant for us to address in the short term.”
+
+Councillors broadly backed the focus on gull-proof sacks and reducing litter.
+
+Cllr Phil Trumper said the sacks had previously been effective in Whitby and welcomed efforts to bring them back.
+
+He said: “It’s noticeable now that people haven’t used them for a while and you can see the difference in the streets. The quicker they get rolled out again, the better.”
+
+Scarborough councillor Janet Jefferson also welcomed the Eastborough trial but said changing behaviour remained one of the biggest challenges.
+
+She told the meeting: “A lot of it is about education.”
+
+Council officers agreed, citing holiday accommodation and visitor behaviour as key issues.
+
+The authority is now working with researchers from Hull University’s Coexist Project on a year-long study examining why people feed gulls and whether signage discouraging the practice is effective.
+
+The findings will be used to inform future spending and policy decisions as part of the wider Urban Gull Strategy.

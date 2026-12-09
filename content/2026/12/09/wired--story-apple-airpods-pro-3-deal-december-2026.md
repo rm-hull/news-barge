@@ -1,0 +1,33 @@
+---
+title: AirPods Pro 3 Are Still at Their Lowest Price Ever
+source_url: https://www.wired.com/story/apple-airpods-pro-3-deal-december-2026/
+source_site: Wired
+source_slug: wired
+description: Just in case you need to tune out this holiday season.
+image: https://media.wired.com/photos/6b18a4814b932b9ffef44955/191:100/w_1280,c_limit/12-Days-of-Deals--AirPods-Pro-3.jpg
+published: '2026-12-09T00:00:00Z'
+scraped_at: '2026-12-09T20:46:47Z'
+categories:
+- Technology & Software
+- Science
+people: []
+locations: []
+organisations:
+- AirPods
+- Apple
+- Black Friday
+---
+
+AirPods Pro 3 hit their lowest price ever, $150, over Black Friday and Cyber Monday. That was a great deal, one I recommended wholeheartedly for anyone who uses an iPhone (or was looking for a great holiday gift). Even though Cyber Monday is behind us, I think Apple missed the memo, because AirPods Pro 3 are *still* $150 right now at multiple retailers. If you've got an older pair of AirPods that could use an upgrade, are looking for a holiday gift for someone special, or are just anticipating needing to tune out the plane, the train, or your cousins this month, AirPods Pro 3 could be what you need. And now is still a great time to buy them.
+
+## AirPods Pro 3 for $150
+
+I've written about AirPods Pro 3 probably close to a hundred times at this point, so forgive me if my praises are starting to sound familiar. But, here it goes: They are the best wireless earbuds for anyone with an iPhone in their pocket. That's because they are compact and comfortable, and have outstanding sound quality, noise canceling, and transparency modes. Features like accurate built-in heart rate sensors, spatial audio, and live translation are great value-adds.
+
+Despite having access to dozens of earbuds and headphones right now (I review headphones for a living, after all), the AirPods Pro 3 are likely the sole pair I'll bring on the plane for the holidays. They check all the boxes and help me pack light (though I am always tempted to pack the Sony WH-1000XM6, too).
+
+## Other AirPods on Sale
+
+While, again, I'm only traveling with the AirPods Pro 3 this holiday season, these other AirPods are also worthy buys.
+
+*Power up with unlimited access to*WIRED*.**Get best-in-class reporting and exclusive subscriber content that's too important to ignore. Subscribe Today.*

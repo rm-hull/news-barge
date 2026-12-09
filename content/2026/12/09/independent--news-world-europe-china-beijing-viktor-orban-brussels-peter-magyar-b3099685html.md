@@ -1,0 +1,115 @@
+---
+title: EU rolls out economic defenses aimed at China in all but name
+source_url: https://www.independent.co.uk/news/world/europe/china-beijing-viktor-orban-brussels-peter-magyar-b3099685.html
+source_site: The Independent
+source_slug: independent
+description: The European Commission has announced new economic measures to protect
+  its industries and secure critical supplies for technologies like electric vehicles
+  and AI
+image: null
+published: '2026-12-09T00:00:00Z'
+scraped_at: '2026-12-09T20:43:23Z'
+categories:
+- News & Politics
+- UK
+- Technology & Software
+- Business & Entrepreneurship
+- Personal Finance & Investing
+people:
+- Chan Ho-Him
+- Maroš Šefčovič
+- Narendra Modi
+- Pedro Sánchez
+- Péter Magyar
+- Viktor Orbán
+- Wang Wentao
+locations:
+- Argentina
+- Australia
+- Beijing
+- Belgrade
+- Brussels
+- Budapest
+- Canada
+- China
+- Europe
+- Hong Kong
+- Hungary
+- Indonesia
+- Iran
+- Kremlin
+- Russia
+- South America
+- Spain
+- U.S
+- Ukraine
+- United States
+- Washington
+- Šefčovič
+organisations:
+- Associated Press
+- BYD
+- DiversifyEU
+- EU
+- European Commission
+- European Union
+- Foreign Ministry
+- Kyiv
+- Nvidia
+---
+
+The European Commission announced a package of measures on Wednesday to protect European industries and secure access to materials needed for leading technologies, including electric vehicles, clean energy and artificial intelligence.
+
+“Openness must never become a vulnerability, and dependency must never become a weapon,” said Maroš Šefčovič, the European Union’s trade commissioner. “We always want to make sure that there will be a proportionate response because we are not seeking revenge. We are seeking a correction of behavior from our partners.”
+
+The measures include funding for companies that switch suppliers and restrictions on access to the EU’s single market. The commission also wants broader powers to impose defensive measures without first seeking approval from EU lawmakers and national leaders.
+
+Officials named no country when they unveiled the proposal, known as DiversifyEU. Many of its measures appear aimed at China, the 27-nation bloc’s biggest economic challenger.
+
+Beijing restricted supplies of critical minerals in 2025. China runs a trade surplus of 1 billion euros ($1.1 billion) a day with the EU, and its exports to the bloc rose 24.6% in November from a year earlier.
+
+China’s global trade surplus grew to $1.16 trillion this year, and economists generally expect it to top $1.2 trillion by year’s end.
+
+A spokesperson for China’s Foreign Ministry said Wednesday that Beijing was closely monitoring the EU’s new trade tools and would “firmly safeguard its legitimate rights and interests.”
+
+Network of suppliers from Australia to Argentina
+
+The EU measures include the ability to impose tariff rate quotas and restrictions on exports and financing. A so-called “trade defense action” would be made easier to use in cases of dumping or subsidies. Critical sectors like infrastructure and healthcare would be closely monitored, and member nations could seek funds from a “solidarity measure” if they prove coercion.
+
+The package follows a Commission plan announced Wednesday to build a network of suppliers from Australia to Argentina and secure a steady supply of critical minerals such as lithium, cobalt, graphite and nickel. The goal is to limit any single country outside the European Union to supplying no more than 65% of the bloc’s needs for any “strategic raw material.”
+
+The EU relies heavily on China for critical minerals and on the United States for technology services and chips, including those designed by Nvidia.
+
+Šefčovič said that the measures would defend, rather than curtail, the openness underpinning the EU economy.
+
+“But as we learned, the openness has its flip side,” he said. “When a supply chain can be disrupted and a dependency can be weaponized, and when this is paired with overcapacity, export restrictions or forced technology transfers, it becomes a deadly mix for our industries.”
+
+The number of EU investigations into unfair trade practices has quadrupled over the past 18 months, the commissioner said.
+
+“The pressure is real and it is growing, so our response must be faster, sharper and broader faster because delay is damage to European producers who lose market share, they may never recover,” Šefčovič said.
+
+Trade talks haven't dented huge trade imbalance with China
+
+Šefčovič has led rounds of tense talks this year with Beijing to resolve trade tension mostly fueled by the 27-nation bloc's staggering trade imbalance with China that runs more than 60 billion euros ($403 billion) annually.
+
+In October, he said he had struck a deal with his Chinese counterparts to limit exports to Europe. He said the agreement had kept millions of electric and plug-in hybrid cars from being exported to the EU. The next round of talks is set for March, when Chinese Commerce Minister Wang Wentao is scheduled to visit Brussels.
+
+Beijing lost two key allies in the EU in 2026 after Viktor Orbán was voted out in Hungary in April and Pedro Sánchez’s government fell in Spain.
+
+Orbán offered Beijing favorable terms on battery factories, projects involving Chinese automaker BYD and the Budapest–Belgrade railway. His successor, Péter Magyar, has said his government will enforce regulations more strictly to ensure Chinese companies compete on equal terms. Magyar has also opened an investigation into a deal Orbán’s foreign minister struck with BYD.
+
+In Spain, the alliance of right-wing and far-right parties that won the Nov. 27 election is likely to bring the country’s China policy closer to the EU mainstream and take a tougher stance toward Beijing than Sánchez did.
+
+Global instability driving the EU’s defensive-build up
+
+Trade tensions with Beijing are one of several global challenges facing the EU.
+
+Russia’s war in Ukraine continues, and the Kremlin has stepped up efforts to disrupt Kyiv’s European allies, including drone incursions, assassination attempts, cyberattacks and propaganda campaigns.
+
+The war in Iran has further unsettled energy markets already shaken by Russia’s full-scale invasion of Ukraine in 2022. Relations with Washington are also strained. The U.S. administration has openly challenged mainstream European leaders and their values, and its tariffs have disrupted the bloc’s economy.
+
+Brussels has sought closer economic and political ties with partners including Canada, Indonesia and Australia, as well as countries in South America. Indian Prime Minister Narendra Modi is due in Brussels next week to sign a free-trade agreement at an EU-India summit.
+
+——
+
+Associated Press writer Chan Ho-Him contributed to this report from Hong Kong.

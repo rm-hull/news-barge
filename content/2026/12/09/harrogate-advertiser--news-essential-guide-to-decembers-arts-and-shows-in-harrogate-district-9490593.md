@@ -1,0 +1,91 @@
+---
+title: Harrogate area what’s on guide to shows and events in December 2026
+source_url: https://www.harrogateadvertiser.co.uk/news/essential-guide-to-decembers-arts-and-shows-in-harrogate-district-9490593
+source_site: Harrogate Advertiser
+source_slug: harrogate-advertiser
+description: Whether you're planning a night out this weekend or looking ahead to
+  the rest of December and Christmas, here's our pick of the best shows, gigs, comedy
+  and cultural events happening across the Harrogate district
+image: https://www.harrogateadvertiser.co.uk/jpim-static/image/2026/12/07/14/04/DEC-26-HL-FB-V2-(1).jpeg?trim=0,120,0,151&crop=&width=1200&auto=webp&quality=75
+published: '2026-12-09T00:00:00Z'
+scraped_at: '2026-12-09T20:46:03Z'
+categories:
+- Local
+- Harrogate
+- Arts & Culture
+people:
+- Andre Vincent
+- Ben Tyzac
+- Calum McClure
+- Chris Washington
+- Danny Larsen
+- Guy Tortora
+- Jane Burnell
+- Janet Jaye
+- John Dunford
+- Justin Moorhouse
+- Morgana Warren-Jones alto
+- Paul Dutton
+- Peter Brush
+- Rachel Sedman
+- Ripley Live
+- Robbie Miller
+- Steffan Lloyd Owen
+locations:
+- Beckwithshaw
+- Harrogate
+- Hornbeam Park
+- Latvia
+- Pateley Bridge
+- Ripley Town Hall
+- Rooster's Taproom
+- Royal Hall
+- Saint Michael’s Hospice
+- UK
+- US
+- Wesley Centre
+- West Park Centre
+organisations:
+- 108 Fine Art
+- All Together Now Choir
+- Badapple Theatre Company
+- Bishop Monkton
+- Blues Bar
+- Brighouse and Rastrick
+- Cheltenham Mount
+- Chicago Joe
+- Cinderella In Boots
+- Cold Bath Road
+- Dacre Silver Band
+- Green Hammerton
+- Hampsthwaite
+- Handel’s Messiah
+- Harrogate Film Society
+- Harrogate G & S Society
+- Harrogate Odeon
+- Harrogate Studio Theatre
+- Harrogate Symphony Orchestra
+- Harrogate Theatre
+- Harrogate Theatre Choir
+- James Ghost Stories
+- Love Pop Choir
+- Marton cum Grafton
+- Memorial Hall
+- NYE Party
+- RedHouse Originals Gallery
+- Ri**pon Choral Society
+- Ripley Town Hall
+- Ripon Cathedral
+- Royal Hall
+- Santa’s
+- St John Fisher High School
+- Sunset Boulevard
+- The Bilton Club
+- The Harrogate Band
+- The Manhattan Club
+- The Soul Divas
+- Trinity Church House
+- Woodlands Drama Group
+---
+
+**Until December 12:** Silver Linings - A New Collection by artist Danny Larsen at RedHouse Originals Gallery, 15 Cheltenham Mount, Harrogate.**Until December 13:** Badapple Theatre Company presents Santa’s Christmas Cakes at venues including Marton cum Grafton, Beckwithshaw and Wath near Ripon.**Until December 19:** Sensations exhibition by Rachel Sedman and Calum McClure at 108 Fine Art, 16 Cold Bath Road, Harrogate.**Until Jan 17:** Sleeping Beauty - Harrogate Theatre’s Magical Family Pantomime - at Harrogate Theatre. Various times.**Thursday, December 10-12, 7.30pm:** M.R. James Ghost Stories – Presented by Woodlands Drama Group at Harrogate Studio Theatre. Also 2.30pm.**Thursday, December 10, 9pm:** Live music with the Less Than Average Weight Band at the Blues Bar, Harrogate.**Friday, December 11, 7.30pm:** East 17 - 90's Party Special at The Bilton Club, Harrogate.**Friday, December 11, 9pm:** Live music with Chicago Joe and The Soul Divas at the Blues Bar, Harrogate.**Friday, December 11-30:** Badapple Theatre Company presents Cinderella In Boots at venues including Green Hammerton, Bishop Monkton and Hampsthwaite. Info here**Friday, December 11-12, 8pm:** Hyena Lounge Christmas Baubles comedy with Justin Moorhouse, Chris Washington, Peter Brush and Andre Vincent at The Manhattan Club, Harrogate.**Friday, December 11, 7pm:** All Together Now Choir's Harrogate Christmas Concert at Trinity Church House, Harrogate.**Saturday, December 12, 3pm**: Harrogate Theatre Choir presents The Sound of Christmas concert at the West Park Centre, Harrogate.** Saturday, December 12, 7.30pm: Ri**pon Choral Society at Ripon Cathedral performs Handel’s Messiah with Carols, conducted by John Dunford with Soloists Steffan Lloyd Owen baritone, Morgana Warren-Jones alto, Paul Dutton tenor and Jane Burnell soprano with Orchestra D’Amici.** Saturday, December 12, 7.30pm:**Ripley Live presents Ben Tyzac & Guy Tortora at Ripley Town Hall.** Saturday, December 12, 2pm:**Summerbridge & Dacre Silver Band's Annual Family Christmas Concert at the Memorial Hall, Pateley Bridge. Tickets on the door, under 16's free admission.** Saturday, December 12, 6pm:**The Harrogate Christmas Concert in aid of Saint Michael’s Hospice with Harrogate Symphony Orchestra and hundreds of children from local primary schools at the Royal Hall, Harrogate.** Sunday, December 13, 2pm:**Christmas Concert with Love Pop Choir and The Harrogate Band at St John Fisher High School, Harrogate.** Sunday, December 13, 4pm:**Vocalis ‘Christmas Voices’ concert at Wesley Centre, Harrogate. Tickets via Vocalis website.** Sunday, December 13, 9pm:**Live music with Rocky at the Blues Bar, Harrogate.** Monday, December 14, 7.30pm:**Harrogate Film Society presents Flow (U | Latvia) at the Harrogate Odeon. Non members welcome.** Friday, December 18, 7pm:**Jimmy's Mad Friday Special at The Bilton Club, Harrogate.** Friday, December 18, 7.30pm:**The Hyde Family Jam Festive Fiesta in The Sample Room at Rooster's Taproom, Hornbeam Park, Harrogate.** Saturday, December 19, 7.30pm:**Christmas special at Ripley Town Hall with the kings of rhythm & blues and swing Cadillac Kings + Bliss.** Saturday, December 19, 6pm:**Fanfare for Christmas – Brighouse and Rastrick with Harrogate G & S Society at the Royal Hall, Harrogate.** Monday, December 21, 11am:**Pantomime Tour at Harrogate Theatre. Plus 1pm.** Saturday, December 26, 7pm:**Live in the Lounge with Robbie Miller at The Bilton Club, Harrogate.** Thursday, December 31, 7.30pm:**New Year's Eve Party with Janet Jaye at The Bilton Club, Harrogate.** Thursday, December 31, 8pm:**NYE Party at Ripley Town Hall with Rewind.** Monday, January 4, 7.30pm:**Harrogate Film Society presents Still Pushing Pineapples (12A | UK) at the Odeon. Non members welcome - NO cash - £6 on the door or book online in advance at www.harrogatefilmsociety.org** Wednesday, January 13, 7pm:**Harrogate Film Society presents Sunset Boulevard (1950 | 12A | US) at the Odeon.** Saturday, January 16, 2027:** The ELO Experience at the Royal Hall, Harrogate.
