@@ -1,0 +1,58 @@
+---
+title: Fusion reactor in China smashes duration power record
+source_url: https://www.newscientist.com/article/2603880-fusion-reactor-in-china-smashes-duration-power-record/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS
+source_site: New Scientist
+source_slug: new-scientist
+description: Energy Singularity says it has achieved a record-breaking plasma reaction
+  that lasted for over 3 hours
+image: https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323742661.jpg
+published: '2026-12-11T00:00:00Z'
+scraped_at: '2026-12-11T23:23:00Z'
+categories:
+- Science
+- Technology & Software
+- Health & Fitness
+people:
+- Cyrus Taylor
+- Peter Norreys
+locations:
+- China
+- Ohio
+- UK
+organisations:
+- Case Western Reserve University
+- Energy Singularity
+- HH70
+- JET
+- NIF
+- US National Ignition Facility
+- University of Oxford
+---
+
+A fusion reactor in China has reportedly broken duration records by continuously maintaining a plasma reaction for 3 hours and 9 minutes.
+
+The company behind the achievement, Energy Singularity, announced on its website that the record-breaking experimental run was the 10,534th test of its prototype HH70 reactor.
+
+During the test, HH70 reportedly sustained plasma at 10 million degrees Celsius for more than 3 hours. If the results are verified, it would be a record duration for such a run.
+
+Advertisement · Scroll to continue
+
+By comparison, the UK JET reactor achieved runs of just over 5 seconds before it was shut down, and the US National Ignition Facility (NIF) achieved peak fusion power for only a few billionths of a second. Other reactors have struggled to surpass 2 seconds as recently as 2022.
+
+Today’s nuclear power plants rely on fission reactions, where atoms are smashed apart to release energy and smaller particles. Fusion works in reverse, squeezing smaller particles together into larger atoms. Fusion can create more energy, with none of the resulting radioactive waste created by fission, but we don’t yet have a practical way to harness this process in a power plant.
+
+Multiple fusion power records have fallen in recent years, all pushing the boundaries of one aspect or another of this enormous scientific and engineering challenge. In 2023, the UK JET fusion reactor set a new record for energy output at 69 megajoules, and the same year, NIF managed to output 1.9 times the energy required to run it, beating a record for that ratio after having achieved the break-even milestone only the previous year.
+
+Despite this, nobody is yet close to a viable fusion reactor. That would need to run for longer than HH70, generate more power than JET and run more efficiently than NIF.
+
+On top of all that, Peter Norreys at the University of Oxford urges caution about the latest development, as the details of the experiment haven’t yet been published in a peer-reviewed journal. And he stresses that HH70 is still operating on an experimental scale.
+
+“The temperature they’ve reached is nowhere near the temperatures that are required [for practical energy generation]. You need to have an order of magnitude increase in pressure for the plasma, and then you’ve got all sorts of different instabilities which can develop,” says Norreys. “You can claim to have all these different metrics, but you’ve really got to be able to control the plasma once you’ve got it to those sort of temperatures.”
+
+Energy Singularity didn’t respond to *New Scientist’s* request for comment.
+
+Cyrus Taylor at Case Western Reserve University in Ohio says that any record broken in fusion research is cause for optimism. “When I saw it, it certainly caused my eyebrows to stand up. It struck me as being a really important step forward,” he says.
+
+Energy Singularity wrote in its announcement that data from this record-breaking run will inform subsequent tests at higher temperatures and longer durations, as well as guide the development of its next-generation HH170 reactor. The company is developing reactors using high-temperature superconductors that could lead to more efficient designs.
+
+Norreys sees fusion power as “societally imperative” to tackle climate change, but estimates that it is still 20 to 30 years away from being practical.

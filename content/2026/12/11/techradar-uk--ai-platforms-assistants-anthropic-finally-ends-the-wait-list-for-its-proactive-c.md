@@ -1,0 +1,71 @@
+---
+title: Anthropic finally ends the wait-list for its proactive Claude Duet AI agent
+  — but some users aren’t happy it comes as a separate app
+source_url: https://www.techradar.com/ai-platforms-assistants/anthropic-finally-ends-the-wait-list-for-its-proactive-claude-duet-ai-agent-but-some-users-arent-happy-it-comes-as-a-separate-app
+source_site: TechRadar UK
+source_slug: techradar-uk
+description: Claude Duet is out of preview, but it's a bit late to the party
+image: https://cdn.mos.cms.futurecdn.net/TXJmY4YvJJX4uB9PQVtZPg-1920-80.jpg
+published: '2026-12-11T00:00:00Z'
+scraped_at: '2026-12-11T23:18:49Z'
+categories:
+- Technology & Software
+people:
+- Claude Code
+- Claude Duet
+- Claude Pro
+locations:
+- Claude Marketplace
+- ClaudeAI Reddit
+- Switzerland
+- UK
+organisations:
+- AI
+- Anthropic
+- ChatGPT Dots
+- EEA
+- US Claude Duet
+---
+
+![On the left, an AI chatbot virtual assistant interacting with users through AI conversation bubbles. On the right, the Claude Duet and Claude app icons are seen on the screen of an iPhone.](https://cdn.mos.cms.futurecdn.net/TXJmY4YvJJX4uB9PQVtZPg-1920-80.jpg)
+
+* **Claude Duet has moved out of research preview and is now available**
+* **Duet is a proactive personal AI agent that can act as an always-on personal assistant**
+* **UK, EEA, and Swiss users will have to wait a bit longer to use the app**
+
+The wait for Anthropic’s proactive Claude Duet AI agent is over, or rather the waitlist is. The AI agent has moved out of research preview and into general availability across more than 150 countries.
+
+Introduced in a limited capacity to a number of startups and founders earlier this year, Claude Duet is Anthropic’s answer to OpenAI’s ChatGPT Dots and Meta’s Muse, acting as an always-on personal agent that monitors your connected calendars, emails, and messaging channels.
+
+Duet is immediately available to those on Claude Pro, Max, Ultra, or Team plans, but there are a few major caveats: it is completely separate from the Claude app on iOS, Android, and macOS. You can also access Claude Duet on the web at claude.ai/duet. Claude Duet isn’t yet available in the UK, EEA, or Switzerland.
+
+![Claude Duet: Work has a new rhythm - YouTube](https://img.youtube.com/vi/EGV79NQS7O0/maxresdefault.jpg)
+
+## What’s included with Claude Duet?
+
+Claude Duet runs on Claude Opus 5.5, and is designed to work autonomously across personal and work accounts. Of course, this presents security issues which Anthropic says it has mitigated with strict human-in-the-loop boundaries for potentially critical actions, intending to require explicit user sign-off before executing financial payments or deleting files.
+
+Additionally, a separate safety classifier vets actions to ensure the agent remains aligned with user intent and does not deviate from its intended task.
+
+Claude Duet draws from the exact same usage pool as standard Claude chats and Claude Code, so it's worth keeping an eye on your plan's bandwidth. But to subsidize the rollout and encourage use, Anthropic is also offering certain existing US Claude Duet users $500 in weekly promotional credit through January 8, 2027, although the offer does not extend to all new Duet users.
+
+Operating on its cloud computer and remote browser, Duet can navigate websites without API connectors and users can step in manually to handle sensitive steps like logins or checkouts. There are also over 15,000 connectors and plugins available in the Claude Marketplace.
+
+Sign up for breaking news, reviews, opinion, top tech deals, and more.
+
+## Duet comes as a separate app
+
+Anthropic says some early users prefer having a dedicated app for coordinating work across its products. However, the reception for Duet so far has been fairly mixed. On the r/ClaudeAI Reddit community, users have questioned why the proactive agent required a separate app and isn’t simply available through the Claude app. Some users have reported frustration in attempting to have Duet trigger work in an existing Claude project, only for Duet to start working inside its own isolated interface instead.
+
+One user said, “Duet is cool, but why it isn’t part of the existing app makes no sense to me. It should be able to work in my Claude code projects or use my PC or do other things the other app can do.”
+
+Duet does support starting Claude projects and Claude Code sessions, and draws on existing account memory and integrations.
+
+Despite the $500 per week in credit, several users have reported that Duet has burned through significant amounts of credit from performing simple tasks such as email cleanup or basic planning.
+
+Just like ChatGPT Dots, Claude Duet has a low barrier for entry, available on Claude's $20-per-month Pro plan.
+
+![An Apple MacBook Air against a white background](https://cdn.mos.cms.futurecdn.net/LocVgRosBUWfJzDitFzhKR-140-80.png)
+
+➡️ **Read our full guide to the best laptops1. Best overall:**Apple MacBook Air 13-inch M5** 2. Best budget:**Apple MacBook Neo** 3. Best Windows 11 laptop**Microsoft Surface Laptop 13-inch** 4. Best thin and light:**Lenovo Yoga Slim 9i** 5. Best Ultrabook**  
+Asus Zenbook S 16

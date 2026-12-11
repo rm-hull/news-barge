@@ -1,0 +1,105 @@
+---
+title: 'NDIS cuts, no cost-of-living support and no gas tax: five key takeaways from
+  Jim Chalmers’ Myefo 2026'
+source_url: https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained
+source_site: The Guardian
+source_slug: guardian
+description: The treasurer says the midyear economic and fiscal outlook strikes a
+  ‘careful balance’ but critics say cuts should be aimed at big business
+image: https://i.guim.co.uk/img/media/13eccfb5551ed4d7996e41d487c2e5e04630cd8b/507_0_5196_4157/master/5196.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1e329a597da2d1dd2486c9671694fefd
+published: '2026-12-11T00:00:00Z'
+scraped_at: '2026-12-11T23:23:10Z'
+categories:
+- UK
+- News & Politics
+- Business & Entrepreneurship
+- Personal Finance & Investing
+people:
+- Cassandra Goldie
+- David Shoebridge
+- Heidi Lee Douglas
+- Jim Chalmers
+- Megan Spindler-Smith
+locations:
+- Adelaide
+- Hobart
+- Iran
+- NSW
+- North-South
+- Queensland
+- South Australia
+- Southern Outlet
+- Suburban Rail Loop
+- Tasmania
+- Uptake
+- Victoria
+organisations:
+- Australian Council of Social Service
+- Coalition
+- Greens
+- Labor
+- NDIS
+- National Disability Insurance Scheme
+- People with Disability Australia
+- Solar Citizens
+---
+
+The treasurer, Jim Chalmers, has handed down the midyear budget update, delivering $13bn in spending cuts and attempting to reset a difficult political reality for the Albanese government.
+
+The 300-page economic and fiscal outlook outlined changes to longstanding programs, delays to infrastructure spending and changes to essential services. Here’s everything you need to know.
+
+1. ## 1. National Disability Insurance Scheme
+
+   In addition to previously announced cuts worth $37bn, Labor will move to save $3.8bn by freezing price caps and indexation on NDIS plans for a year, while also overhauling pricing.
+
+   Labor has said its contested changes are to ensure its long-term sustainability amid warnings the scheme, which costs more than Medicare, could collapse without reform.
+
+   Disability advocates have previously warned cuts to the scheme would result in people dying.
+
+   On Friday, advocates said they were deeply concerned the government had chosen to pursue further belt-tightening before the previously announced cuts had been fully implemented.
+
+   “For many NDIS participants there is very little room to absorb further financial pressure or make up for the loss of funded supports,” the People with Disability Australia chief executive, Megan Spindler-Smith, said.
+2. ## 2. Infrastructure projects
+
+   This year’s infrastructure budget will cut, reallocate or delay $9bn worth of funding for road and rail projects beyond the next four years.
+
+   Labor says this will align with delivery schedules and temporary price increases from the ongoing US-Israel war on Iran, which pushed up global oil prices.
+
+   In Victoria, the federal government has pushed back $2bn from its contribution to the controversial Suburban Rail Loop as the new Coalition state government reviews the project.
+
+   In NSW and Queensland, funding has been withdrawn from projects not deemed an immediate priority by the state government, while in South Australia and Tasmania, funding for two major city connectors – the North-South corridor in Adelaide and Southern Outlet transit lane project in Hobart – has been pushed or re-shuffled.
+3. ## 3. Cheaper home batteries program
+
+   Labor will clawback $3.2bn in savings from the popular cheaper home batteries program after a greater than expected uptake, in a move it says will “better align” costs with the scheme’s original intent.
+
+   More than 630,000 batteries across the country have been subsidised by taxpayers since July 2025. The program will wind up by 2030.
+
+   Solar Citizens, which advocates for renewables, said Labor should instead be cutting handouts to mining companies such as the diesel fuel rebate, rather than help for households trying to manage energy costs.
+
+   “Uptake has been particularly strong in our outer suburbs, where families face some of the highest summer temperatures alongside significant mortgage and cost-of-living pressures,” the chief executive, Heidi Lee Douglas, said.
+4. ## 4. No tax on gas
+
+   Chalmers has refused to cave to mounting pressure, including from within his own party, for a tax on gas exports.
+
+   Progressive thinktanks, the Greens, and some Labor MPs have called for a 25% tax on Australian gas sent offshore, estimated to bring in about $17bn a year in revenue.
+
+   The tax has been framed as Australians getting a “fair” return on the nation’s resources.
+
+   Labor also declined to introduce a cap on diesel fuel subsidies for large miners and agriculture.
+
+   Jim Chalmers announces record $13bn net savings in midyear budget – video
+
+   Electric vehicle subsidies were also untouched despite speculation they might be scaled back amid criticism they benefit those with higher incomes.
+
+   The Greens leader, David Shoebridge, accused the government of “giving an early Christmas present” to big corporations while slashing funding for NDIS participants.
+
+   “If you wanted a clear message that the Government doesn’t care about cost-of-living relief, this is it,” he said.
+5. ## 5. No household cost-of-living support
+
+   Community advocates have criticised the midyear update for its lack of support for struggling households.
+
+   Chalmers said the savings would take pressure off inflation while striking a “careful balance” that recognises weak growth and a plodding economy.
+
+   The Australian Council of Social Service says cuts to social spending, including disability, were cause for deep concern.
+
+   “It is shocking that the government would once again look to this essential social spending as an area for cuts while still giving billions of dollars in tax breaks to multinational gas companies and big miners,” the chief executive, Cassandra Goldie said.
