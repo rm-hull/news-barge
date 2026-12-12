@@ -1,0 +1,86 @@
+---
+title: Catalan separatist Puigdemont returns to Spain after 9 years abroad
+source_url: https://www.euronews.com/2026/12/12/puigdemont-returns-to-barcelona-a-free-man-as-catalan-independence-movement-loses-momentum
+source_site: Euronews
+source_slug: euronews
+description: His return became possible after the judge who had long sought his extradition
+  withdrew the arrest warrant, and Spain's Supreme Court granted him amnesty in November.
+image: https://images.euronews.com/articles/stories/10/03/16/68/1200x675_cmsv2_50351d53-5dc5-540a-a174-43cde3965bd7-10031668.jpg
+published: '2026-12-12T00:00:00Z'
+scraped_at: '2026-12-12T14:45:21Z'
+categories:
+- Europe
+- News & Politics
+- History
+- Sports
+- True Crime
+people:
+- Carles Puigdemont
+- Junts
+- Pedro Sánchez
+locations:
+- Barcelona
+- Belgium
+- Brussels
+- Catalonia
+- Europe
+- France
+- Germany
+- Madrid
+- Puigdemont
+- Sardinia
+- Spain
+- Waterloo
+organisations:
+- House of the Republic
+- Junts
+- Popular Party
+- Supreme Court
+- Vox
+---
+
+## His return became possible after the judge who had long sought his extradition withdrew the arrest warrant, and Spain's Supreme Court granted him amnesty in November.
+
+Carles Puigdemont, who led Catalonia's failed independence push almost a decade ago, is due back in Barcelona on Saturday without the threat of arrest. The 63-year-old will fly in from Brussels and be welcomed by supporters at the Catalan regional parliament.
+
+For years Puigdemont was a fugitive from Spanish justice, living in Waterloo, Belgium, and calling himself a political exile after the 2017 declaration of independence collapsed.
+
+His return became possible after the judge who had long sought his extradition withdrew the arrest warrant, and Spain's Supreme Court granted him amnesty in November.
+
+He had faced up to 12 years in prison on a charge of aggravated misuse of public funds linked to the secession bid.
+
+Puigdemont has shown no regret and still wants Barcelona to be the capital of a new state where the Catalan language and customs can thrive free of Madrid's influence.
+
+He has recently described his return as a free man as a "defeat" for Spain.
+
+## **Years of defiance from Belgium**
+
+Many Spaniards despise Puigdemont, but he commands fierce loyalty among Catalan separatists. For years, pro-independence flags hung from windows and balconies across Catalonia, and secession rallies drew hundreds of thousands.
+
+After the October 2017 declaration, Spain's central government took control of the region, and Puigdemont fled to Belgium.
+
+From a home he dubbed the "House of the Republic," he kept leading his party and weighing in on Spanish politics. Some protests over the failed bid turned into clashes with police.
+
+He often mocked Spanish authorities online. During a brief return to Barcelona, he spoke to thousands of supporters before slipping past police and crossing back into France.
+
+He found little backing for Catalan independence elsewhere in Europe and was detained on Spanish warrants in Germany and later in Sardinia. Both times he was released.
+
+## **A changed political landscape**
+
+Puigdemont comes home to a country that has moved to the right, which has historically meant more power for Madrid and less sympathy for Spain's regions.
+
+His party, Junts, which he still leads, had already been losing appeal. Separatists lost control of the regional government two years ago, and support slipped even among voters who favor independence.
+
+Junts now trails its longtime separatist rival and faces competition from a new far-right, anti-migrant separatist party. Pro-independence flags are increasingly rare, and rallies draw much smaller crowds.
+
+Nationally, Junts won only five seats in the 29 November election, down from seven. Those seven seats had given it enormous leverage in the outgoing, fragmented Parliament, and Junts played kingmaker to Prime Minister Pedro Sánchez.
+
+After a tight 2023 election, Sánchez offered the separatists concessions, including amnesty, to keep their votes and stay in power.
+
+Sánchez is now on his way out as the conservative Popular Party and the far-right Vox won a comfortable majority in the 350-seat Parliament and are expected to form a government. They would not need Junts to pass legislation.
+
+## Read more
+
+![](https://images.euronews.com/articles/stories/10/01/35/62/480x270_cmsv2_c7fd3d78-8b2e-596b-84be-18c03630511c-10013562.jpg)
+![](https://images.euronews.com/articles/stories/09/99/37/46/480x270_cmsv2_57b0c505-9c78-5dbb-8161-f58c8d5311ab-9993746.jpg)
+![](https://images.euronews.com/articles/stories/09/98/90/33/480x270_cmsv2_2c46f7b4-9916-5bf2-ab5f-e959853c0f46-9989033.jpg)

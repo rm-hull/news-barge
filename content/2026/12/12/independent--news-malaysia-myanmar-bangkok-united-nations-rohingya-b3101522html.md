@@ -1,0 +1,68 @@
+---
+title: 1,450 Myanmar nationals arrive from Malaysia in 2nd sea-based repatriation
+  despite safety concerns
+source_url: https://www.independent.co.uk/news/malaysia-myanmar-bangkok-united-nations-rohingya-b3101522.html
+source_site: The Independent
+source_slug: independent
+description: A group of 1,450 Myanmar nationals sent back from Malaysia earlier this
+  week arrived in the country’s largest city on Saturday as the two countries continued
+  their cooperation on a second large-scale repatriation by sea
+image: https://static.independent.co.uk/2026/12/12/04/Malaysia_Myanmar_84732.jpg?width=1200&height=800&crop=1200:800
+published: '2026-12-12T00:00:00Z'
+scraped_at: '2026-12-12T14:45:19Z'
+categories:
+- News & Politics
+- UK
+- Society & Culture
+people:
+- Anwar Ibrahim
+- Aung San Suu Kyi
+- Kyin Maung
+locations:
+- Malaysia
+- Middle Eastern
+- Myanmar
+- Rakhine
+- Shwepyitha
+- Southeast Asia
+- Yangon
+organisations:
+- AP
+- Refugee Convention
+- The Associated Press
+- U.N
+- UNHCR
+- United Nations
+---
+
+A group of 1,450 Myanmar nationals sent back from Malaysia earlier this week arrived in Myanmar’s largest city on Saturday as the two countries continued their cooperation on a second large-scale repatriation by sea.
+
+The repatriation has drawn criticism from the U.N. refugee agency and human rights groups, which have warned that conditions in Myanmar remain unsafe and returnees could face serious risks such as persecution and forced military conscription in an active war zone.
+
+Myanmar has been embroiled in conflict since the military ousted the elected government of Aung San Suu Kyi in February 2021, triggering widespread opposition and fighting across large parts of the country.
+
+A navy official who spoke on condition of anonymity because he was not authorized to speak to the media told The Associated Press that the returnees, who sailed from Malaysia on Monday aboard two naval vessels and a hospital ship, arrived at a port in southern Yangon around 7 a.m. on Saturday.
+
+The returnees have been convicted of staying in the country illegally and other immigration violations in Malaysia, according to reports from Myanmar state media.
+
+An AP journalist saw at least 15 buses carrying returnees pass through the port’s entrance gate, as hundreds of people gathered outside, hoping to catch a glimpse of friends and relatives returning from Malaysia after periods of detention. Dozens of returnees were from western Rakhine state, where ongoing fighting has made travel difficult.
+
+Authorities overseeing transportation at the port announced to the crowds that returnees from areas with relatively easy road access would be transported to their respective places of origin on the same day.
+
+Kyin Maung, a resident of Shwepyitha township in northwestern Yangon, came to welcome his nephew, who he said had been arrested a month after he traveled to Malaysia through an irregular route and was subsequently sentenced to nine months in prison. He said he was still unsure whether his nephew would be able to return to his home in Rakhine that same day.
+
+“Of course, I’m happy that he’s coming home. At the same time, I feel bittersweet,” he said.
+
+The latest transfer is the second sea-based repatriation of Myanmar nationals from Malaysia in less than three months. In October, 1,476 people were repatriated aboard Myanmar naval vessels.
+
+Saturday’s group comprised 1,265 men, 152 women, and 26 boys and seven girls aged 13 to 17, according to Malaysia’s home ministry.
+
+The ministry said the repatriation program was intended to address the prolonged detention of foreign nationals, ease overcrowding at immigration facilities, and reduce the government’s financial burden.
+
+Malaysian Prime Minister Anwar Ibrahim told Parliament last month that Malaysia intended to repatriate 6,803 Myanmar nationals during December, including about 1,500 by sea and the remaining 5,303 by air, with the Myanmar government covering the transportation costs.
+
+The Malaysian government has described those sent back as undocumented migrants rather than refugees or asylum seekers. It remains unclear whether any minority Rohingya Muslims were among the latest group. The United Nations’ top court ruled in November that Myanmar committed genocide against them in a brutal 2017 military crackdown.
+
+Malaysia is home to about 215,600 refugees and asylum seekers registered with the UNHCR, including about 126,000 Rohingya who make up one of Southeast Asia’s largest refugee communities. Despite hosting them, Malaysia is not a party to the U.N. Refugee Convention and treats refugees as undocumented migrants.
+
+Myanmar’s foreign ministry said in a statement released on Thursday that it had repatriated 14,516 Myanmar nationals who had faced difficulties in Asian and Middle Eastern countries, including Malaysia, during 2026, using both sea and air transportation.
