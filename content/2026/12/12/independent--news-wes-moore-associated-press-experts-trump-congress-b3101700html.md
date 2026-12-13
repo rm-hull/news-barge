@@ -1,0 +1,82 @@
+---
+title: Social Security Administration cuts off some computer connections from states
+  amid cyberattacks
+source_url: https://www.independent.co.uk/news/wes-moore-associated-press-experts-trump-congress-b3101700.html
+source_site: The Independent
+source_slug: independent
+description: The Social Security Administration has cut off computer connections from
+  state unemployment insurance programs to protect its data from cyberattacks affecting
+  state systems earlier this month
+image: https://static.independent.co.uk/2026/12/11/07/Britain_Al_Cybersecurity_69862.jpg?width=1200&height=800&crop=1200:800
+published: '2026-12-12T00:00:00Z'
+scraped_at: '2026-12-13T05:57:19Z'
+categories:
+- News & Politics
+- UK
+- Technology & Software
+- Business & Entrepreneurship
+people:
+- Donald Trump
+- Michele Evermore
+- Sophie Austin
+- Wes Moore
+locations:
+- Kansas
+- Maryland
+- Missouri
+- New Jersey
+- States
+- Texas
+- U.S
+- Wisconsin
+organisations:
+- Associated Press
+- Congress
+- Department of Labor
+- Maryland National Guard
+- National Association of State Workforce Agencies
+- National Employment Law Project
+- SSA
+- Social Security
+- Social Security Administration
+- The Associated Press
+- _\_ Associated Press
+---
+
+The Social Security Administration has cut off computer connections from state unemployment insurance programs in an apparent attempt to protect its huge trove of data from also being affected by cyberattacks that have impacted state computer systems this month.
+
+The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. But the exact impact depends on how states use the federal information and what adjustments they could make now. States did not lay out their intentions on Saturday.
+
+A spokesperson for the SSA, which holds data about everyone with a Social Security number and maintains the U.S.'s main database of deaths, said in an email Saturday that it is looking for ways to restore access for state systems that have not been hit in the wave of attacks or that have been “confirmed secure.”
+
+“To safeguard Americans’ data and agency systems, SSA took preventative action, temporarily suspending connections with state unemployment insurance systems to ensure that no cyber incident can penetrate beyond its origination,” the spokesperson said.
+
+The agency did not respond to emailed follow-up questions about how long that might take — or what it would mean for state benefits. The National Association of State Workforce Agencies, an organization for state agencies that run unemployment, also did not respond to emails seeking comment on Saturday. The Associated Press reached out to more than 20 states on Saturday but did not get responses to questions about the SSA move.
+
+Michele Evermore, a former U.S. Department of Labor official who is now a senior policy fellow at the National Employment Law Project, said the impact of the decision will vary by state.
+
+She said it is most likely to keep states from verifying new unemployment claims and less likely to impact payment of continuing claims. There have been an average of about 192,000 new claims a week lately, and nearly 1.7 million continuing claims nationally.
+
+But even for new claims, she said, some states might be able to use other means to verify claimants’ information. More people could be affected if the connections remain down for an extended period.
+
+Evermore also said that the Social Security Administration’s action could underscore the scale of the cyberattacks.
+
+“If the SSA thinks that they’re somehow going to get contaminated by touching these systems, the hack must have been pretty enormous,” she said.
+
+Since Dec. 4, several state government systems have sustained attacks, which experts believed used artificial intelligence tools to allow the attackers to move faster and in more places.
+
+More than a dozen states this week told The Associated Press that at least one of its computer portals had recently been impacted. Experts believe the number is higher than that.
+
+The federal government has opened a criminal investigation.
+
+Congress and the Trump administration have cut federal funding for state and local governments to combat cyberattacks in recent years.
+
+Besides unemployment insurance programs, some state payment operations and health insurance exchanges were struck.
+
+On Friday, President Donald Trump ordered a federal cybersecurity review and directed his administration to require states to follow certain security protocols to continue receiving some grants. Meanwhile, Maryland Gov. Wes Moore became the first to declare a state of emergency amid the attacks; he also said Maryland National Guard cybersecurity specialists would be mobilized.
+
+The unemployment systems remained offline in at least four states — Kansas, Maryland, Missouri, Texas — as of Saturday afternoon. Some that had been down, including those in New Jersey and Wisconsin, have returned to service.
+
+\_\_
+
+Associated Press reporter Sophie Austin contributed to this article.

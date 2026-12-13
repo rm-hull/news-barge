@@ -1,0 +1,82 @@
+---
+title: 'Mandrake is the only rural life sim in which the rivers will loudly object
+  to overfishing: ''It rather resents the whole affair'''
+source_url: https://www.pcgamer.com/games/life-sim/mandrake-is-the-only-rural-life-sim-in-which-the-rivers-will-loudly-object-to-overfishing-it-rather-resents-the-whole-affair/
+source_site: PC Gamer
+source_slug: pcgamer
+description: Britain’s best roguelike writers are taking on Stardew Valley.
+image: https://cdn.mos.cms.futurecdn.net/6xBQjAyU3r29bvq6QETiLD-2204-80.jpg
+published: '2026-12-12T00:00:00Z'
+scraped_at: '2026-12-13T05:58:03Z'
+categories:
+- Technology & Software
+- Society & Culture
+people:
+- Adam Myers
+- Chandley
+- Chris Gardiner
+- Failbetter
+- Hannah Flynn
+- Jocelyn
+- Mandrake
+- Rosen
+- Tamsyn
+- Thackery
+locations:
+- Britain
+- Chandley
+- Failbetter
+- Mandrake
+- Stardew Valley
+organisations:
+- Failbetter
+- Fallen London
+- Mandrake
+- PC Gamer
+---
+
+![Mandrake - A farmer in a red cloak holds vegetables in a forest](https://cdn.mos.cms.futurecdn.net/6xBQjAyU3r29bvq6QETiLD-1920-80.jpg)
+
+The Mandrake team has doubled. Mind you, that only means 12 people, rather than the six that have been cultivating the gardening sim for some time now. "It feels like a hive of industry at the moment," says narrative director Chris Gardiner. "I'm aware of lots of things going on that I'm not super involved in, but every now and again, something like a fishing system will appear."
+
+Failbetter Games is one of Britain's finest cottage developers—with the emphasis on cottage, since Mandrake aims to conjure a feeling of fireside menace: sitting by the grate on a dark, stormy evening, logs crackling in conversation with the branches that beat against the windows.
+
+![Mandrake](https://cdn.mos.cms.futurecdn.net/A8HTrRsasAGwJ8ZiqVSuBa-1200-80.jpg)
+
+The studio is well known for Sunless Sea and Sunless Skies, two of the best roguelikes to ever rob your life and leave you wanting more. It also runs Fallen London—the browser game that shares both a universe with the Sunless games, and a yawning well of compelling mysteries.
+
+But Mandrake is the first fresh world the Failbetter team has spun into being since the noughties. It represents a chance to beguile old and new fans with strange things in the woods: smiling revenants, long-armed grannies, the timid whistling thing in the abandoned mine. The village of Chandley is saturated with magic, and you are a truffle pig for secrets.
+
+"There is definitely a priority of creating a world that can be unfolded," Gardiner says. Failbetter even has a dedicated term—'domain mysteries'—for secrets that its games never explicitly answer, but which can be intuited by observant players. In Mandrake, there will absolutely be mysteries of this kind. Enigmas you can just-about make out the silhouette of, if you're dogged enough in exploration and side activities.
+
+![Mandrake](https://cdn.mos.cms.futurecdn.net/9mh7zNAYGoRhyJMpoTHSCa-1200-80.jpg)
+
+But Mandrake's everyday activity is just that—day-by-day routine. "This isn't a super in-depth RPG that will have vast sprawling consequence," Gardiner says. "The narrative in Mandrake fits between and around the mechanics and the routine and the rhythms. The story provides a wrapper for the horticulture systems and helps say what's different about these horticulture systems than in other rural life sims."
+
+While the Mandrake team has broadly followed the path set by Stardew Valley, it has evidently been tempted from the trail on numerous occasions into wilder territory. As a sorcerous gardener, you'll be growing turnips and runner beans, encouraging green life to spread through the grounds of the derelict castle that belonged to your ancestors. You'll be planting trees that grow geese as well as cherries, and seeds that bring forth the thunder. "It felt right to me that the player should gradually deepen their understanding of the world and the plants that they're growing," says game director Adam Myers. "And that be a path to in-game mastery."
+
+Keep up to date with the most important stories and the best deals, as picked by the PC Gamer team.
+
+In general, Mandrake is designed to be less about "obligatory arithmetic"—needing X number of plants to produce Y effect—and more about the organic acquisition of knowledge. For that reason, its interface is not constantly pinging with reminders. Instead, it leaves space for you to draw on your own memory.
+
+![Mandrake](https://cdn.mos.cms.futurecdn.net/kaJcKGjkxxs23q95KgnvBa-1200-80.jpg)
+
+"Learning that a particular plant is good for fertility in some way, and then reasoning about how you can use that to achieve your goals, hopefully makes you feel like you're more embedded in what your character is doing and in the operations of the world," Myers says. "Part of the fun of a rural life sim is feeling immersed in the seasonality, the rhythms of the natural world. Finding that your patterns of life adapt based on the weather, the time of year and the time of day. It's of a piece with that, I hope."
+
+Where some rural life sims ask you to rearrange the land into gridded lines, without pondering how that might impact local ecosystems, Mandrake encourages greater harmony with the natural world. "Most of us are very conscious that the way our society is structured results in quite creeping and not necessarily desirable changes to the natural order," Myers says. "100 years ago in the game, humanity at large lost access to horticulture. That didn't come out of nowhere, right? And if players find themselves suspecting that the way that horticulture is affecting the world might have played some part in that, then they're along the right lines."
+
+In a fantasy setting, Failbetter is free to give voice to the forests and waterways you're relying on for resources. "Every river has a god in it, for instance," Myers says. "So when you fish in their river, there's a relationship element to it too. They might not like it if you take too much in too short a time, and have ways of expressing that. There's actually a river that is very resistant to being fished in at all at the start of the game. It's not from the area, it was transplanted via acts of sorcery long ago, and it rather resents the whole affair."
+
+"It is the grumpiest of rivers," Gardiner confirms.
+
+![Mandrake](https://cdn.mos.cms.futurecdn.net/wNYfMroqKjG6vg7eRt7PyZ-1200-80.jpg)
+
+Your relationships aren't only with non-human beings, of course. Chandley is small but busy with fellow residents, like Thackery, who operates a sort of poorly-understood radio that has a tendency to pick up the voices of the dead, and Rosen, the beekeeper who also keeps the village from descending into disagreements. "We have a cast of 20 or so characters, all of whom have beautiful illustrations and their own schedules that they follow," Gardiner says. "Making those characters compelling, and making them people that you want to spend time with, and that have interesting interactions with each other and the player, has been an absolutely massive priority for us. Currently that's where so much of our effort has been going."
+
+Gardiner's favourite is Jocelyn, the witch who lives in the woods and is often at loggerheads with the villagers. "I love her to bits and bare my teeth whenever anyone suggests they should write her instead of me."
+
+For communications director Hannah Flynn, however, it's young Tamsyn at the lighthouse who is Mandrake's brightest spark. "I think children are brutally poorly served by games generally," she says. "Babies are just things that can die, and mothers are pregnant zombies or whatever."
+
+But Chandley is home to multiple children with distinct personalities that are not entirely positive or cute. "The fact that I can interact with Tamsyn and see my daughter in her so much, in the slightly transactional way that she treats your interest in her—like, are you worth my time, I was playing?—is just so real and so perfect. As someone whose principal interest in her life is her children, I can't wait to see how those relationships play out."
+
+![2026 gamesBest PC gamesFree PC gamesBest FPS gamesBest RPGsBest co-op games]([https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-200-80.jpg.webp](https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-200-80.jpg.webp) "2026 gamesBest PC gamesFree PC gamesBest FPS gamesBest RPGsBest co-op games")
