@@ -1,0 +1,66 @@
+---
+title: Manchester residents to be at heart of city’s discussions on reparatory justice
+source_url: https://www.theguardian.com/news/2026/dec/14/manchester-residents-to-be-at-heart-of-citys-discussions-on-reparations
+source_site: The Guardian
+source_slug: guardian
+description: City council last month formally acknowledged role enslavement and colonialism
+  played in city’s development
+image: https://i.guim.co.uk/img/media/28102192a3239759bc81305a7f4dda40d522efe2/228_149_2017_1613/master/2017.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=82d3a24becf1985ad96b8ee53744f67f
+published: '2026-12-14T00:00:00Z'
+scraped_at: '2026-12-14T13:56:34Z'
+categories:
+- UK
+- News & Politics
+- History
+- Society & Culture
+people:
+- Amna Abdullatif
+- Andy Burnham
+- Asru
+- Garry Bridges
+- Thirza Amina Asanga-Rae
+locations:
+- Africa
+- Antigua
+- Barbuda
+- Manchester Museum
+- UK
+organisations:
+- Ardwick Green
+- Commonwealth
+- Labour
+- Maangamizi
+- Moss Side Green
+---
+
+Mancunians will be able to shape the city’s new reparatory agenda after a groundbreaking council motion.
+
+Manchester city council has formally acknowledged the role enslavement and colonialism played in the city’s development after a motion by the Moss Side Green councillor Thirza Amina Asanga-Rae passed last month.
+
+It marks the first time the city has committed to “atonement, reparatory justice and climate justice for Africans and people of African descent”.
+
+It comes at a key moment for the global reparations movement. A framework for UK-Caribbean “structured dialogue” is expected to be agreed within the next 12 months, following November’s Commonwealth heads of government meeting in Antigua and Barbuda, where Andy Burnham offered apology talks and a “debt reset” while ruling out financial reparations.
+
+Stop the Maangamizi – a pan-African grassroots campaign launched in 2015 that uses Maangamizi – the Kiswahili word for annihilation – to encapsulate the horrors of enslavement, colonialism and their legacies, co-produced the motion. It warned the UK’s government’s approach conflated aid and debt management with reparation, risking sidelining Africa and African heritage communities from leading repair.
+
+However, Asanga-Rae said “local residents’ voices” would be at the heart of shaping Manchester’s approach, adding this could include consultation and focus groups, though developments were at an early stage.
+
+She added: “If we’re going to build on this motion for it to be solid, it needs a solid foundation – and that requires community voices. Fundamentally, I’m all about making sure this is something solid for Manchester.”
+
+![Thirza Amina Asanga-Rae](https://i.guim.co.uk/img/media/bca16eea14750cf51d2f85291b152fc8c13d324e/0_0_8192_5464/master/8192.jpg?width=445&dpr=1&s=none&crop=none)
+
+The 25 November motion – seconded by the Ardwick Green councillor Amna Abdullatif – commits Manchester city council to backing a public inquiry for truth and reparatory justice.
+
+It also resolves to explore establishing a Manchester reparatory justice working group, review educational resources and recognise Afriphobia – racism directed towards people of African descent – in equality frameworks.
+
+While centring legacies of slavery, it foregrounds colonialism’s role in Manchester’s industrial and cultural development, calling on local institutions to return looted ancestral remains and cultural artefacts. Decolonisation work is well under way at Manchester Museum, which in September removed the mummified remains of Asru, an Ancient Egyptian woman, from display.
+
+after newsletter promotion
+
+In the council debate, Abdullatif, citing her Libyan heritage, said what had euphemistically been called the “Scramble for Africa” was an “invasion”, warning that “sorrow and even an apology are just a beginning and not an end”.
+
+Labour’s ruling majority backed local action while amending the motion – removing proposals for a 12-month reporting deadline, national inquiry hearings in Manchester, and explicit invitations to Stop the Maangamizi and African heritage organisations.
+
+After procedural motions curtailed debate, Asanga-Rae used her right of reply to warn that silencing community voices would “not stop the work on reparations”.
+
+The original motion proposed the council leader, Garry Bridges, write to Burnham explicitly stating support for a national inquiry, but Labour amended this to focus on dialogue over an apology.

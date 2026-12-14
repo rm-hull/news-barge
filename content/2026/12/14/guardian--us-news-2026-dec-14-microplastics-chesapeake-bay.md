@@ -1,0 +1,55 @@
+---
+title: Testing finds microplastics in every water sample from Chesapeake Bay
+source_url: https://www.theguardian.com/us-news/2026/dec/14/microplastics-chesapeake-bay
+source_site: The Guardian
+source_slug: guardian
+description: Research team conducted tests and found microplastic pollution throughout
+  bay and its rivers and streams
+image: https://i.guim.co.uk/img/media/b03da0c5590993c69c87ca192937bceb535a6844/153_0_1295_1036/master/1295.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=adb5ec4a5a4acb63b4caa99df70b2686
+published: '2026-12-14T00:00:00Z'
+scraped_at: '2026-12-14T13:58:20Z'
+categories:
+- UK
+- News & Politics
+- Technology & Software
+people:
+- Faran Savitz
+locations:
+- Chesapeake Bay
+- Colorado
+- Delaware River
+- Illinois
+- Maryland
+- PennEnvironment
+- Texas
+- Virginia
+organisations:
+- PennAmerica
+- PennEnvironment
+---
+
+New testing has found microplastics in every water sample pulled from the Chesapeake Bay over the last two years.
+
+The Chesapeake Bay watershed is home to 18 million people who draw their water from it, and its rivers and streams. The region holds a diverse ecosystem that stretches about 200 miles (320km) from northern Maryland to southern Virginia, and is among the world’s most productive estuaries. Its brackish saltwater is renowned for shellfish like oysters and blue crabs, the latter of which largely drives its $600m seafood industry, which sends its catch across the globe.
+
+The PennEnvironment research non-profit tested 22 streams and rivers in the watershed. It represented the latest in a series of testing conducted in a diverse set of watersheds from Colorado to Illinois to Texas that have found microplastics in virtually all samples. Several weeks prior, PennEnvironment released data that show microplastics detections in all 22 samples taken from rivers and streams that are part of the Delaware River watershed.
+
+The latest findings in the Chesapeake should be “setting off alarm bells for people,” said Faran Savitz, a report co-author and an environmental advocate with PennEnvironment.
+
+“It’s still a little shocking to see with my own eyes water that could be free from litter and doesn’t have any visible plastic pollution in it, but it still has microplastics,” Savitz said.
+
+Microplastics are microscopic bits of plastics that are either intentionally added to products or shed from larger products containing plastic, from clothing to tires to cookware. It can contain any number of 16,000 plastic chemicals, and often contains highly toxic human-made compounds, like Pfas, bisphenol and phthalates. These are linked to cancer, neurotoxicity, hormone disruption or developmental toxicity in children. Other research estimated the average person ingests about 4,000 particles in drinking water annually.
+
+PennAmerica looked for four types of microplastics. The most common was fiber used in synthetic clothing and textile material, like polyester or nylon. About 93% of samples also showed fragments from hard plastic used in consumer products. Nearly half showed bits of plastic film used in products like grocery bags or food packaging, and about 22% showed microbeads that were once commonly added to cosmetics.
+
+Savitz said it is unclear what drove the mix of chemicals in each sample, and there did not appear to be a correlation to proximity to urban centers.
+
+Previous testing has also found high levels of Pfas in the region’s seafood, which could in part be connected to microplastics in the water.
+
+The latest testing highlights the threat that the bits of plastic pose to human health, Savitz said.
+
+“Given where we are atop of the food chain, we are eating the plastic, drinking it, breathing it in the air, and that should be concerning because of the chemicals that are in it,” he added. “The picture doesn’t look good.”
+
+Savitz and the report offered a range of policy solutions, and he called on the government at all levels to work to reduce the amount of plastic produced. That includes policies that reduce single-use plastics, and especially food packaging and plastic straws. Plastic producers should be financially responsible for its role in the problem, and the fashion industry’s use of synthetic materials should be reined in, Savitz added.
+
+“Its not like there’s one policy we can pass that can solve all of our problems, but if we start by using and creating less plastic then it’s going to result in less of it in our water, bodies and wildlife,” he said.
