@@ -1,0 +1,60 @@
+---
+title: '‘Wild west’: Australian health authorities issue warning after hospitalisations
+  following IV ‘wellness’ infusions'
+source_url: https://www.theguardian.com/australia-news/2026/dec/15/australian-health-authorities-safety-warning-hospitalisations-iv-wellness-infusions
+source_site: The Guardian
+source_slug: guardian
+description: A number of people have become ‘severely ill’ in NSW and Victoria after
+  having the unapproved treatments, the TGA and Ahpra say
+image: https://i.guim.co.uk/img/media/3abd59403ada00ed0bbe29f7174653174a817ce4/362_0_4749_3798/master/4749.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3452f5ca05c9ff8c966241aa6518a0c8
+published: '2026-12-15T00:00:00Z'
+scraped_at: '2026-12-15T12:00:19Z'
+categories:
+- UK
+- News & Politics
+- Health & Fitness
+people:
+- Brooke Nickel
+- Covid
+- Justin Untersteiner
+- Robyn Langham
+locations:
+- New South Wales
+- Victoria
+organisations:
+- Ahpra
+- Australian Health Practitioner Regulation Agency
+- TGA
+- Therapeutic Goods Administration
+- University of Sydney’s School of Public Health
+---
+
+Federal health agencies have issued a national safety warning after a number of reported hospitalisations in New South Wales and Victoria among people who became “severely ill” after receiving IV “wellness” infusions.
+
+The Therapeutic Goods Administration (TGA) and the Australian Health Practitioner Regulation Agency (Ahpra) warned the solutions have been created through a process called pharmacy compounding, meaning they are custom-made, unapproved medicines.
+
+The agencies said initial reports indicate the infusions contained unapproved substances, including glutathione and vitamins, and were administered outside a healthcare facility.
+
+The TGA warns it “has not assessed these products for safety, quality or effectiveness”. It also warns that IV “wellness” infusions, delivered directly into a person’s vein, is “an invasive procedure that carries risks, including infection and serious reactions”.
+
+Prof Robyn Langham, the TGA’s chief medical adviser, has urged people to carefully consider the procedure and “talk to your healthcare practitioner about the risks first”.
+
+“We haven’t assessed the unapproved products used in these infusions for safety, quality or effectiveness. There’s little evidence for many of the benefits advertised,” he said.
+
+Dr Brooke Nickel, from the University of Sydney’s School of Public Health, said that despite little evidence, wellness has become a “booming industry” and IV infusions are more recently “having a moment”, propelled by “a big shift” in how people got health information after Covid.
+
+“There was a lot of trust in the medical establishment that got degraded during that time. People just generally, for a while, had difficult situations with the medical practice … and so have turned to other wellness spaces,” she said.
+
+“But I think social media has ramped up narratives around what it means to be well, and this idea of living our best, and happiest, and healthiest life. They create this kind of false sense of what that means and market these interventions to people with these promises that it will help with all of these things.”
+
+Dr Nickel said this “rosy picture” is often “really being pushed by influencers or companies backing kind of influencers”. She described the sector as the “wild west”, full of “dodgy marketing” and even more questionable services that can cost clients up to $600.
+
+after newsletter promotion
+
+“These kind of clinics that aren’t necessarily medical establishments, but are making promises around people’s health and taking it outside of a more established medical clinic and into people’s own hands. They’re making it the individualised responsibility for people to be on top of their health by doing all these things … many of which are unapproved.”
+
+Ahpra chief executive, Justin Untersteiner, said the regulator was assisting the TGA in identifying practitioners who may be putting patients at risk, noting that people “put their trust in registered health practitioners”.
+
+“Patients should expect a thorough assessment, and that their practitioner will explain all risks prior to any treatment, including IV infusion. There must be a legitimate clinical indication and evidence that the treatment is appropriate for that patient, not just popular in health and wellness circles,” Untersteiner said.
+
+The TGA said it was working with state and territory health departments on an ongoing investigation into the currently identified cases, and that further cases may be identified.
