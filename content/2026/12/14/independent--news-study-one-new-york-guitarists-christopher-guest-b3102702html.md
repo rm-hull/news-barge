@@ -1,0 +1,86 @@
+---
+title: Study inspired by 'This is Spinal Tap' finds drummers don't die at a higher
+  rate
+source_url: https://www.independent.co.uk/news/study-one-new-york-guitarists-christopher-guest-b3102702.html
+source_site: The Independent
+source_slug: independent
+description: More than 40 years after “This is Spinal Tap,” researchers investigate
+  if heavy metal drummers die at a higher rate than other band members
+image: https://static.independent.co.uk/2026/12/14/23/Heavy_Metal_Deaths_1827_.jpg?width=1200&height=800&crop=1200:800
+published: '2026-12-14T00:00:00Z'
+scraped_at: '2026-12-15T08:22:19Z'
+categories:
+- News & Politics
+- UK
+- Music
+- Technology & Software
+people:
+- Christopher Guest
+- John Bonham
+- Keith Moon
+- Keith Pennington
+- Led Zeppelin
+- Leo Schmallenbach
+- Phil Pendergast
+locations:
+- Minneapolis
+organisations:
+- AP Fund for Journalism
+- BMJ
+- British Medical Journal
+- Khemmis
+- Metropolitan State University
+- Western Washington University
+---
+
+One died in a bizarre gardening accident. Another choked on vomit (not his). Two more spontaneously combusted.
+
+The series of short-lived drummers was a running gag in “This is Spinal Tap." The 1984 mockumentary was fiction, but the joke was quickly grasped by rock fans wise to the deaths of Led Zeppelin's John Bonham and the Who's Keith Moon.
+
+More than 40 years later, two researchers decided to investigate: Is it true that heavy metal drummers die at a higher rate than other band members?
+
+No, according to their findings published Monday by the BMJ, formerly known as the British Medical Journal.
+
+Actually, vocalists die at a slightly higher rate than drummers, guitarists and bass players — at least in heavy metal bands, the researchers found.
+
+About 72 deaths occur per year out of every 100,000 metal band vocalists, the researchers calculated. Guitarists and bass players died at a rate of 61 deaths per 100,000. And drummers beat them all with a rate of 58.
+
+Put differently: More than 96% of drummers were still alive after a career spanning 40 years, compared with 95% of vocalists.
+
+Earlier studies have found rock and pop stars tend to die younger than most people, and that solo artists have shorter lives than people in bands. But this was a novel attempt to differentiate the mortality of different players in a band.
+
+The first author is Keith Pennington, an assistant professor of management at Metropolitan State University in Minneapolis. He collaborated with Leo Schmallenbach, a German researcher.
+
+They were charmed by BMJ's annual Christmas issue, an edition that features research that is quirky but scientifically rigorous. Pennington recalled that the BMJ 2011 Christmas issue disproved the belief that famous musician deaths peak at the age of 27.
+
+“I saw that one, and said, ‘Oh, we’re doing this,'” Pennington said.
+
+Pennington said he is not a particularly big fan of heavy metal, but he is a fan of the movies of Christopher Guest, who co-wrote and starred in “This is Spinal Tap.”
+
+Pennington was interested in that movie's idea of accursed drummers, and learned of a unique data source that could be used to check it out. The Encyclopaedia Metallum is a sort of heavy metal-specific Wikipedia.
+
+“It's all metal bands that ever existed, really, and all of the people who played in them and what role they played,” said Pennington, who with Schmallenbach reviewed information on more than 614,000 musicians.
+
+It's sound data, said Phil Pendergast, a demographer at Western Washington University and — relevant to this story — the lead singer and guitarist of the doom metal band Khemmis.
+
+Pendergast, who was not involved in Pennington's study, said heavy metal “is probably the best-documented modern art scene in the world as a result of this singular resource.”
+
+After finding that vocalists died at the highest rate, the paper's authors wondered if fame was an influence.
+
+“Do people just know about singers more, and report their deaths more?” Pennington said.
+
+They did an additional analysis that matched Swedish metal musicians to death certificates in that country and concluded that was not a skewing factor.
+
+Why vocalists die more is a matter of speculation. The shares of deaths due to homicide, suicide, or drugs and alcohol were not significantly higher for vocalists, Pennington said.
+
+It might somehow be related to stress, Pendergast said.
+
+“While it can feel good to be the center of attention or receive praise, performers may feel additional stress and anxiety in being the focal point and the most obvious source of critique if things do not go as planned,” he said in an email.
+
+The study's authors wrote that they don't think vocalists need extra medical screening.
+
+“We note only that when a band presents, the clinician might reasonably look first at the one holding the microphone,” they wrote.
+
+\_\_\_
+
+The Associated Press’ health and science coverage receives financial support from the AP Fund for Journalism and private foundations. AP is solely responsible for all content. Find AP’s standards for working with philanthropies, a list of supporters and funded coverage areas at AP.org.
