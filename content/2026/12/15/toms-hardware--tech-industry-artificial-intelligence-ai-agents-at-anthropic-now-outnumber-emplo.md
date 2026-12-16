@@ -1,0 +1,60 @@
+---
+title: AI agents at Anthropic now outnumber employees 8 to 1 — company's 43,000-agent
+  workforce finishes multi-year projects in months and generates 99% of internal messages
+source_url: https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages
+source_site: Tom's Hardware
+source_slug: toms-hardware
+description: Improvements in AI performance and a new understanding of how AI agents
+  work in groups have greatly improved the speed and accuracy of Anthropic's internal
+  agent workforce, which now dominates the company's 5,300-person team by a factor
+  of 8 to 1. It puts the progress of 2026 into perspective, but it also raises questions
+  about what corporate employment will change as businesses adopt agentic workflows.
+image: https://cdn.mos.cms.futurecdn.net/yw5MbtykwkPMNVVs6n2PwU-2000-80.jpg
+published: '2026-12-15T00:00:00Z'
+scraped_at: '2026-12-16T05:56:17Z'
+categories:
+- Technology & Software
+- Hardware
+- Business & Entrepreneurship
+- Careers & Productivity
+people:
+- Claude
+locations: []
+organisations:
+- AI
+- Anthropic
+- Get Tom's Hardware
+- Google
+- Olam Labs
+- Y Combinator
+---
+
+![Bot Farm](https://cdn.mos.cms.futurecdn.net/yw5MbtykwkPMNVVs6n2PwU-1920-80.jpg)
+
+In a new employment report, Anthropic, the company behind Claude, revealed that its 5,300-person team was dwarfed by roughly 43,000 internal AI agents in October 2026. The share of difficult open-ended work successfully handled by Anthropic's internal agents ballooned from 5% to 41% from March to October, and the company discovered that its agents could "get through as much work in one afternoon as they did in the entire month of March." This rapid scaling was accomplished through improved models and the aggressive expansion of "agent teams" that can complete software, medical, and even physical tasks in an ever-decreasing timeframe.
+
+An agent team, as the name implies, is a group of AI agents that works together to accomplish a task. They can delegate subtasks amongst themselves, take on roles that provide oversight to other agents on the team, buddy up with each other to fulfill a job with more speed and accuracy, and, when necessary, collaborate directly with human employees.
+
+Anthropic found that the speed of agent teams improves as you add more agents. In its report, the company detailed a drug design test that pitted a 10-agent team against a 100-agent team. Both teams achieved the same score on the test, but the 100-agent team took half as long to complete its work.
+
+The company provided some real-world examples of how these agents are improving productivity, too. Seven humans working with agents built and integrated a new control system to track changes in internal code within the span of five months, a job that would've normally taken a much larger team several years to accomplish. Plus, agents independently discovered ways to improve Anthropic's AI tech. In one example, agents found a memory leak within their own platform, wrote and tested a fix, and handed it to a human for approval.
+
+This agentic team workflow also produced a mountain of chatter. According to Anthropic, 97% of internal messages within the company were sent to or from a person in March 2026. This metric completely flipped by October, when over 99% of messages were sent to or from an agent. Messages aren't evidence of productivity, of course, and excessive communication occasionally led to dead ends. Anthropic cited an example where an agent team micromanaged itself so hard that it had to ask another agent for permission to run routine commands 61,435 times in one day. Similar hyper-bureaucratic behavior has been observed by researchers outside of Anthropic, including Y Combinator and Olam Labs, which teamed up to test how agents work together in a Minecraft world.
+
+And although Anthropic found clear benefits when increasing the size of agentic teams, large teams often required more human oversight than small teams. The amount of oversight required for these agents may decrease over time, however, as Anthropic claims that the number of difficult open-ended tasks taken on by agentic teams leaped from 5% to 41% in the span of just a few months. Open-ended tasks, which you could also call "vague" tasks, lack clear instructions (often because a human isn't sure how the task needs to be accomplished) and require agents that are good at guiding themselves to a correct conclusion without screwing things up along the way.
+
+Anthropic has regularly reported on the growing importance of AI agents within its company. The previous "how employment is changing" report, published in October 2026, emphasized that the share of junior-level technical roles at Anthropic, which sat at 21% in early 2025, shrank to 14% in late 2026.
+
+Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
+
+Still, the December report is notable because it outlines an extreme employment disparity that may seep throughout corporate workplaces in the coming years. And, unlike Anthropic's October report, the December paper makes zero mention of junior employees. It instead emphasizes that agent teams can successfully perform difficult work, often without much human oversight.
+
+
+
+*Download the Tom's Hardware app for up-to-the-minute updates on* * iOS* * and* * Android**. Also add us as a* * Favorite on Google* * to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.*
+
+* "In its report, the company detailed a drug design test that pitted a 10-agent team against a 100-agent team. Both teams achieved the same score on the test, but the 100-agent team took half as long to complete its work."  
+  The added 90 agents only contributed as much as the original 10 agents. That is a significantly diminished return.  
+  "This agentic team workflow also produced a mountain of chatter. According to Anthropic, 97% of internal messages within the company were sent to or from a person in March 2026. This metric completely flipped by October, when over 99% of messages were sent to or from an agent. Messages aren't evidence of productivity, of course, and excessive communication occasionally led to dead ends. Anthropic cited an example where an agent team micromanaged itself so hard that it had to ask another agent for permission to run routine commands 61,435 times in one day. Similar hyper-bureaucratic behavior has been observed by researchers outside of Anthropic, including Y Combinator and Olam Labs, which teamed up to test how agents work together in a Minecraft world."  
+  Evidently the mythical man month also applies to agents.  
+  it would be cool to see a chart of time to finish the work vs number of agents assigned to it. At some point the time might get longer with more agents. Reply

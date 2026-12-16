@@ -1,0 +1,71 @@
+---
+title: Google’s Antigravity AI tool patched after it was caught writing 287GB to an
+  SSD in 3.5 hours, ate 20% of a drive's lifespan — excessive writes and rewrites
+  attributed to background task tracking
+source_url: https://www.tomshardware.com/uk/tech-industry/artificial-intelligence/googles-antigravity-ai-tool-patched-after-it-was-caught-writing-287gb-to-an-ssd-in-3-5-hours-ate-20-percent-of-a-drives-lifespan-excessive-writes-and-rewrites-attributed-to-background-task-tracking
+source_site: Tom's Hardware
+source_slug: toms-hardware
+description: Developers found that Google Antigravity can place extreme wear on SSDs
+  during long background tasks on Windows, Linux, and macOS. Google's latest updates
+  to the Antigravity CLI and desktop app attempt to fix this behavior, though users
+  may need to update manually if their client failed to automatically install the
+  latest release.
+image: https://cdn.mos.cms.futurecdn.net/7tgzCTWUNt3Fg9pAUdwo4A-2560-80.jpg
+published: '2026-12-15T00:00:00Z'
+scraped_at: '2026-12-16T05:59:03Z'
+categories:
+- Technology & Software
+- Hardware
+people:
+- Rokinamerica
+locations: []
+organisations:
+- AMD
+- Antigravity
+- FaridSafi
+- GeorgeLY
+- Get Tom's Hardware
+- GitHub
+- Google
+- IDE
+- Nvidia
+- QLC
+- SSD
+- TLC
+---
+
+![SSDs](https://cdn.mos.cms.futurecdn.net/7tgzCTWUNt3Fg9pAUdwo4A-1920-80.jpg)
+
+Several developers have confirmed that Antigravity, Google's popular AI-powered Integrated Developer Environment (IDE), can place unnecessary wear on SSDs by performing excessive disk writes and rewrites. The issue, which affects Windows, Linux, and macOS, was first identified by FaridSafi on GitHub. Google appears to have addressed this behavior with its Antigravity App v2.40.1 and Antigravity CLI v1.5.31 updates, so users should check which version they're running and perform a manual update if necessary. The first report claimed the tool wrote 287GB in around three and a half hours, while another user claimed the tool ate 20% of their SSD's lifespan.
+
+The excessive writes and rewrites stem from the way Antigravity keeps track of background tasks. Instead of appending new information to existing log files, the AI-powered IDE fully rewrites the files each time a background task produces new output. GitHub user levinhen, responding to FaridSafi's original issue, claims that Antigravity may perform approximately 400 GB of writes during an eight-hour task, as total writes grow quadratically along a background task's runtime.
+
+In a separate discussion on the Google AI for Developers forum, one user claims that Antigravity burned through 20% of their SSD's lifespan. Interestingly, some users on the forum turned to manual workarounds while waiting for Google to push out an official fix.
+
+This isn't the first time Antigravity has come under scrutiny for mishandling drives or files. The agentic IDE famously wiped a user's hard drive in December 2025 while attempting to clear a cache folder, and developers uncovered that Antigravity conversation data, like log data, can produce excessive file writes in an October 2026 Google AI Developers Forum discussion
+
+It's worth noting that Nvidia and AMD drivers have also drawn criticism in recent months for "hammering" SSDs with unnecessary writes. In an era of ever-increasing SSD prices, consumers and developers are extremely keen on drive endurance, though it seems that they also need to ask whether the software they use every day is placing unnecessary wear on their SSDs.
+
+Again, Google appears to have fixed Antigravity's inefficient background task logging in Antigravity App v2.40.1 and Antigravity CLI v1.5.31 updates, which rolled out on December 14th and December 15th, respectively. These updates explicitly mention "redundant local database writes" and "log file rewriting on every update" in their changelogs. Antigravity updates automatically by default, though you should still check which release you're using.
+
+To trigger a manual update in the Antigravity desktop app, open the Help menu in the IDE's navigation bar (or click Antigravity in the menu bar if on macOS), go to the About Antigravity section, and perform the update. Those using Antigravity CLI can simply run 'agy update' in terminal.
+
+Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
+
+
+
+*Download the Tom's Hardware app for up-to-the-minute updates on* * iOS* * and* * Android**. Also add us as a* * Favorite on Google* * to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.*
+
+* 287 gigabytes is much different than 20% of a drive's lifespan.  
+  Even a relatively old and tiny 250 Gigabyte Samsung 870 Evo has a write endurance of 150 terabytes written (~82 GB/day over 5 years) Reply
+* Normal use of a good SSD is almost infinite: after more than five years of development in Linux my 2TB SSD still around 1% of usage (at least if you believe smartctl). To use 20% in a day is impossible. Note that the SSD in the article is probably a crappy QLC drive, this is the only explanation.Reply
+* derekullo said:287 gigabytes is much different than 20% of a drive's lifespan.  
+  Even a relatively old and tiny 250 Gigabyte Samsung 870 Evo has a write endurance of 150 terabytes written (~82 GB/day over 5 years)GeorgeLY said:Note that the SSD in the article is probably a crappy QLC drive, this is the only explanation.  
+  From the article:  
+  "In a separate discussion on the Google AI for Developers forum, one user claims that Antigravity burned through 20% of their SSD's lifespan. Interestingly, some users on the forum turned to manual workarounds while waiting for Google to push out an official fix."  
+  2 different drives. 2 different claims. Reply
+* Rokinamerica said:From the article:  
+  "In a separate discussion on the Google AI for Developers forum, one user claims that Antigravity burned through 20% of their SSD's lifespan. Interestingly, some users on the forum turned to manual workarounds while waiting for Google to push out an official fix."  
+  2 different drives. 2 different claims.I saw that, what I am saying that this is possible \*only\* with QLC.  
+  5000MB/s\*3600s\* 24=432TB - this is with unsustainable speed (at least with QLC). So, \*theoretically\* yes it is possible, but in a very specific environment. Which is slightly below 20% of modern TLC drives.  
+  In addition it will be noticed immediately, as at these sustained speeds system will become completely unresponsive. Reply
