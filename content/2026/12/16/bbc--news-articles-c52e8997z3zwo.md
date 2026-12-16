@@ -1,0 +1,60 @@
+---
+title: US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case
+source_url: https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss
+source_site: BBC News
+source_slug: bbc
+description: The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean
+  Carroll for defaming her.
+image: https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg
+published: '2026-12-16T00:00:00Z'
+scraped_at: '2026-12-16T17:04:48Z'
+categories:
+- UK
+- News & Politics
+- Business & Entrepreneurship
+people:
+- Donald Trump
+- E Jean Carroll
+- Jean Carroll
+locations:
+- Manhattan
+- New York
+- New York City
+- US
+organisations:
+- BBC
+- Bergdorf Goodman
+- Supreme Court
+- US Supreme Court
+---
+
+![E Jean Carroll ](https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg)
+
+E Jean Carroll is an American journalist, author, and former advice columnist
+
+**The US Supreme Court has agreed to hear US President Donald Trump's appeal of an $83m (£65m) defamation judgement won by writer E Jean Carroll.**
+
+The court said on Wednesday that it will consider the appeal, which was brought on Trump's behalf by the US justice department arguing a law protects federal employees like Trump from personal liability while on the job.
+
+Carroll had won the judgement in 2024 based on her complaint that Trump had defamed her by saying she made up sexual abuse allegations against him.
+
+She had won a case in 2023 in which Trump was found liable of sexually abusing her. The Supreme Court previously rejected an attempt by Trump's personal lawyers to have that case dismissed.
+
+The BBC has contacted Carroll's team for comment.
+
+In a statement to the BBC, a spokesperson said the justice department is "pleased" the Supreme Court granted its request for review and argued a lower court "erred in refusing to consider the Attorney General's certification that President Trump was acting within the scope of his employment."
+
+The justice department had asked the nine Supreme Court justices to review and overturn the defamation judgement because of the Westfall Act, a federal law that shields federal employees from being personally sued for actions taken as part of their job.
+
+The $83 million award by a jury stemmed from Trump's saying in 2019 that Carroll made up the claims of sexual abuse in a Manhattan department store in order to boost the sales of a book.
+
+The justice department argues that Trump, who was president at the time, was a federal employee and made the comments in that capacity. As such, the department argues, the US federal government should have been the defendant in Carroll's suit, not Trump.
+
+Carroll, a former magazine columnist, accused Trump of attacking her in the mid-1990s in a Bergdorf Goodman department store dressing room.
+
+Trump has repeatedly denied any wrongdoing and said he has never met Carroll.
+
+In 2023, a New York jury unanimously found him liable for the abuse and subsequent defamation of Carroll on social media when he was not president. That verdict is final after the Supreme Court rejected Trump's appeals on that case. He paid the judgement amount plus interest in July.
+
+* ![E Jean Carroll seen leaving court in 2024. She wears large sunglasses](https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a14c/live/efc3d020-7f98-11f1-a5f4-433bb9aa2e5a.jpg)
+* + Published17 August![E Jean Carroll at an event in New York City in 2024.](https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8678/live/aa573860-9a50-11f1-96c4-e7f87215742d.jpg)

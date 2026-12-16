@@ -1,0 +1,144 @@
+---
+title: Tommy Robinson given suspended jail sentence for harassing Daily Mail journalists
+source_url: https://www.bbc.co.uk/news/articles/cj62pyx5w6qgo?at_medium=RSS&at_campaign=rss
+source_site: BBC News
+source_slug: bbc
+description: Robinson used "bully-boy, intimidatory tactics" to frighten reporters
+  Andrew Young and Jacob Dirnhuber.
+image: https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3252/live/1def42d0-f952-11f1-a177-cdd300155b36.jpg
+published: '2026-12-16T00:00:00Z'
+scraped_at: '2026-12-16T17:04:49Z'
+categories:
+- UK
+- News & Politics
+- Sports
+people:
+- Alisdair Williamson KC
+- Andrew Young
+- Ben Holt
+- Elon Musk
+- Jacob Dirnhuber
+- Justice Cavanagh
+- Nick Lowles
+- Stephen Lennon
+- Stephen Yaxley-Lennon
+- Tommy Robinson
+locations:
+- Ayia Napa
+- Cyprus
+- England
+- Herts
+- London
+- Luton
+- Southport
+- Suffolk
+organisations:
+- Daily Mail
+- Metropolitan Police
+- Southwark Crown Court
+- Tesla
+---
+
+![Tommy Robinson is smartly dressed and surrounded by people.](https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3252/live/1def42d0-f952-11f1-a177-cdd300155b36.jpg)
+
+Speaking after the hearing, Tommy Robinson said he was "adamant I was going away"
+
+**Far-right activist Tommy Robinson has been given a suspended jail sentence of 12 months for harassing two journalists working for the Daily Mail.**
+
+The 44-year-old, whose real name is Stephen Yaxley-Lennon, was found guilty of two counts of harassment causing fear of violence that related to an article published in August 2024.
+
+Southwark Crown Court heard Robinson, from Luton, used "bully-boy, intimidatory tactics" to frighten reporters Andrew Young and Jacob Dirnhuber.
+
+The Daily Mail had published a headline accusing Robinson of "stoking race riots from his sunbed", and pictured his family on holiday in Cyprus while riots took place in England following the Southport murders.
+
+During the trial in October, prosecutors said Robinson acted as a "bully" when he harassed Young and Dirnhuber over a three-day period, forcing them to employ security at their homes or move out.
+
+Robinson had argued his family had been put in danger as the article showed where they had been staying on holiday, near Ayia Napa.
+
+During sentencing Mr Justice Cavanagh told Robinson: "You did not act reasonably for the protection of your family.
+
+"When the riots began you took it upon yourself to comment on them on social media. You chose through your social media activity to place yourself at the forefront of events.
+
+"You were embarrassed by the revelation that you were lying in your swimming trunks in Cyprus while tweeting about the riots.
+
+"Your reaction crossed the line into harassment putting them into fear of violence."
+
+The judge explained that no photos of his children had been published by the newspaper at any stage.
+
+He added: "You are not being sentenced for who you are. You are not being sentenced for your political and social views."
+
+![Tommy Robinson is standing surrounded by a crowd of people. Some cameras are pointed at him.](https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3851/live/776b9c40-f935-11f1-a11e-7d1d67700488.jpg)
+
+The judge said Stephen Yaxley-Lennon/Tommy Robinson had "showed no remorse" for his actions
+
+During the sentencing hearing, prosecutor Ben Holt said Young reported the threats to police, who advised his family to leave their home in Suffolk.
+
+Young, who was away at the time of the harassment, flew home the following morning and was left fearing for his family's safety, the court heard. He contacted police several more times and was provided with professional close protection.
+
+Dirnhuber left his home for a week, staying in two hotels. The jury heard he was afraid to return home and stopped checking his social media accounts.
+
+Prosecutors said Robinson's decision to hire private detectives was designed to "intimidate" his victims, with photographs taken of Dirnhuber outside his home and cropped images of Young's family posted online by the defendant.
+
+As well as social media posts and direct messages to Dirnhuber, Robinson also became "increasingly menacing" on a telephone call with Young on 5 August 2024 – telling him: "I'm coming to get you."
+
+In addition to the suspended jail sentence, Robinson has been given restraining orders preventing him from contacting Young or Dirnhuber or their families for five years.
+
+The judge said if the orders were breached, the campaigner could be jailed for up to five years.
+
+He was also ordered to pay £5,000 prosecution costs.
+
+![A group of police officers on the road outside a court building](https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/36d6/live/b9283b70-f944-11f1-8195-9b194497d3ab.jpg)
+
+More than a dozen police vans were parked near the court in south-east London ahead of the sentencing
+
+During the sentencing, defence barrister Alisdair Williamson KC said that experts had diagnosed Robinson with a "severe form of ADHD [attention deficit hyperactivity disorder]... he is restless, fidgety and… easily distracted".
+
+They also found Robinson had "complex PTSD [post-traumatic stress disorder]" and "deep-seated anxiety".
+
+"His life, his choices, have taken a toll," said Williamson.
+
+"He was acutely paranoid that he was going to be located and attacked."
+
+Williamson argued that if Robinson was jailed "it is without doubt that he will be held in segregation".
+
+![A judge is sat in court with a laptop in front of him](https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1cdd/live/8db34490-f94d-11f1-8195-9b194497d3ab.jpg)
+
+The judge sentenced Robinson to a year in jail, suspended for two years
+
+The court heard Robinson had 14 previous convictions for 17 offences over the past two decades.
+
+He had also been given a Stalking Prevention Order in 2021 after he had been critical of a female journalist in 2017 and 2018 which the judge said "resulted in a great amount of abuse being directed at this journalist, including threats of rape and murder".
+
+During the sentencing remarks, the court heard Robinson had visited her address and shouted at her from the street and later posted messages on the internet "claiming, again completely falsely and maliciously, that the journalist's partner was a paedophile".
+
+Mr Justice Cavanagh said although it was not connected to this case, it showed Robinson should have been "under no illusion" of how harassment affected reporters.
+
+The judge said that in passing sentence he took into account the fact that, after the jury found him guilty, Robinson gave an interview saying "I didn't even do anything. I could have come back and beat them up, for what they done. I should have battered them for… endangering my family".
+
+The judge concluded the circumstances of the offending did not meet the bar for a custodial sentence. The suspended jail sentence applies for two years.
+
+## 'I'm very happy'
+
+Nick Lowles, chief executive at Hope Not Hate, which campaigns against racism and the far-right, said: "Stephen Lennon is now a convicted harasser, adding to a criminal record that runs back two decades, and the judge made clear he set out to intimidate journalists for doing their jobs.
+
+"He walks free today with a suspended sentence and two million followers on X.
+
+"This won't be the last time he targets his critics and Hope Not Hate will continue to hold him to account."
+
+Speaking outside court, Robinson said: "I'm very happy."
+
+He thanked his supporters and "the gentleman that helped fund this case" - in previous cases Robinson's defence has been funded by Tesla boss and billionaire Elon Musk.
+
+Robinson told the crowd: "I never thought I was walking out that door today.
+
+"I was absolutely adamant I was going away."
+
+Applause and chants rang out from those gathered nearby.
+
+A Metropolitan Police spokesperson said: "Today's sentence reflects the seriousness of Lennon's actions and the impact they had on his victims.
+
+"There are legitimate and established routes that can be pursued by people who have concerns or complaints about their treatment by the media, but Lennon chose not to follow these.
+
+"Intimidating, harassing and threatening others, whether online or in person, is unacceptable and those who engage in this kind of behaviour can expect to face the consequences of their actions."
+
+**Do you have a story suggestion for Beds, Herts or Bucks? Contact us below.**
