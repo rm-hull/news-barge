@@ -1,0 +1,161 @@
+---
+title: Battlelines drawn on BBC’s future as Labour cuts new tax to £100 for poorest
+  homes
+source_url: https://www.independent.co.uk/news/uk/politics/bbc-licence-fee-levy-charter-burnham-labour-b3103895.html
+source_site: The Independent
+source_slug: independent
+description: Tories and Reform UK criticise new levy as ‘BBC poll tax’ – but Labour
+  insist broadcaster ‘will die’ without the new funding model
+image: https://static.independent.co.uk/2026/12/16/13/2d69ad927ab7d2d3aa7a33d3c47f6f08Y29udGVudHNlYXJjaGFwaSwxNzk3NTEyMjgz-2.86697491.jpg?width=1200&height=800&crop=1200:800
+published: '2026-12-16T00:00:00Z'
+scraped_at: '2026-12-17T00:00:26Z'
+categories:
+- News & Politics
+- UK
+- Personal Finance & Investing
+people:
+- Andy Burnham
+- Caroline Dinenage
+- Fleur Anderson
+- Jo Coburn
+- Kemi Badenoch
+- Lisa Nandy
+- Matt Brittin
+- Nigel Farage
+- Polly Curtis
+- Rebecca Paul
+- Robbie Gibb
+- Samir Shah
+- Scrooge
+locations:
+- BBC
+- Brexit
+- Britain
+- Downing Street
+- London
+- UK
+organisations:
+- BBC
+- Board
+- Demos
+- Department for Culture, Media and Sport
+- EU
+- House of Commons
+- LGA
+- Labour
+- Local Government Association
+- PA
+- Putney
+- Reform UK
+- TV Licensing
+- Telegraph
+- The Times
+- Times Radio
+- Tories and Reform UK
+- Tory
+---
+
+The BBC will die without reform, MPs have been warned as Labour confirmed the national broadcaster would be funded by a compulsory levy on each UK household from 2028.
+
+Announcing the plans in the Commons after weeks of speculation, culture secretary Lisa Nandy said a new £150 “national media licence” – down from £180 for the current TV licence – would be enforced, with millions more households expected to fall under the scope of the charge.
+
+Ms Nandy also revealed those who “struggle” would pay a “basic tier” rate of just £100, while current exemptions for people like pensioners and some welfare recipients will still apply.
+
+She told MPs that, without the new levy, the corporation would face an annual funding shortfall of £600m by 2038. “This British institution that we built together and that has been the envy of the world will die,” she said.
+
+The move was quickly attacked by critics, with the Tories and Reform UK dubbing it the “BBC poll tax” – paving the way for the corporation’s future to become a defining issue of the next general election.
+
+There are also concerns the new licence, which will be collected by the existing TV Licensing authority, will be impossible to enforce, while opponents said the reduced rate for poorer households amounted to a “two-tier” system.
+
+![Culture Secretary Lisa Nandy giving a statement in the House of Commons (PA)](https://static.independent.co.uk/2026/12/16/13/9d9fa80a778e5ac8bcc7e23f84476a32Y29udGVudHNlYXJjaGFwaSwxNzk3NTEyMjcw-2.86741620.jpg?quality=75&width=640&auto=webp)
+
+It was revealed that, under the reforms:
+
+* The BBC will have to move its headquarters outside London with the majority of its “senior decision-makers” spread across the UK
+* Eye-watering salaries among top stars at the BBC will be capped, but the level will be decided by the Corporation
+* Political appointments to the BBC board, like former Tory spin doctor Sir Robbie Gibb, will be scrapped
+* A “hardship fund” will be set up for those who struggle to pay, with a consultation next year to decide its scope
+* A targeted “introductory deal” for under-25s will be considered
+* The BBC will be provided with “proportionate access” to “limited” government-held data to help enforce the charge
+
+It is understood an additional 3.8 million households would fall within the scope of the new charge. Prime minister Andy Burnham said there would be “significant sanctions” for people who failed to pay.
+
+*The Times* reported on Wednesday that the tax would be enforced by bailiffs and that licensing authorities would have access to people’s personal data in order to guarantee all households are funding the corporation.
+
+Culture secretary Lisa Nandy plans to decriminalise the license fee, which would allow bailiffs to enforce the tax by seizing items from people’s homes that could be sold to recoup debts if they did not pay, the outlet reported.
+
+Conservative leader Kemi Badenoch has announced she would “scrap” the new structure to the licence fee if she is returned to Downing Street
+
+“Andy Burnham can call it whatever he likes – a compulsory charge on households is a poll tax and the next Conservative government will scrap it,” she told the *Telegraph*.
+
+![Kemi Badenoch would abolish the new levy](https://static.independent.co.uk/2026/12/16/14/01M9TH2HZM78D9GZBH0KFQSP82.jpg?quality=75&width=640&auto=webp)
+
+“The renewal of the BBC’s royal charter was an opportunity to have a serious conversation about what we want from our national broadcaster and how we pay for it in the 21st century.
+
+“Instead, Burnham and Culture Secretary Lisa Nandy have bungled it. We’ve had weeks of confusion, contradictory statements and political chaos, culminating in the one thing Labour always turns to: more tax.”
+
+After the plans were laid out in the House of Commons, BBC chair Samir Shah welcomed the move, adding the organisation is a “national asset, owned by the British public, purely for public good”.
+
+But it prompted outcry from the government’s political rivals. Some criticised what they claim would amount to a “two-tier” system after Ms Nandy laid out plans for a £50 reduction to the levy and a “hardship funding” for those who may struggle to pay.
+
+Shadow culture secretary Rebecca Paul confirmed her party would cancel the new levy if it wins power again.
+
+“Make no mistake, a compulsory levy is a poll tax. This new poll tax is a breach of Labour’s manifesto commitment. It said Labour will not increase taxes on working people,” she said. “This is a new tax on working people who don’t currently have a licence.”
+
+Reform UK leader Nigel Farage also chose to ask about the BBC in his question in PMQs rather than Brexit on a day when the prime minister had confirmed he is going cold on rejoining the EU, warning Labour was not learning the lesson of Scrooge that “Christmas is about giving, not taking away” with a new tax.
+
+He claimed that the new tax will be “incredibly unpopular”. More in Common polling released on Wednesday showed that every option of increasing the licence fee or expanding its base is opposed by a plurality of voters while the most popular solutions are to replace it with a subscription model of advertising.
+
+The Liberal Democrats accused the government of “botching” the issue.
+
+![The change comes in response to falling TV licence revenue](https://static.independent.co.uk/2026/12/16/13/156eb76eb253cc6a87ab4bc2efbad392Y29udGVudHNlYXJjaGFwaSwxNzk3NTE0ODUy-2.49757492.jpg?quality=75&width=640&auto=webp)
+
+However, a defiant Ms Nandy insisted the BBC needs to be saved and challenged the other political parties to spell out what they would do with the charter renewal.
+
+“We do not believe that the BBC should be funded through general taxation and therefore subject to constant negotiation with the government about its future,” she said.
+
+“It is our national broadcaster, not a state broadcaster, and it must remain so. We also believe that the BBC does things no other broadcaster could or could, and so we reject those who seek to privatise it.”
+
+Ms Nandy argued that everyone in the country benefits from the BBC while less than 80 per cent shoulder the entire cost.
+
+She also warned that, had the licence fee remained, it would have risen to £232 by 2030 “which was unsustainable and not fair”.
+
+Instead, she championed the new levy as a £30 cut, even though millions of households which currently pay nothing will be hit with the new charge.
+
+She also confirmed that “all existing concessions” including people on benefits and pensioners on pension credit aged over 75 would continue to not have to pay the licence fee.
+
+The new levy is expected to rise annually through inflation, she added, and the corporation will be granted a permanent charter, with a new cycle of targeted 10-year reviews aiming to engage the public and stakeholders.
+
+But Ms Nandy avoided questions on how the new levy will be enforced after non-payment of the licence was decriminalised by the Tories five years ago. The Department for Culture, Media and Sport said it would be decided when the charter renewal was completed.
+
+Tory culture committee chair Dame Caroline Dinenage, who has supported the continued funding of the BBC, warned Ms Nandy had misrepresented her committee’s conclusions.
+
+She said: “We said the BBC should do less and do it better and cheaper and rebuild trust from the public. She is basically saying that the BBC should do more for less.
+
+“It really is in keeping with the cloud cuckoo land of the economics of this government.”
+
+![Burnham said there would be ‘significant sanctions’ for those who do not pay](https://static.independent.co.uk/2026/12/16/23/2309549311..?quality=75&width=640&auto=webp)
+
+And former BBC broadcaster Jo Coburn said on Times Radio: “It’s become a state broadcaster. I mean, we at the BBC would never really describe it as a state broadcaster, but I think today we will. It has become a state broadcaster with this decision. But it has then to prove its worth to the nation and I think that’s the next thing that I’m looking to the BBC to do.”
+
+However, Labour MPs welcomed the decision with Putney MP Fleur Anderson “thanking the secretary of state for saving the BBC.”
+
+She added: “If you are a party that backs Britain, you back the BBC.”
+
+Polly Curtis, chief executive of the influential Demos think tank, which has championed keeping the BBC as a public service broadcaster, added: “This is a landmark moment.
+
+“The BBC will now be more governed by and accountable to the people who pay for it than ever before. By making the BBC engage with the public on ‘major strategic’ decisions and by ending most political appointments to the Board – the government is handing significant power to the public."
+
+Meanwhile, councils are relieved that a plan to add it to the council tax, which could have seen mass non-payment, has been dropped.
+
+A Local Government Association (LGA) spokesperson said: “How the BBC is funded is a matter for the government, but we are pleased it has acted on our concerns and opted not to use the council tax system to collect it.”
+
+BBC director-general Matt Brittin said if the UK wants homegrown storytelling and independent journalism, then it needs to be “properly funded”.
+
+Asked if the BBC will get more or less funding from this, he said he understands the decision to try to offer the “vast majority of people” a “significant price cut”, but added that he needs to understand the detail of what is proposed now through the white paper.
+
+“There will be some challenges because like all media we are having to operate in a more constrained situation,” he said.
+
+Mr Brittin would not directly address the question of prosecutions, but said there has been a “very anachronistic model” for a long time where many people consume BBC content without realising it.
+
+He added that the broadcaster’s board will have a “proper look” at the proposals today and aim to come back with more details on the BBC’s response in the new year.
