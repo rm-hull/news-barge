@@ -1,0 +1,67 @@
+---
+title: Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims
+source_url: https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims
+source_site: The Guardian
+source_slug: guardian
+description: Comments come after China claimed the US ‘does not support the views
+  and actions of the leader of the Taiwan region’
+image: https://i.guim.co.uk/img/media/cc945e30e77e65d9dfadc579c65284346c9b9aa8/192_0_1641_1313/master/1641.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e5a813db77c4c07ad411c21ca5445084
+published: '2026-12-17T00:00:00Z'
+scraped_at: '2026-12-17T05:44:16Z'
+categories:
+- UK
+- News & Politics
+- Business & Entrepreneurship
+- Society & Culture
+people:
+- Donald Trump
+- Lai Ching-te
+- Xi Jinping
+- Yu-chen Li
+locations:
+- Beijing
+- China
+- Miami
+- Taipei
+- Taiwan
+- US
+- United States
+- Washington
+organisations:
+- AI
+- G20
+- Trump
+- Xi-Trump
+---
+
+Taiwan has accused Beijing of “deliberately distorting the facts” regarding US policy on the self-governing island, saying that China had misrepresented Donald Trump’s position after he met with Chinese leader Xi Jinping in Miami.
+
+“Beijing, as usual, is deliberately distorting the facts in an attempt to mislead the international community regarding US policy toward Taiwan,” Taiwan’s foreign ministry said on Wednesday.
+
+The comments came after China claimed the US “does not support the views and actions of the leader of the Taiwan region”.
+
+China’ foreign ministry published a readout on Wednesday of Xi Jinping’s meeting with Donald Trump at the G20 summit in Miami.
+
+The readout said: “President Xi elaborated on the position on the Taiwan question. President Trump said the US policy on Taiwan has not changed and the United States does not support the views and actions of the leader of the Taiwan region.”
+
+The US later downplayed China’s comments. Trump told reporters that Taiwan was discussed “very little” in his dinner with China’s leader, the fourth face-to-face meeting between the two presidents this year.
+
+Asked if Trump had offered any new commitments regarding Taiwan, China’s foreign ministry declined to elaborate.
+
+Taiwan is a self-governing territory of more than 20 million people, which Beijing claims as part of China. Xi has not ruled out the use of force to achieve his aim of bringing Taiwan under Chinese control. The US does not have formal diplomatic relations with Taiwan but is bound by law to provide Taiwan with the means to defend itself, most notably through weapons sales.
+
+The US has traditionally been a strong international backer of Taiwan, but under Trump that support has wavered. Beijing has called Taiwan “the most important issue in China-US relations” and has urged Washington to reduce its arms sales to Taipei.
+
+Last year, Trump approved an $11bn arms package for Taiwan, the largest ever. But after meeting with Xi in Beijing in May this year, Trump paused a second package, worth $14bn, which remains on hold.
+
+Trump described weapons sales to Taipei as a “very good negotiating chip” for Washington with Beijing, adding that he was “not looking to have somebody go independent”.
+
+China views Taiwan’s president Lai Ching-te as a “separatist” and punishes countries that engage with his administration. Lai rejects Beijing’s claims over Taiwan and says that only Taiwanese people can decide their future.
+
+The majority of Taiwanese people reject the idea of Chinese rule. But there is increasing scepticism about the value and reliability of US support. One commentary published on Wednesday in Taiwanese media said: “If Taiwan blindly follows US commands in cross-strait relations, it will merely be a pawn used by the US to leverage mainland China.”
+
+Trump is negotiating with Xi on a host of issues including trade and AI. China’s readout of the Xi-Trump meeting also claimed that Trump said that the US was willing to export more chips to China.
+
+Advanced semiconductors, the supply of which is controlled by the US, are needed to power China’s AI boom. Trump told reporters that he was willing to sell China “non-elite chips”, signalling that the most cutting-edge models would remain under export restrictions.
+
+*Additional research by Yu-chen Li*
