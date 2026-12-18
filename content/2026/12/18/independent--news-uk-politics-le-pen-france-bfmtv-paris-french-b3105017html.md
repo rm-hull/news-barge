@@ -1,0 +1,95 @@
+---
+title: Le Pen's possible path to power in France includes tough choices for her personally.
+  Here's why
+source_url: https://www.independent.co.uk/news/uk/politics/le-pen-france-bfmtv-paris-french-b3105017.html
+source_site: The Independent
+source_slug: independent
+description: Marine Le Pen faces a dilemma in her ongoing embezzlement case that could
+  affect her presidential bid
+image: https://static.independent.co.uk/2026/12/16/07/France_Elections_64476.jpg?width=1200&height=800&crop=1200:800
+published: '2026-12-18T00:00:00Z'
+scraped_at: '2026-12-18T09:28:24Z'
+categories:
+- News & Politics
+- UK
+people:
+- Alexandre Viala
+- Le Pen
+- Marine Le Pen
+- Sylvie Corbet
+locations:
+- France
+- Paris
+organisations:
+- BFMTV
+- Constitutional Council
+- Court of Cassation
+- European Union
+- Le Pen
+- Montpellier University
+- The Court of Cassation
+---
+
+Before voting begins in April in France's presidential election, leading candidate Marine Le Pen has a thorny dilemma in her long-running embezzlement saga that could bar her path to power.
+
+Plowing ahead with her legal campaign to clear her name — now at France's highest court — carries a risk that the far-right leader could be left off the ballot. How big of a risk is hotly debated by legal experts. Increasingly, Le Pen is signaling that she may drop her appeal to the Court of Cassation, if only to avoid that outcome.
+
+But doing so would be a bitter pill. Having always declared her innocence, the former lawyer would be accepting the guilty verdict handed down by an appellate court in July and its punishment, which included the wearing of a court-ordered electronic monitor.
+
+Le Pen says she'll do whatever it takes to run and is portraying herself as a martyr for France.
+
+“I would campaign with a ball and chain on my foot, with hands tied behind my back, if that's what it took to save my country,” she said in an interview with French broadcaster BFMTV.
+
+Here's a closer look at the next phases in the legal proceedings for the National Rally candidate:
+
+A new ruling brings some clarity
+
+The Court of Cassation this week confirmed the date of the hearing for Le Pen's appeal: March 4 next year.
+
+It did so Wednesday evening after rejecting a series of motions that Le Pen's legal team and other defendants had lodged. Had the court accepted any of the motions — which questioned the constitutionality of laws applied in the case — it would have had to ask the Constitutional Council to weigh in.
+
+That would have pushed back an appeal hearing to early June.
+
+France will have a new president before then. The election runoff is set for May 2, although the dates are now under review. Either way, Le Pen would be beyond the reach of the law by June if she's elected, covered by presidential immunity while in power.
+
+To some legal experts, the constitutionality motions looked like delaying tactics. The Court of Cassation rejected all 11 of them.
+
+Le Pen's tough choice
+
+With the hearing date now set, Le Pen may decide to throw in her cards before then.
+
+Pursuing her appeal keeps alive the possibility that she could win it. And that, somewhat perversely, could be bad for her, some legal experts believe.
+
+They argue that a Court of Cassation victory that overturns the guilty verdict for Le Pen from a Paris appeals court in July would, in turn, then resurrect an earlier guilty verdict handed down to her in 2025.
+
+In both the first trial and the appellate trial, Le Pen was found guilty of embezzling European Union funds. But the appeal court’s sentence was lighter and cleared her path for a fourth run at the presidency.
+
+The first verdict was a political death sentence for Le Pen because it barred her from seeking public office for five years and took effect immediately.
+
+Although legal experts are divided on whether the tougher first ruling could come back to bite her if she wins her Court of Cassation appeal, Le Pen is signaling that she won't take that risk.
+
+“If I am in that case, obviously I would be forced — which would, in fact, be terrible — to renounce my appeal,” she said to BFMTV.
+
+“I would be obliged to renounce defending my innocence,” she added. “I am ready to make all the sacrifices for the French — that is a certainty — including this one. But obviously, it would cost me.”
+
+Le Pen said she wants the Court of Cassation to dispel the doubts by ruling before the March hearing whether the first verdict could be resurrected.
+
+Reached by phone, the court said it wouldn't comment on Le Pen's request for clarity on that issue.
+
+Dropping her appeal could resurrect electronic monitoring
+
+The final word on whether Le Pen can run is likely to come not from a court but from a council of sages. The Constitutional Council will rule on which of the dozens of presidential hopefuls are eligible to stand as candidates. That decision is expected in March.
+
+Le Pen is now “weighing her options,” Alexandre Viala, a professor of constitutional law at Montpellier University, said. “She’s shaping her strategy around a single goal: getting elected, whatever it takes. She’d rather live with a conviction than be presumed innocent but barred from running. What matters to her is achieving that goal: being elected president of France.”
+
+If Le Pen drops her appeal, her July conviction would become final and she could be required to wear an electronic ankle monitor. But she is unlikely to be fitted with one before the presidential election. If elected, she wouldn't wear one as president either.
+
+Ultimately, voters may end up having to decide whether to elect a president with a criminal conviction, a first for France’s modern republic.
+
+Some voters may even see Le Pen's handling of the case as proof of ingenuity, Viala said.
+
+“They might think, ‘Here’s someone who knows how to elbow their way through.’”
+
+\_\_\_
+
+Sylvie Corbet in Paris contributed.
