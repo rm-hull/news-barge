@@ -1,0 +1,31 @@
+---
+title: This Vacuum Made My Chores Almost Fun
+source_url: https://www.wired.com/story/levoit-vortexiq-pro-cordless-vacuum-deal/
+source_site: Wired
+source_slug: wired
+description: My least favorite chore is no longer a dreaded albatross thanks to this
+  little machine.
+image: https://media.wired.com/photos/6b247c097c8bdb3b5dfb137c/191:100/w_1280,c_limit/The-Stick-Vacuum-I-Can't-Stop-Using-Is-On-Sale.jpg
+published: '2026-12-18T00:00:00Z'
+scraped_at: '2026-12-18T17:41:45Z'
+categories:
+- Technology & Software
+- Science
+- Lifestyle & Fashion
+people: []
+locations:
+- Levoit
+organisations: []
+---
+
+I am not a vacuum enthusiast—at least I wasn't until I started testing this cordless stick vacuum from Levoit. It'll be a pick in our buying guide eventually, but it's on sale right now, so you're getting the early preview. This deal is the best price I've seen for it, and I personally think it would make a good gift for yourself or someone else in need of an upgrade.
+
+## 50 Percent Off My Favorite Affordable Cordless Vacuum
+
+Dare I say this vacuum makes the task of cleaning my floors fun? Yes it does. It's very lightweight at 3-and-a-half pounds, and it's also quite easy to maneuver. The battery takes a while to charge, but it can be done while mounted on the wall (or simply plugged in). It has 60 minutes of efficient run time, and I have yet to fully drain the battery before I'm done cleaning, despite the fact that I reach for it constantly. It also has a bright green light on the front of the motor bar that helps spot dust and debris. I regularly carry it from room to room, spot-cleaning everything, including spilled potting soil, random fur tumbleweeds, the litter my cat scatters in her room, and the dust that seems to accumulate in front of my door even if I haven't left the house.
+
+The built-in filter traps dust efficiently, and it's easy to clean out the dustbin with the push of a button. The motorized main brush head is designed to prevent hairs from getting tangled in it, and I think it's doing a great job considering I haven't had any issues yet. It has three cleaning modes, but I very rarely have to push it past the base power level—it simply sucks everything up without fuss.
+
+The only real issue I've faced is that it can struggle on very high pile rugs and thin runner rugs (which can get sucked up into it). The vacuum shuts off if this happens, so it won't cause any damage, but it might not be the best pick for homes with lots of fluffy carpets around. But for hardwood floors, I have yet to try anything that I like better. Now, if you'll excuse me, I have to go vacuum my front entryway … again.
+
+*Power up with unlimited access to*WIRED*.**Get best-in-class reporting and exclusive subscriber content that's too important to ignore. Subscribe Today.*

@@ -1,0 +1,188 @@
+---
+title: The 20 Most WIRED TV Shows of All Time
+source_url: https://www.wired.com/story/the-20-most-wired-tv-shows-of-all-time/
+source_site: Wired
+source_slug: wired
+description: The best television shows reflect our fears and give shape to our ambitions.
+  They also keep us informed, entertained, and—OK, we’ll admit it—soothed.
+image: https://media.wired.com/photos/6b22bfbc026bb3fc1230d51e/191:100/w_1280,c_limit/Get-WIRED-TV-Culture.jpg
+published: '2026-12-18T00:00:00Z'
+scraped_at: '2026-12-18T17:40:50Z'
+categories:
+- Technology & Software
+- Science
+- Film & TV
+- Arts & Culture
+people:
+- Alan Moore
+- Amy Winehouse
+- Angela Watercutter
+- Asimov
+- Bill Gates
+- Carl Sagan
+- Charlie Brooker
+- Craig Silverstein
+- DJ Premier
+- Dave Gibbons
+- David Attenborough
+- Deanna Troi
+- Duncan Trussell
+- Elon Musk
+- Emily St. John Mandel
+- Gang Starr
+- Gene Roddenberry
+- God
+- Gordon Moore
+- Jack Dorsey
+- James Burke
+- Jason Kehe
+- Jean-Luc Picard
+- Jennifer M. Wood
+- Joe Weisberg
+- Ken Liu
+- Lee Pace
+- Mark Ronson
+- Mark Stephens
+- Mark Zuckerberg
+- Michael Calore
+- Mike Judge
+- Myley Cyrus
+- Nathan Fielder
+- Paul Allen
+- Picasso
+- Richard Hendricks
+- Robert X. Cringley
+- Russell T. Davies
+- Steve Jobs
+- Steve Wozniak
+- Uptown Funk
+- Wesley
+- William Riker
+locations:
+- San Junipero
+- Shakespeare
+- Silicon Valley
+organisations:
+- AMC
+- Akai
+- Apple TV
+- BBC
+- Babylon
+- Battlestar Galactica
+- Britbox
+- Burke
+- CIA
+- Catch Fire*** Humanity
+- Disney
+- HBO
+- LP
+- PBS
+- Pendleton Ward
+- Severance
+- Silicon Valley
+- WIRED
+---
+
+WIRED has always been relentlessly focused on the future. So it makes sense that we’re also obsessed with the movies, books, and TV shows that help us understand where the world is going—and how we got here. For the first time, we’ve collected the very best of these cultural touchstones in one place.
+
+The lists we’ve assembled are a motley bunch. There’s fiction and nonfiction, sci-fi and documentaries, miniseries and shows that have been running for decades. *Farscape*made the cut, but* Battlestar Galactica*didn’t. Doctor Who is here right alongside David Attenborough and Carl Sagan. How did we make our picks? We argued, of course, for weeks on end. How competitive was it?* Severance* only scored an honorable mention. In order to create a fuller understanding of how we arrived at this moment, our lists take more into account than the best things released this year or even this century. You’ll find new and current titles next to picks from decades ago.
+
+The selections below may not have much in common at a glance, which is kind of the point; WIRED contains multitudes. Well, except for this: They’re crystal balls and mirrors all at once. And these are our absolute favorites.
+
+*Curated and written by: Michael Calore, Jason Kehe, Angela Watercutter, and Jennifer M. Wood*
+
+**🔗** The 20 Most WIRED Books of All Time**🔗** The 20 Most WIRED Movies of All Time
+
+## ***Halt and Catch Fire***
+
+Humanity is often a missing ingredient in stories about technology. But it’s at the heart of this Emmy-nominated—yet still woefully underwatched—AMC drama. Against the backdrop of the personal computer revolution and the birth of the web, a charismatic salesman, a pair of married engineers, and a programming prodigy collectively dismantle the mythology of the lone tech genius. Innovation is a messy, collaborative process driven as much by personal relationships and spectacular failures as by flashes of brilliance, and the show drives that home. It also foregrounds the contributions of women in an industry whose history is largely told through the accomplishments of men. Perhaps most importantly, *Halt and Catch Fire* captures the optimism that fueled the early internet—and the first cracks in the promise that a more connected world would be a better one.
+
+## ***The Midnight Gospel***
+
+The high point of the podcast revolution wasn’t a podcast. It was an animated TV show that … somehow animated … on top of already existing podcast audio? Very grotesquely and cosmically? Saying more would spoil the natural high of experiencing it for yourself. Getting unnaturally high beforehand, on the other hand, spoils nothing.
+
+If you like this, check out *Adventure Time*from* Midnight Gospel* cocreator Pendleton Ward. Also listen to Duncan Trussell’s podcast.
+
+## ***Watch the Sound With Mark Ronson***
+
+Musician and producer Ronson (Amy Winehouse, Myley Cyrus, “Uptown Funk”) takes us into the recording studio to give us a hands-on tutorial on modern music production. Each episode covers a different technology—drum machines, synthesizers, Auto-Tune, distortion—and Ronson trots out his famous friends to talk about how each one works as a creative tool. They actually make music on the show, building raw tracks into polished songs as they talk through their process. In one scene, Gang Starr’s DJ Premier puts together a slick beat with nothing but a jazz LP and an Akai sampler. It’s like watching Picasso paint a mural. The series dropped on Apple TV in 2021 with barely a blip of attention, but it’s not to be missed.
+
+## ***Years and Years***
+
+Probably Russell T. Davies’ one true masterpiece—and somehow his most ignored. Blessedly bingeable at six episodes, it opens with a bang so timely and magnificent our hearts are still pounding. Then it sticks a tricky, transhumanist ending.
+
+## ***Cosmos: A Personal Journey***
+
+Astronomy, physics, evolution, and human history are all explored in Carl Sagan’s 1980 series for PBS. Sagan—in his full professorial flush of turtlenecks, tan sport coats, and loping vocal cadence—takes viewers on a grand tour of the universe while piloting his crystal-powered “ship of the imagination.” The subject matter may feel entry-level, but few people did more to popularize science in the late 20th century than Sagan—*Cosmos* has aired in over 60 countries and been seen by more than half a billion people—and the host’s wide-eyed approach still reels you in. If you aren’t charmed by the scene where he films a young Italian boy riding a Vespa at the speed of light to demonstrate redshift and blueshift, you might need to recalibrate your instruments.
+
+## ***Pantheon***
+
+The doomers will insist artificial intelligence is one of the most dangerous technologies ever developed. Maybe don’t tell them about “uploaded intelligence,” the central concept and plot-driver of this animated series from Craig Silverstein and sci-fi writer Ken Liu. In a world a lot like ours, a handful of hackers have uploaded their intelligences to the cloud, where they live on in virtual reality as sentient beings and do battle with a criminal conspiracy that wants to use the tech for evil. The animation is fairly standard, but the story is gripping, the star-studded cast is exemplary, and the series has some of the most accurate representations of actual hardware and software hacking ever put on screen.
+
+## ***Triumph of the Nerds: The Rise of Accidental Empires***
+
+The most entertaining computer history course imaginable is right there on YouTube, Robert X. Cringley’s three-part public TV documentary from 1996. It follows the personal computer from its 1975 arrival up to the moment in the late ’90s just before the internet upturned and supercharged the entire PC industry. The whole thing is hosted with jocular prime-time-news-magazine energy by Cringley, the pen name of recently deceased journalist and Silicon Valley columnist Mark Stephens, upon whose book, *Accidental Empires*, the series is based. All the OGs sit for interviews—Steve Jobs, Bill Gates, Steve Wozniak, Paul Allen, Gordon Moore—and remain remarkably loose-lipped. Their candor gives this oral history the verve it deserves.
+
+If you like this, check out the “Silicon Valley” episode of PBS’ *American Experience*.**🔗** Watch on Docurama, or find all three episodes in varying quality on YouTube
+
+## ***Star Trek: The Next Generation***
+
+Even though the original *Star Trek*in the late 1960s did the same thing,* Star Trek: The Next Generation*achieved new heights when it came to imagining a future full of exploration of strange new worlds. Gene Roddenberry, who created both series, had a mission to show a universe in which species from all over the galaxy could peacefully coexist. The bridge of the USS* Enterprise* had a human captain (Jean-Luc Picard) and first officer (William Riker), but also a Klingon (Worf), a Betazoid (Deanna Troi), and a humanoid (Data). They all worked together, finding ways to explore space in ways where everyone was able to play to their strengths. Even Wesley.
+
+If you like this, watch the original series and its many offshoots.
+
+## ***Planet Earth***
+
+What did people smoke weed to before *Planet Earth*?* The Wizard of Oz*and* Dark Side of the Moon*?* Friday*? The Beatles? Regardless, the act of firing up the largest TV one could find and getting lost totally changed with* Planet Earth*, the BBC’s epic 2006 docuseries. Across 12 episodes it goes from the depths of the ocean to the highest mountain peaks, showing how life marches on across all of them—in stunningly shot detail. Just mind-blowing stuff, man.
+
+## ***Foundation***
+
+Apple TV’s adaptation of Isaac Asimov’s series of seminal sci-fi novels is ambitious and visually spectacular. It’s a full meal: mathematics, predictive science, class warfare, and a dynasty of cloned emperors using technology to maintain its grip on power. Also, shirtless Lee Pace smoking space mushrooms. Though it was conceived decades before our lives were governed by algorithms, Asimov’s ideas feel particularly urgent today, as the series interrogates the relationship between technological advancement, political power, and individual autonomy.
+
+## ***The Rehearsal (Season 2)***
+
+Leave it to Nathan Fielder to make one of the most compelling arguments for the importance of human psychology in technological design. In the second season of his genre-defying HBO series/social experiment, Fielder turns his penchant for elaborate simulations into an investigation of commercial aviation safety, employing everything from flight simulators to a painstaking recreation of an airport terminal and even going so far as to earn his commercial pilot’s license. (That Evanescence’s “Bring Me to Life” factors into any of this is quintessential Fielder.) Beneath the absurdity of his methods lies a remarkably serious inquiry into the limitations of technology: For all the engineering ingenuity that goes into making air travel safe, something as fundamentally human as a first officer’s reluctance to challenge a captain’s authority can render it all moot.
+
+If you like this, read our primer on Fielder’s work, and read our exclusive interview with him.
+
+## ***Black Mirror***
+
+Perhaps the most disturbing thing about *Black Mirror* is how frequently its episodes have gone from speculative fiction to something resembling documentary. Since its 2011 debut, Charlie Brooker’s Emmy-winning anthology series has imagined a succession of unsettling near futures. Brooker’s background as a satirist informs his approach to technology, which is less about the potential evils of the machines we create than the human shortcomings they amplify. From the commodification of grief (“Be Right Back”) to the abuse of power in virtual worlds (“USS Callister”), the series has proven remarkably prescient. Yet some of its most powerful moments, notably in the poignant “San Junipero,” come when Brooker allows himself to imagine how technology might enrich our lives—or our afterlives.
+
+## ***Connections***
+
+British science historian James Burke is the host of this 1978 series for the BBC. With wry jokes, staged recreations, and a flair for dramatic storytelling, Burke traces how the earliest technologies (aqueducts, ploughs, cannons) led to the development of modern technologies (vacuum pumps, oil rigs, internal combustion engines). The “connections” promised in the title aren’t always direct, but the series does make the point that history’s most consequential inventions were anything but spontaneous.
+
+If you like this, check out Burke’s sequel *Connections*series from 1994, 1997, and 2023, as well as his companion series about the history of scientific discovery,* The Day the Universe Changed*.
+
+## ***Station Eleven***
+
+What better way to examine our dependence on technology than to imagine a world without it? Adapted from Emily St. John Mandel’s best-selling 2014 novel, *Station Eleven* chronicles the aftermath of a catastrophic pandemic that brings modern civilization to a standstill. In relegating once-indispensable devices like smartphones and laptops to museum displays, the miniseries underscores the fragility of our technological infrastructure. Yet its depiction of a traveling Shakespeare troupe offers an unexpectedly hopeful counterpoint: Even in the absence of digital connectivity, storytelling—one of humanity’s oldest means of preserving knowledge and fostering connection—endures.
+
+## ***Farscape***
+
+In our universe, *Battlestar Galactica*is the greatest sci-fi show of all time. In some adjacent, loopier, sappier, poppier universe,* Farscape* is the greatest sci-fi show of all time. Luckily, a nice inhabitant of that other dimension beamed it over to us, so now we have both.
+
+If you like this, you will probably also love *Babylon 5*and* Firefly*.
+
+## ***Silicon Valley***
+
+Before Mike Judge made a career out of satirizing workplace culture, the *Office Space*creator worked as an engineer in Silicon Valley. That firsthand experience, coupled with his writers’ extensive research, made this series so painfully accurate that some tech insiders admitted they couldn’t bear to watch it (Jack Dorsey, Elon Musk, and Mark Zuckerberg were reportedly not fans). Over six seasons, the misadventures of awkward entrepreneur Richard Hendricks laid bare the enormous egos, ethical compromises, and often ridiculous machinations of startup culture. In exposing the yawning chasm between the tech industry’s world-changing rhetoric and its relentless pursuit of profit,* Silicon Valley* offered a much-needed reality check at a time when much of the world was still enamored with its billionaire wunderkinds.
+
+## ***The Americans***
+
+At a moment when fictional spies can seemingly infiltrate any government agency with a few keystrokes or a well-placed romantic overture, there’s something particularly compelling about the painstakingly analog espionage of *The Americans*. Created by former CIA officer Joe Weisberg, the series follows two Soviet spies posing as a suburban American couple in the 1980s. The show’s meticulous recreation of Cold War surveillance technology, from specialized espionage equipment to the humble pay phone, is more than an exercise in historical accuracy. By making the acquisition, transmission, and safeguarding of intelligence such labor-intensive undertakings,* The Americans* puts our contemporary relationship with—and unprecedented access to—information into perspective.
+
+## ***Watchmen***
+
+In the alternate 2019 of Damon Lindelof’s *Watchmen*, smartphones are nonexistent, memories can be ingested in pill form, and billionaires have the technological means to play God. In expanding upon Alan Moore and Dave Gibbons’ landmark graphic novel, the* Lost* cocreator challenges the notion that technological progress follows a predetermined path. The conspicuous absence of the internet in this imagined reality is a particularly fascinating illustration of how fear, prejudice, and collective trauma can shape which innovations a society embraces and which it rejects. That many of our own technological anxieties, including the erosion of privacy and the outsize influence of tech oligarchs, persist in this radically different world makes the miniseries all the more compelling.
+
+## ***How It’s Made***
+
+In 416 episodes across 32 seasons, this series takes us inside modern factories to show how consumer goods, foodstuffs, and industrial products are manufactured, processed, and packaged. Marimbas, smoked salmon, fortune cookies, manhole covers, ice cream cones, mayonnaise, IMAX cameras, whistles, incense, apple cider—it’s a fascinating, maddening, never-ending conveyor belt of *stuff*.
+
+If you like this, check out the companion series, *How It’s Made: Dream Cars*.
+
+## ***Doctor Who***
+
+No conversation about technology and television is complete without mention of *Doctor Who*. For more than 60 years, the British sci-fi institution has served as a barometer of our evolving technological anxieties, from the nuclear-age fears that informed its earliest episodes to more contemporary concerns about digital surveillance and our dependence on smart devices. Yet for all the potentially terrifying applications of technology the series has imagined, it remains remarkably optimistic about the power of scientific ingenuity. After all, The Doctor’s greatest weapons have always been an insatiable curiosity, formidable intellect, infectious enthusiasm, and a sonic screwdriver. While it’s uncertain what will happen with the show’s next incarnation in 2028, regeneration has always been part of its DNA.**🔗** Watch the first 26 seasons on Britbox. Watch seasons 1–13 of the modern reboot on AMC+. Watch the most recent seasons on Disney+
