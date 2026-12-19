@@ -1,0 +1,125 @@
+---
+title: Russian drones have turned this Ukrainian city into a kill zone for its few
+  remaining residents
+source_url: https://www.independent.co.uk/news/vladimir-putin-donetsk-donald-trump-g20-moscow-b3105612.html
+source_site: The Independent
+source_slug: independent
+description: The eastern Ukrainian city of Kramatorsk is being overtaken by an expanding
+  kill zone where drones fire on anything that moves, leaving its few remaining residents
+  in peril
+image: https://static.independent.co.uk/2026/12/17/22/APTOPIX_Russia_Ukraine_War_68823.jpg?width=1200&height=800&crop=1200:800
+published: '2026-12-19T00:00:00Z'
+scraped_at: '2026-12-19T11:57:29Z'
+categories:
+- News & Politics
+- UK
+- Technology & Software
+people:
+- Asya
+- Donald Trump
+- Freaky
+- Ivan Sliptsov
+- Larsik
+- Mishka
+- Mykhailo Kholopov
+- Nina Sorokina
+- Tishka
+- Vasilisa Stepanenko
+- Vladimir Putin
+- Volodymyr Yurchuk
+- Volodymyr Zelenskyy
+locations:
+- Donbas
+- Donetsk
+- Florida
+- Kramatorsk
+- Kyiv
+- Moscow
+- Russia
+- U.S
+- Ukraine
+organisations:
+- 44th Mechanized Brigade
+- AP
+- Associated Press
+- Coca-Cola
+- G20
+- Sprite
+- _\_\_ Associated Press
+---
+
+Military robots drive beneath a canopy of drone netting on the road heading in. In the city center, the windows of the mostly abandoned buildings have been blown out, and the streets are empty except for a few people hauling groceries or pulling jugs of water on sleds through the snow.
+
+Kramatorsk, in eastern Ukraine, is the latest city to be gradually swallowed by a widening kill zone spanning up to 30 kilometers (19 miles) on both sides where drones fire on anything that moves.
+
+The Associated Press made a rare visit to the city, where Russia has stepped up attacks in recent months using drones, artillery and aerial bombs. Ukraine's military says it will soon be too dangerous to enter with vehicles, leaving soldiers to navigate the broken terrain on foot. Only a small fraction of the prewar population remains — mostly older adults, people with disabilities and those without the means to relocate.
+
+Mykhailo Kholopov, 66, is staying put in his now windowless building because his son, who was killed fighting for Ukraine last year, is buried in the region. And because of his dog and five cats.
+
+“What would I do with them? Who will give me a place to live?” he said. “I don’t really care about my life anymore. The most terrifying thing has already happened to me.”
+
+The onetime industrial hub is now part of a vast kill zone
+
+Kramatorsk is in the Donetsk region, one of the main sticking points in U.S. peace efforts that have made little progress. Russia has seized most of the region and demands all of it. Ukraine fears that ceding territory would only give Moscow a launchpad for further attacks.
+
+At this week's G20 summit in Florida, U.S. President Donald Trump continued to push Ukraine to make major concessions. Ukraine and its Western allies say Russian President Vladimir Putin, who started the war by invading Ukraine, could end it tomorrow.
+
+Kholopov hasn’t had electricity for two months, so he walks to another apartment building to charge his power banks. Then he returns to feed his dog and cats — Larsik, Mishka, Tishka, Freaky and Asya — one of which belonged to his son.
+
+“Everything will be all right. We’ll put up with it. What else can we do?” he said. “Anywhere else would be a foreign place … I know every path here.”
+
+The Donetsk region was once Ukraine’s industrial heartland. Before the war, Kramatorsk had a population of around 150,000 and factories churning out heavy machinery, metals and building materials. In the early years of the war, soldiers battling farther east could get cappuccino, sushi or burgers during their downtime.
+
+But as Russian forces crept closer to the city and intensified the drone war, Kramatorsk became a hunting ground. Only around 13,000 people remain.
+
+The doors to many apartments hang open, revealing the belongings of those who most likely left: carpets and furniture and sometimes stuffed animals.
+
+Roads are lined with burned-out vehicles, and the city is crisscrossed with frosted hair-thin fiber-optic cables from spent drones. The buzzing of drones comes in waves, followed by bursts of automatic gunfire as soldiers try to shoot them down. Glide bombs launched from distant aircraft have left gaping craters near bridges and river crossings as Russia has tried to sever Ukrainian supply lines.
+
+As the AP was leaving the city, a fiber-optic drone was spotted up ahead. Such drones can lie in wait by the roadside for hours, immune to electronic jamming. Soldiers got out of their vehicles and fired their assault rifles at it.
+
+Some cannot afford to leave
+
+Nina Sorokina and her 79-year-old mother went to the city’s only remaining open-air market to buy bread and cookies.
+
+She said it's minus 7 degrees Celsius (19 F) in their apartment. The windows have been shattered and replaced with plywood. “It’s pitch dark, so we go for a stroll,” she said. An explosion sounded nearby.
+
+Their building is without heating, internet or running water, with only a gas line and intermittent electricity. They have to defecate on paper.
+
+“I would like to leave, but where would we live? We don’t have enough money to rent an apartment,” Sorokina said. She and her mother live on around $150 a month.
+
+She wakes up every morning and counts how many days of winter are left.
+
+“I want the war to be over soon, the people who left to come back to the city, and to have our windows and heating back,” she said.
+
+Russia is slowly leveling the city
+
+A senior sergeant with Ukraine’s 44th Mechanized Brigade, who spoke on condition of anonymity in line with military protocol, said the kill zone keeps expanding, making it harder to deliver humanitarian aid or evacuate people.
+
+“It is easier (for Russia) to launch an offensive when shelters are destroyed, everything is demolished, and the tree lines are burned down,” he said. “This is how it always starts.”
+
+Still, he said, Russia was unlikely to take the city anytime soon.
+
+Ukraine is determined to defend the Donetsk region, part of the larger Donbas.
+
+“To retreat from the Donbas is to lose this war,” Ukrainian President Volodymyr Zelenskyy said last month. “No security guarantees will ever ensure that if you voluntarily give up part of your country, you won’t be forced to give up more later.”
+
+Everything is a target
+
+Ivan Sliptsov’s kiosk was the last one in the city still selling coffee. Then, on Wednesday, a Russian drone mounted with a camera — allowing its operator to clearly see the target — slammed into it. A woman working there barely escaped.
+
+It was Sliptsov’s fifth kiosk to be struck. In the earlier strikes, two girls who worked there were killed, one of them burned to death, he said.
+
+“It’s my last kiosk,” Sliptsov said. “They do it on purpose so that people leave.”
+
+He is the last member of his family in Kramatorsk, and now he plans to join his wife and daughter in the capital, Kyiv. “Are you waiting for me, my darlings?” he said, raising his phone during a video call.
+
+Still in shock, his hands blackened with soot, he surveyed the damage. The fridge was still stocked with cans of Sprite and Coca-Cola.
+
+Like most Ukrainians, and many of the world leaders who gathered at the G20 summit, he blames the death and destruction on Putin.
+
+“The whole world tells him to stop the war. But he doesn’t want to. He doesn’t care. He cannot afford to lose face in front of the Russian people. He could stop at any moment and negotiate. But he blames Ukraine,” he said.
+
+\_\_\_
+
+Associated Press journalists Vasilisa Stepanenko in Kramatorsk and Volodymyr Yurchuk in Kyiv, Ukraine, contributed.

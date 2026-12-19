@@ -1,0 +1,163 @@
+---
+title: From Brexit to Breturn? How Britain rediscovered Europe in 2026
+source_url: https://www.euronews.com/2026/12/19/from-brexit-to-breturn-how-britain-rediscovered-europe-in-2026
+source_site: Euronews
+source_slug: euronews
+description: Ten years after the Brexit referendum, British Prime Minister Andy Burnham
+  has transformed the debate about the UK's relationship with Europe, acknowledging
+  the damage caused by leaving the EU and opening the door to a possible return.
+image: https://images.euronews.com/articles/stories/10/04/10/73/1200x675_cmsv2_9eeca40e-d004-53b6-bb1f-a7037c4f593e-10041073.jpg
+published: '2026-12-19T00:00:00Z'
+scraped_at: '2026-12-19T11:55:59Z'
+categories:
+- Europe
+- News & Politics
+people:
+- Anand Menon
+- Andy Burnham
+- António Costa
+- Brave
+- Brexit
+- Donald Trump
+- Keir Starmer
+- Marine Le Pen
+- Maroš Šefčovič
+- Sandro Gozi
+- Stella Creasy
+- Ursula von der Leyen
+locations:
+- Britain
+- Brussels
+- China
+- Europe
+- London
+- Miami
+- Russia
+- UK
+- US
+- Ukraine
+- United States
+- White House
+organisations:
+- Brexit
+- CER
+- Centre for European Reform
+- EU
+- EU-UK Parliamentary Partnership Assembly
+- Euronews
+- European Commission
+- European Council
+- European Union
+- G20
+- Greens
+- Labour Movement for Europe
+- Liberal Democrats
+- Office for Budget Responsibility
+- YouGov
+---
+
+## Ten years after the Brexit referendum, British Prime Minister Andy Burnham has transformed the debate about the UK's relationship with Europe, acknowledging the damage caused by leaving the EU and opening the door to a possible return.
+
+At the start of 2026, the idea of a British prime minister openly contemplating a return to the European Union would have seemed fanciful.
+
+Yet as the year draws to a close, ten years after Britons voted to leave the EU, their government is not only acknowledging that Brexit has failed to deliver on its promises but is also setting out options for reversing it.
+
+The change has been remarkably swift. Since replacing Keir Starmer as prime minister in July, Andy Burnham has swept aside many of the political taboos that have constrained British politicians for much of the past decade.
+
+On Thursday, unveiling his 10-year plan for Britain, Burnham made a closer relationship with Europe central to his vision for the country's economic and political renewal.
+
+"The Brexit that was promised has not delivered," the document states. "Things have got worse rather than better."
+
+It sets out four possible avenues: continuing to improve the existing relationship, joining the EU's customs union, joining its single market or seeking full membership of the bloc.
+
+For Brussels, accustomed to years of British equivocation, recriminations and occasionally outright hostility, it marks an extraordinary turnaround.
+
+## **Breaking the Brexit taboo**
+
+While Starmer began repairing relations with Brussels after Labour's landslide election victory in 2024, he remained wedded to his party's red lines: no return to the single market, the customs union or freedom of movement.
+
+Burnham has reframed the debate, asking not what Britain should concede in exchange for closer ties with Europe, but what it stands to gain.
+
+"It's a great statement. Brave, courageous. It says the truth. It says what everybody was saying softly, but he said it very loudly," Sandro Gozi, an Italian MEP and co-chair of the EU-UK Parliamentary Partnership Assembly, told Euronews.
+
+Burnham's boldness reflects a profound shift in British public opinion. A YouGov poll in June found that 57% of Britons thought leaving the EU was a mistake, against 30% who thought it was the right decision.
+
+Even many Leave voters now favour a closer relationship with the EU, while a generation of younger Britons who were too young to vote in 2016 have come of age.
+
+The economic evidence has also become harder to ignore. Britain's Office for Budget Responsibility estimates that Brexit will reduce the UK's long-term productivity by 4% compared with remaining in the EU.
+
+British exporters have been saddled with additional bureaucracy, businesses have struggled to recruit workers, and the promise that Brexit would enable Britain to take back control of immigration has also fallen flat.
+
+"I am pleased that he's telling the truth, which is that Brexit has damaged our country in ways that people didn't even realise, particularly when it comes to national security," Labour MP Stella Creasy told Euronews.
+
+Creasy, who is also the chair of the Labour Movement for Europe, wants the party to commit to establishing the terms of a return before asking voters to endorse it.
+
+"Nobody knows what rejoin would actually mean," she said. "But I do know we could negotiate it and then put that to the British public, and I think that is a very real possibility."
+
+## **A world transformed**
+
+Geopolitics has provided a powerful impetus for rapprochement.
+
+Brexit was conceived in a world in which international trade was becoming more open, the United States could be relied upon to guarantee Europe's security, and a buccaneering "Global Britain" might plausibly thrive outside the EU.
+
+That world no longer exists.
+
+Russia's full-scale invasion of Ukraine has brought Britain and continental Europe together in ways that would have been difficult to envisage during the acrimonious Brexit negotiations.
+
+Donald Trump's return to the White House has made the US a less predictable ally, while China's industrial might and willingness to exploit economic dependencies have underlined the advantages of belonging to a large trading bloc.
+
+London and Brussels increasingly find themselves on the same side of international disputes, whether over Ukraine, trade, climate change or the defence of multilateral institutions.
+
+"Today, countries everywhere are looking for strength in numbers," Burnham's plan states. "The world is increasingly breaking into economic blocs with trade being used as a weapon, and the UK risks falling between the gaps."
+
+## **From warm words to concrete deals**
+
+The transformation in relations was evident at the November 20 EU-UK summit in Brussels, where Burnham, European Commission President Ursula von der Leyen and European Council President António Costa hailed a series of agreements whose economic and political significance went well beyond the symbolism of the occasion.
+
+They concluded negotiations to remove many of the barriers to food and agricultural trade, link their carbon markets and establish a youth mobility scheme allowing 100,000 young people from each side to spend up to three years in each other's countries.
+
+Britain is also returning to the Erasmus+ student exchange programme, while discussions are continuing on electricity trading, university tuition fees and easing restrictions on touring musicians and artists.
+
+The British government estimates that the November package could boost UK GDP by up to 0.5%, or £17 billion annually, by 2040.
+
+EU Trade Commissioner Maroš Šefčovič, who spent much of the previous Commission's mandate firefighting Brexit disputes, is now looking at how to expand economic cooperation with Britain.
+
+Asked by Euronews whether he would like to see Britain rejoin the EU, Šefčovič said: "As a European, I would like to have them back."
+
+But he stressed that the decision was Britain's to make and that the conditions of membership would have to be respected.
+
+## **How far, how fast?**
+
+In 2027, the challenge for Burnham will be to maintain the momentum while establishing what a deeper relationship might realistically look like.
+
+Joining the customs union would ease trade in goods but constrain Britain's independent trade policy. Single market membership would offer broader economic benefits but entail accepting EU rules and freedom of movement, potentially without a say in shaping them.
+
+Full membership would require a political mandate in Britain, the agreement of all EU member states and potentially difficult negotiations over the special arrangements Britain enjoyed before Brexit.
+
+Anand Menon, incoming director of Centre for European Reform (CER) think tank, is more circumspect.
+
+"Whether he's being bold, I think, will hinge on what he decides to do," he told Euronews.
+
+Menon questions whether Burnham would be willing to devote much of his next parliamentary term to negotiating EU membership, even if he believes Britain would be better off inside the bloc.
+
+There are electoral calculations, too: Burnham's pro-European rhetoric could help Labour win back progressive voters lost to the Greens and Liberal Democrats. But raising expectations without delivering risks alienating them further.
+
+## **Europe is changing too**
+
+Burnham himself struck a more cautious note this week on the sidelines of the G20 summit in Miami.
+
+Asked whether he still wanted Britain to rejoin the EU in his lifetime, he said: "I can't really say for certain, actually. Europe's changing. The world is changing. I think we've got to be pragmatic about it."
+
+He was assumed to be referring to next year's French presidential election and the prospect of a victory for far-right leader Marine Le Pen.
+
+An increasingly nationalist EU, potentially less welcoming towards Britain and less committed to deeper European integration, could complicate Burnham's ambitions.
+
+Nonetheless, for the first time since the referendum, a British government is making the case for Europe rather than merely managing the consequences of leaving it.
+
+As Burnham puts it in his 10-year plan: "The government is clear on the direction of travel, but we are open to the end destination."
+
+## Read more
+
+![](https://images.euronews.com/articles/stories/10/03/92/02/480x270_cmsv2_81568a1d-c912-57ee-9eff-2b9c064c6634-10039202.jpg)
+![](https://images.euronews.com/articles/stories/10/03/83/90/480x270_cmsv2_fe75edce-24b2-5cb0-a9a6-0c8b662c6f3b-10038390.jpg)
+![](https://images.euronews.com/articles/stories/10/03/83/89/480x270_cmsv2_f35bc01a-9b4e-5a26-a546-c0c640a83bb1-10038389.jpg)
