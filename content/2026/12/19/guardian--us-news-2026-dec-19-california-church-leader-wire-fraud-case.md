@@ -1,0 +1,60 @@
+---
+title: California church leader who called himself ‘New Age Moses’ faces 20-year sentence
+  in $3.3m wire fraud case
+source_url: https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case
+source_site: The Guardian
+source_slug: guardian
+description: Matthew Louis Wirgler allegedly rented opulent home and bought multiple
+  cars while parishioners lived in poverty
+image: https://i.guim.co.uk/img/media/6e4f71c0bda1446120133789489cf7e6d13cc920/146_0_2007_1606/master/2007.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=234dec2460e8fadb79a10b5ca39dcb2c
+published: '2026-12-19T00:00:00Z'
+scraped_at: '2026-12-19T21:12:44Z'
+categories:
+- UK
+- News & Politics
+- History
+people:
+- Bill Essayli
+- Matthew Louis Wirgler
+- New Age Moses
+- Patrick Grandy
+locations:
+- California
+- Huntington Beach
+- Las Vegas
+- Los Angeles
+- San Francisco International Church
+- US
+organisations:
+- Elevate Church
+- FBI
+- Reddit
+- Tesla
+- Wirgler
+---
+
+Federal prosecutors charged a church leader who called himself “New Age Moses” in a $3.3m wire fraud case on Friday, alleging that he spent congregant and donor money on personal expenses, including a $15,000 monthly rent, Tesla vehicles, concert tickets, Las Vegas hotel rooms and expensive restaurants.
+
+Matthew Louis Wirgler, 55, is accused of pressuring congregants to donate and live in poverty while he lived large. Wirgler currently leads a church in Huntington Beach, California, variously called “San Francisco International Church”, “Elevate Church”, “AWSOM Church”, “Join the Mission” and “Journey OC”, according to the US attorney’s office.
+
+“This pastor who preached the spiritual value of a modest lifestyle rented a 5,000-sq-ft home and owned three Teslas while members his flock who donated what little money they had to his church lived in squalor,” said the US attorney Bill Essayli. “The allegations in this complaint are serious and, if convicted, this defendant will trade his luxurious home for an unassuming federal prison cell.”
+
+The government says Wirgler told his flock, many of whom joined the church as college students, to drop out of school, break off contact with family members and stop sports pursuits to devote time to the church.
+
+Prosecutors said that Wirgler’s church did not have a building and congregants met in public parks or rented meeting rooms. The church’s aggressive proselytizing for new members had members kicked off campuses. Wirgler allegedly said he did not receive compensation from the church or use the funds for personal expenses.
+
+The government claims he spent $15,000 a month in rent on a four-bedroom, six-bathroom, 4,815-sq-ft house in Huntington Beach; bought three Teslas, including a Model X and two Model Ys; and paid $2,000 per month for four female church members to serve as round-the-clock nannies for his children.
+
+The government alleges that Wirgler “caused his victims to pay him approximately $3,363,274, of which at least approximately $1,952,322 was used for the benefit of Wirgler or his immediate family”.
+
+In response to a post on Reddit that accused Wirgler’s church of being a scam, Wirgler allegedly wrote: “…the leaders? They live modest, purpose driven lives – not lavish luxury, No mansions. No Secrets. Just SACRIFICE.”
+
+Tithed financial contributions were mandatory, and Wirgler set minimum weekly contributions, according to the government. Members who did not meet the payments faced repercussions, including shaming and humiliation, while others were required to make up the shortfall.
+
+The government said church members “lived with very little and struggled to survive financially”. They were also required to provide food for church events, encouraged to live in group homes, often sleeping on the floors due to overcrowding. One member slept in a car because living conditions became unbearable.
+
+Wirgler allegedly told congregants they would “go to hell if they were not baptized in his church”, according to a press release.
+
+“The criminal complaint alleges that Mr Wirgler forced his congregants to donate what little money they had only to use the money to rent an opulent home, purchase luxury vehicles and fund a lavish lifestyle,” said Patrick Grandy, assistant director in charge of the FBI’s Los Angeles field office.
+
+If convicted, Wirgler faces a statutory maximum sentence of 20 years in federal prison.
