@@ -1,0 +1,113 @@
+---
+title: European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg
+  to space
+source_url: https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station
+source_site: The Guardian
+source_slug: guardian
+description: Science minister Tim Ayres says government’s offer to ESA reflects the
+  ‘challenging fiscal environment’
+image: https://i.guim.co.uk/img/media/c6baf78604459d8fb5c9a31d3660562e2b810638/2549_920_4733_3787/master/4733.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ce598251c0156dc532eed024e1be9cf1
+published: '2026-12-19T00:00:00Z'
+scraped_at: '2026-12-19T04:59:16Z'
+categories:
+- UK
+- News & Politics
+- Science
+people:
+- Andy Thomas
+- Dan Lloyd
+- Dick Smith
+- Elaine Hyde
+- Fly Katherine
+- Jeff Bezos
+- Jim Whalley
+- Katherine Bennell-Pegg
+- Kevin Rudd
+- Michelle Rowland
+- Paul Scully-Power
+- Peter Malinauskus
+- Tim Ayres
+locations:
+- Bennell-Pegg
+- Europe
+- South Australia
+- UK
+- US
+organisations:
+- AAP
+- ABC Weekend Breakfast
+- ASA
+- Australian Space Agency
+- Blue Origin
+- ESA
+- European Space Agency
+- ISS
+- International Space Station
+- Nasa
+- SIAA
+- Space Industry Association of Australia
+- The Space Industry Association of Australia
+- Treasury
+- University of Western Australia
+- Vast Space
+---
+
+The Australian government has failed to reach a funding deal with the European Space Agency (ESA) to send Australian of the Year, astronaut Katherine Bennell-Pegg, to the International Space Station.
+
+The mission, which was slated for 2028, would have marked the first time a qualified astronaut has flown to space under the Australian flag.
+
+The science minister, Tim Ayres, said “competing pressures” on the federal budget had complicated the government’s ESA offer.
+
+“Unfortunately, the Australian government and the European Space Agency have not been able to reach a funding agreement for Katherine Bennell-Pegg to participate in the EPIC-1 mission,” he said.
+
+“The government must manage competing pressures on the budget in a challenging fiscal environment and the offer made reflects that.”
+
+The attorney-general, Michelle Rowland, told ABC Weekend Breakfast she appreciated that Australians would be “disappointed that this hasn’t been able to be achieved on this occasion”.
+
+“But at the same time, I’ve seen the reports about the roughly $100 million that would have been required here.
+
+“I know Australia put in its best efforts with the European Space Agency to reach an agreement, and that didn’t come to fruition on this occasion.”
+
+Dan Lloyd, CEO of the Space Industry Association of Australia (SIAA) – the peak body representing Australia’s space industry – expressed his disappointment.
+
+“The Space Industry Association of Australia (SIAA) is disappointed by the news that the Australian government has not yet found a path for Australian of the year Katherine Bennell-Pegg to inspire and drive Australian research and industry through a mission to the International Space Station,” he said.
+
+“Investments in space and the hi-tech transformational technologies and capabilities it delivers are high return investments in the economy, resilience, national security and defence, with the Australian Space Agency’s own grant programs demonstrating a 7 to 1 return on investment.”
+
+Noting the UK government has estimated that nearly 20% of a modern economy directly depends on space every day, Lloyd continued that space is “not a luxury”.
+
+“It is the invisible utility that drives everyday navigation and transport, keeps our emergency services connected during bushfires, enables precision farming to help keep food costs down, and synchronises the banking networks Australians rely on every day.”
+
+Lloyd continued that a serious mission for the first Australian-flagged astronaut to the ISS would be “the STEM and productivity catalyst Australia most needs to inspire a new generation of Australian scientists and engineers”.
+
+“The substantial contributions from industry and philanthropists toward the mission illustrate widespread understanding and support for the mission.”
+
+Lloyd said SIAA would continue to work with Australian and global players who recognise the importance of this mission for Australia to find the way forward, “including translating the ambition of the Statement on Space into a clear action and investment plan, to protect and enhance Australia’s future”.
+
+The federal government also knocked back a seat for Bennell-Pegg on a commercial mission to the International Space Station in 2027, suggesting the flight with US company Vast Space cost too much.
+
+The Vast Space mission was backed by a University of Western Australia campaign called “Fly Katherine”.
+
+The “Fly Katherine” campaign said the Vast flight was ESA-supported and the group had worked hard to reduce the cost to taxpayers and increase the potential for research and industry payloads.
+
+The ESA offer for Bennell-Pegg to join a future ISS mission garnered support from philanthropists and the Australian space industry, but has previously been described by the office of Ayres as “a very expensive undertaking” which no government alone could fund.
+
+In October, Ayres said: “The government has been engaging extensively with the private sector, philanthropists and other levels of government to raise funding to support a space flight – which is a significant cost.
+
+“We are grateful to the philanthropists who have committed over $6m in cash, plus in-kind support, and some indicative support from some state governments.”
+
+Bennell-Pegg is director of space technology at the Australian Space Agency (ASA) and completed astronaut training with the ESA in 2024.
+
+She is not the first Australian astronaut, but she is the first to qualify under the Australian flag. Andy Thomas and Paul Scully-Power, both Australian-born, went to space as US citizens on Nasa missions. Elaine Hyde, a dual Australian and US citizen, last year took a suborbital flight aboard Jeff Bezos’s Blue Origin NS-30.
+
+In May, the ASA announced it had entered into “treaty-level discussions” with the ESA, which “would establish a formal framework for enhanced cooperation between Australia and Europe.
+
+South Australia, where the ASA is headquartered, had publicly committed to supporting Bennell-Pegg’s space bid.
+
+“South Australia stands ready to partner with the commonwealth in what should be a national endeavour,” the premier, Peter Malinauskus, said. “Katherine Bennell-Pegg has the potential to inspire a new generation to dream big and address the single biggest challenge to our economy which is productivity.
+
+“Australia has a massive shortage of young people taking up the fields of science, technology, engineering and maths, and we need more of it if we’re going to grow the nation’s productivity … Nothing would motivate young people more to take up these fields of endeavour than seeing Australia’s first ever flagged astronaut in space.”
+
+A campaign to secure Bennell-Pegg’s spaceflight mission was supported by entrepreneurs Dick Smith and Jim Whalley – who had each pledged $1m funding for the mission – and former prime minister Kevin Rudd, who said on social media that the “project makes long-term economic sense for Australia beyond the usual sensibilities of the Treasury bean counters”.
+
+*- with AAP*
