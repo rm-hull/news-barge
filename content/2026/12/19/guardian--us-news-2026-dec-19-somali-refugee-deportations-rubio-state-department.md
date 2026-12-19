@@ -1,0 +1,54 @@
+---
+title: Rubio says Somali refugees in US without permanent residence status can be
+  deported
+source_url: https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department
+source_site: The Guardian
+source_slug: guardian
+description: Secretary of state claimed they posed a national security threat, which
+  allows DHS to begin removal proceedings
+image: https://i.guim.co.uk/img/media/3909ab81ab8a444b8ba7a5ffe0a4ec308a0159e0/425_0_4514_3611/master/4514.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=35aab0f569bf3113ded63c1a2ec659d2
+published: '2026-12-19T00:00:00Z'
+scraped_at: '2026-12-19T16:57:21Z'
+categories:
+- UK
+- News & Politics
+- Society & Culture
+people:
+- Alex Pretti
+- Donald Trump
+- Ilhan Omar
+- Marco Rubio
+- Renee Good
+locations:
+- Minneapolis
+- Minnesota
+- Somalia
+- St Paul
+- US
+- United States
+organisations:
+- Associated Press
+- Department of Homeland Security
+---
+
+The US secretary of state, Marco Rubio, has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security threat and may be deported.
+
+The state department said Rubio made the decision on Friday and it would allow the Department of Homeland Security to begin removal proceedings for all Somali refugees who have not become lawful permanent residents.
+
+The department did not specify how many Somalis could be affected but noted that more than 150,000 had been admitted as refugees to the US since 1991 and that roughly 4,400 of them have not qualified for a green card. Foreigners admitted to the US as refugees are eligible to apply for a green card after one year in the country.
+
+Donald Trump has repeatedly criticized Somali nationals, particularly those living in Minnesota, and accused them of being welfare cheats and criminals.
+
+Ilhan Omar, a Minnesota Democratic representative who is a naturalized US citizen born in Somalia, has been a frequent target of anti-immigrant rhetoric by Trump and his Republican allies. After her home was searched by federal agents in October, the Associated Press reported that they were investigating potential fraud in her family’s immigration paperwork. Omar hasn’t been charged with any crimes and has denied any wrongdoing.
+
+The department said in a statement that Rubio had decided that Somali refugees who do not hold green cards “present serious adverse foreign policy consequences for the United States”. It did not elaborate on what those consequences would be but said that “a persistent terrorist threat emanates from Somalia’s territory”.
+
+“Terrorists use regions of Somalia as safe havens from which they plan, facilitate and conduct their operations,” it said. “Somalia also remains a destination for individuals attempting to join terrorist groups that threaten the national security of the United States.”
+
+And it said conditions in Somalia, which struggled for decades without a functioning central government, made it impossible to properly vet Somali refugees. “This is a systemic risk that cannot be mitigated,” it said.
+
+The statement also said that “Somali refugees disproportionately take federal welfare, and significant proceeds from public benefits fraud committed by Somalis in the United States are sent to Somalia”.
+
+Trump has called members of Minnesota’s large Somali community “garbage” and said he didn’t want them in the US after a series of fraud cases involving government programs had many defendants with roots in the east African country. The Trump administration froze the state’s childcare funding.
+
+And the Department of Homeland Security launched its largest immigration enforcement operation in the Minneapolis area. Thousands of officers were sent to the Minneapolis and St Paul area for Operation Metro Surge, drawing mass protests. Two US citizens – Renee Good and Alex Pretti – were shot and killed by federal officers during the crackdown.
