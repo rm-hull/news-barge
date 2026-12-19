@@ -1,0 +1,65 @@
+---
+title: 'The Witcher 4''s game director is still grieving the death of BioWare: ''It''s
+  a big loss to me and to the industry'''
+source_url: https://www.pcgamer.com/games/the-witcher/the-witcher-4s-game-director-is-still-grieving-the-death-of-bioware-its-a-big-loss-to-me-and-to-the-industry/
+source_site: PC Gamer
+source_slug: pcgamer
+description: CD Projekt and BioWare have a lot of shared history.
+image: https://cdn.mos.cms.futurecdn.net/AkFacW76y85sYo8Pq9Br5-1920-80.jpg
+published: '2026-12-19T00:00:00Z'
+scraped_at: '2026-12-19T23:52:55Z'
+categories:
+- Technology & Software
+- Arts & Culture
+people:
+- Baldur
+- Josh
+- Joshua Wolens
+- Lauren Morton
+- Liara Tsoni
+- Sebastian Kalemba
+- Ted Litchfield
+locations:
+- Edmonton
+- Warsaw
+organisations:
+- Aurora Engine
+- BioWare
+- Black Isle
+- CD Projekt
+- CDPR
+- Larian
+- Neverwinter Nights
+- New Griffin School Witcher
+- Owlcat
+- PC Gamer
+- PCG
+- SEO
+- Skald
+- The Witcher
+- The Witcher 4
+---
+
+![Left: Liara Tsoni from Mass Effect looking pained but hopeful. Right: New Griffin School Witcher from The Witcher 4 looking determined.](https://cdn.mos.cms.futurecdn.net/AkFacW76y85sYo8Pq9Br5-1920-80.jpg)
+
+PC Gamer news writer Joshua Wolens recently spoke to The Witcher 4 game director Sebastian Kalemba about the highly-anticipated RPG. While in Warsaw, Josh asked Kalemba about the recent death of BioWare: What it means, what lessons can be learned, and whether the studio can live on through the developers it inspired.
+
+![Black and white headshot of Witcher 4 Game Director Sebastian Kalemba](https://cdn.mos.cms.futurecdn.net/bQjAj3soFwQW29FHknF9dZ-140-80.jpg)
+
+"This is a sad story for me. BioWare created games that formed me. Baldur's Gate 2, for example, is in my top three of all time. I don't have an answer for that, to be honest. I still feel sorry for it. It's a big loss to me and to the industry, in my opinion, and I'm not happy about that fact at all. I'm not able to be a pragmatic guy who actually thinks about true lessons. No, I'm still in grief.
+
+"I believe that's one of the beautiful sides of the industry, is that we all inspire each other, and we all are raising the bar with the next title. What I love about the industry is that, at the end of the day, we are all inspirations to [each other]. Like [standing on the shoulders of giants]. It's all about growth and looking for new ways of storytelling. I'm a gamer, so I play stuff all the time. This is the way I look at games. I'm always excited as soon as I see something fresh and something cool."
+
+![PC Gamer headshot - Ted Litchfield](https://cdn.mos.cms.futurecdn.net/8DyQVBz7FCynDY9QiJyH9D-140-80.png)
+
+CD Projekt's history is closely intertwined with that of BioWare, beyond the clear inspiration BioWare's RPGs have had on the Polish developer. Before The Witcher, CD Projekt's primary business was in localizing foreign games for the Polish market, including BioWare and Black Isle RPGs.
+
+Before CD Projekt was a tech powerhouse, it licensed BioWare's storied Aurora Engine (Neverwinter Nights) and heavily modified it to create the original Witcher game in 2007.
+
+I feel for Kalemba's refusal to deliver some practical takeaway about BioWare's demise. Whatever you're inclined to believe about acquisitions, staff retention, and project management as it regards BioWare's last ten years, it doesn't change the fact that the storied studio is gone, and it sucks.
+
+But BioWare will live on through its influence on RPG design, with modern titans like CDPR, Larian, and Owlcat all owing something to the Edmonton institution. That's to say nothing of indies like Esoteric Ebb or Skald, as well as individual developers working across disparate genres and disciplines who were inspired by BioWare. In the immediate aftermath of BioWare's closure, PCG lead SEO editor Lauren Morton spoke to 16 developers who joined the industry, at least in part, because of BioWare.
+
+![2027 gamesBest PC gamesFree PC gamesBest FPS gamesBest RPGsBest co-op games]([https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-200-80.jpg.webp](https://cdn.mos.cms.futurecdn.net/6offQUY4CXebir2TC27dMd-200-80.jpg.webp) "2027 gamesBest PC gamesFree PC gamesBest FPS gamesBest RPGsBest co-op games")
+
+Keep up to date with the most important stories and the best deals, as picked by the PC Gamer team.
