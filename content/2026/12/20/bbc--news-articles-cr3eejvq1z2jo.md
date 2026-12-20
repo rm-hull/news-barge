@@ -1,0 +1,98 @@
+---
+title: Avengers and Dune movies help smash US box office record
+source_url: https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss
+source_site: BBC News
+source_slug: bbc
+description: 'Avengers: Doomsday and Dune: Part Three joins forces to drive a massive
+  weekend in the US and Canada cinema ticket sales, despite the Disney movie''s poor
+  reviews.'
+image: https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d9bf/live/a3c98520-fcb1-11f1-be28-a1b0fc90eb15.jpg
+published: '2026-12-20T00:00:00Z'
+scraped_at: '2026-12-20T21:30:45Z'
+categories:
+- UK
+- News & Politics
+- Film & TV
+people:
+- Channing Tatum
+- Chris Evans
+- Chris Hemsworth
+- Christopher Nolan
+- Clarisse Loughrey
+- Denis Villeneuve
+- Dune Messiah
+- Florence Pugh
+- Frank Herbert
+- Ian McKellen
+- Kevin Maher
+- Michael
+- Patrick Stewart
+- Pedro Pascal
+- Peter Bradshaw
+- Robert Downey Jr
+locations:
+- Arrakis
+- Canada
+- US
+organisations:
+- Amazon Prime
+- Avengers
+- Disney
+- GTA VI
+- Guardian's
+- Independent
+- MCU
+- Marvel Studios
+- Netflix
+- Rentrak
+- Reuters
+- Times
+- Warner Bros
+- X-Men
+---
+
+**Avengers: Doomsday and Dune: Part Three have driven the biggest total box office weekend in North American history - a monster $465m (£364m) in ticket sales across all movies.**
+
+Combined, the pair brought in $443m of the overall sales in the US and Canadian market this weekend.
+
+Disney's Doomsday follows on from the highest-grossing movie of all time, Avengers: Endgame, while Dune concludes a sweeping science-fiction trilogy from director Denis Villeneuve. Audiences could see both films from this week - an event dubbed Dunesday by fans.
+
+The duel was compared to 2023's "Barbenheimer" battle - a clash between the comedy Barbie and historical drama "Oppenheimer", which pulled in almost $225m in the US on their opening weekend.
+
+Doomsday alone beat the record for a single film opening, passing Spider-Man: Brand New Day which set it in July.
+
+Globally, ticket sales soared even higher, with Doomsday ($975m) and Dune ($181m) shifting a total of almost $1.2bn, Reuters reported.
+
+Previously, only two weekends in history had topped $400m in film ticket sales in the US and Canada, according to box office data firm Rentrak - the opening weekend of Avengers: Endgame in 2019 ($402m) and the-then record $437.4m weekend of Brand New Day.
+
+For comparison, the biggest entertainment launch in history was GTA VI in November, with the video game hitting $3.8bn in its first full-day of release.
+
+![Picture of Florence Pugh at Avengers: Doomsday fan event](https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dee5/live/ed5463b0-f28c-11f1-99b6-a35a62fa4264.jpg)
+
+British actress Florence Pugh stars in both Dune: Part Three and Avengers: Doomsday
+
+Despite the bumper sales, reviews for Doomsday have not been as impressive, with it getting some of the worst in the 39-film history of Marvel Studios.
+
+The film assembles dozens of superheroes from the previous 38 Marvel Cinematic Universe (MCU) movies, including the X-Men, Fantastic Four and Avengers.
+
+The star-studded cast includes Sir Ian McKellen, Robert Downey Jr, Chris Evans, Florence Pugh, Chris Hemsworth, Pedro Pascal and Channing Tatum, as well as a posthumous appearance from Sir Patrick Stewart.
+
+Critics have savaged the film for cramming in masses of characters and plot lines at the expense of quality cinema - and it has a low 41% audience score, external on Rotten Tomatoes.
+
+"Ridiculous plot lurches and borderline gibberish storylines, external," according to the Guardian's, film critic Peter Bradshaw.
+
+"Thirty-six superheroes in search of a decent plot," said the Times's chief film critic Kevin Maher, who matched the two out of five stars, external offered by Bradshaw.
+
+Clarisse Loughrey from the Independent, declared that Doomsday "is the worst film in Marvel history, external".
+
+Adapted from Frank Herbert's 1969 novel, Dune Messiah, Villeneuve's final Dune movie goes back to the sandworm-infested desert planet of Arrakis, 17 years on from the seismic events of the last instalment. Reviews for the Warner Bros. picture are generally mixed, but it has a 77% score on Rotten Tomatoes, external.
+
+Cinema attendance has dropped off since the Covid-19 pandemic, which also helped speed up a shift to home-streaming options like Netflix and Amazon Prime.
+
+But the big screen has staged a bit of a comeback this year, with the North American box office takings on track to pass $10bn for the first time since 2019.
+
+That was helped by blockbuster hits including Toy Story 5, Michael, and The Super Mario Galaxy Movie - which all made more than $1bn each.
+
+July releases Brand New Day and The Odyssey - British director Christopher Nolan's take on the epic Greek poem - also topped the $1bn mark.
+
+Indie horror flicks Obsession and Backrooms emerged as surprise successes, bringing in more than $390m each despite their modest budgets.
