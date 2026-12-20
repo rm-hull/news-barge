@@ -1,0 +1,59 @@
+---
+title: Animal health regulator refused to visit salmon farms where 2.6m fish died
+source_url: https://www.theguardian.com/environment/2026/dec/20/animal-health-regulator-refused-to-visit-salmon-farms-where-26m-fish-died
+source_site: The Guardian
+source_slug: guardian
+description: Disease deaths at Highlands facilities were repeatedly ruled ‘not welfare’
+  issue by Animal and Plant Health Agency
+image: https://i.guim.co.uk/img/media/f5e1f3c4d35ee9360797e358f37e8c8cb329924d/516_0_5899_4722/master/5899.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=05a800124d71930a8c7c43e954b4ef82
+published: '2026-12-20T00:00:00Z'
+scraped_at: '2026-12-20T12:01:39Z'
+categories:
+- UK
+- News & Politics
+- Health & Fitness
+people:
+- Abigail Penny
+locations:
+- Applecross
+- Bakkafrost’s Portree
+- Holyrood
+- Scottish Highlands
+- Skye
+organisations:
+- APHA
+- Animal Equality UK
+- Animal and Plant Health Agency
+- Applecross
+- Bakkafrost Scotland
+- FHI
+- Fish Health Inspectorate
+---
+
+Animal welfare campaigners have criticised a regulator for repeatedly ruling that inspections were unnecessary at two Scottish salmon farms where more than 2.6 million fish died in a year.
+
+The Animal and Plant Health Agency (APHA) declined to inspect farms while hundreds of thousands of fish were dying, recording that disease deaths were outside its welfare remit, according to records released to Animal Equality UK.
+
+APHA conducted nine in-person inspections and 11 remote assessments at Scottish salmon farms last year, closing 13 out of 16 mortality referrals from the Fish Health Inspectorate (FHI) without an in-person visit.
+
+Abigail Penny, executive director of Animal Equality UK, said: “Evidently, the referral process is far from smooth and even when the FHI sounds the alarm about hundreds of thousands of fish dying on a single farm, APHA dismisses it as someone else’s problem, often closing the case without even setting foot on site.”
+
+The two farms at which more than 2.6 million fish died last year are operated by Bakkafrost, a leading salmon producer.
+
+At Applecross, a freshwater hatchery in the Scottish Highlands where young salmon are reared before being moved to sea, a private vet raised concerns in April last year, and in June the FHI sent consecutive mortality referrals, including after a week in which 160,150 fish died. APHA rated the risk “Negligible – No inspection” and recorded: “Disease issue not welfare primarily.” An inspection was eventually carried out in July last year.
+
+The FHI referred Bakkafrost’s Portree salmon farm, off Skye, to APHA twice in autumn 2025 as recorded deaths rose from 123,204 to 617,198. Both times, APHA ruled that no inspection was needed, noting: “Disease related mortality falls under FHI remit – no indication of welfare non-compliance.” A public complaint in December was also closed without a visit.
+
+Penny said: “Disease and welfare go hand in hand – you can’t have millions of fish dying on farms without potentially very serious suffering en masse, so to treat them as separate issues leaves that suffering to completely fall through the cracks.”
+
+The agency only released its spreadsheets tracking Scottish fish welfare after an internal review concluded it was wrong to refuse Animal Equality UK’s initial request, but said it did not hold documentation for 2021-23. Commenting on the missing records, Penny said the “disgraceful, haphazard approach borders on negligence”.
+
+Across all 57 complaints, referrals and follow-ups logged last year involving salmon and trout farms, APHA recorded an inspection – whether in-person or remote – as “not required” in 37 cases.
+
+A Scottish government spokesperson said APHA made inspection and enforcement decisions independently, but added that Holyrood “takes farmed fish welfare seriously, which is why we have strengthened our agreement with APHA to require annual inspections of 10% of land-based fish farms and 10 sea-based sites, in addition to inspections carried out in response to concerns.
+
+“We are committed to improving oversight of farmed fish welfare and are developing official welfare guidance, including for cleaner fish, to support effective inspection and enforcement.”
+
+A spokesperson for Bakkafrost Scotland said: “Fish health and welfare is a priority for Bakkafrost Scotland. We take the elevated mortality at Applecross and Portree in 2025 extremely seriously. We report mortality events as required and work openly with the relevant authorities, including the APHA, which visited Applecross in July 2025.
+
+“Our farms are subject to independent audits and regulatory oversight, and we remain committed to the highest standards of care and continuous improvement.”
