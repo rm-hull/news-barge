@@ -1,0 +1,58 @@
+---
+title: Intel-backed open-source AV2 encoder is now available for testing — AOMedia
+  claims AV2 is typically 30% more efficient than AV1
+source_url: https://www.tomshardware.com/uk/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1
+source_site: Tom's Hardware
+source_slug: toms-hardware
+description: SVT-AV2 released, potential adopters can now evaluate AV2 encoder for
+  viability.
+image: https://cdn.mos.cms.futurecdn.net/dDPuBqge5jXGDgh2acTuQG-1920-80.jpg
+published: '2026-12-20T00:00:00Z'
+scraped_at: '2026-12-20T17:14:07Z'
+categories:
+- Technology & Software
+- Hardware
+people:
+- Anton Shilov
+- Tom
+locations: []
+organisations:
+- AOMedia
+- AV1
+- AV2
+- AWS
+- Alliance for Open Media
+- Get Tom's Hardware
+- Google News
+- HEVC
+- Intel
+- Netflix
+- SVT-AV2
+- Tom’s Hardware
+---
+
+![Alliance for Open Media](https://cdn.mos.cms.futurecdn.net/dDPuBqge5jXGDgh2acTuQG-1920-80.jpg)
+
+The Alliance for Open Media has released the first preliminary open-source AV2 encoder designed for practical applications and public testing, reports Phoronix. The Intel-backed SVT-AV2 project aims to enable computationally efficient video compression for a variety of applications, from video streaming services to real-time communications. Although the software is far from production-ready, its release represents an important milestone on the path towards commercial adoption of the next-generation video compression technology.
+
+The development of SVT-AV2 (Scalable Video Technology for AV2) by Intel and other contributors was confirmed several months ago, after the Alliance for Open Media (AOMedia) released the AV2 1.0 specification earlier this year. The encoder, which is currently at version 0.1-rc2, is an official AOMedia project distributed under the BSD-3-Clause-Clear license.
+
+Much like its predecessor, SVT-AV1, the new encoder is designed to balance compression efficiency, compute requirements, and scalability across multiple CPU cores. The developers intend to address a variety of workloads, including video streaming services, live broadcasts, real-time communications, and still-image compression, pretty much everything that compressed formats are used for these days (though physical media is not mentioned). The software already features a command-line encoder dubbed svtav2, which enables interested parties to experiment with the technology.
+
+AV2 is the successor to AV1, a royalty-free video compression format developed by AOMedia as an alternative to standards that involve patent licensing fees, such as HEVC (H.265) and VVC (H.266). AV2 introduces more sophisticated compression mechanisms to reduce the bitrate required to deliver video of comparable visual quality. AOMedia claimed that AV2 is typically 30% more efficient than AV1 which is significant. For video streaming companies like Netflix or their partners AWS, that distribute vast amounts of video content, such improvements could translate into substantial reductions in network bandwidth and ultimately storage requirements.
+
+However, availability of a video compression specification and reference software does not automatically make a format economically viable or ready for commercial deployment. Large video streaming providers need encoders that can deliver desired compression ratios at reasonable computational costs, whereas developers of real-time applications impose stringent latency requirements. To that end, potential adopters will need to assess the economics of AV2 relative to mature AV1 implementations as software evolves and SVT-AV2 is one of the tools to do it early.
+
+For now, SVT-AV2 lacks numerous capabilities, including film grain synthesis, HDR metadata, color description signaling, frame resizing, reference scaling, switch frames, lossless compression, and segmentation, which means that it can already compress video, but it cannot yet adequately address many requirements of commercial video distribution and professional video production.
+
+Furthermore, it remains to be seen how compute requirements of mature AV2 encoders will compare to those of their AV1 counterparts. Meanwhile, widespread adoption of AV2 for consumer applications will largely depend on the availability of hardware-accelerated decoders in client processors, GPUs, mobile SoCs, and television processors, a transition that could take years.
+
+Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
+
+
+
+*Follow* * Tom's Hardware on Google News**, or* * add us as a preferred source**, to get our latest news, analysis, & reviews in your feeds.*
+
+![Anton Shilov](https://cdn.mos.cms.futurecdn.net/uMZ5kNphxA2Ut6whdLaSQV-140-80.png)
+
+Anton Shilov is a contributing writer at Tom’s Hardware. Over the past couple of decades, he has covered everything from CPUs and GPUs to supercomputers and from modern process technologies and latest fab tools to high-tech industry trends.
