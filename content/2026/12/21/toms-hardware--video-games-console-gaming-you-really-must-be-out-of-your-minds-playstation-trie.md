@@ -1,0 +1,48 @@
+---
+title: PlayStation deletes nostalgic Christmas post about games under the tree after
+  massive backlash over 2028 disc-free plans — reply calling out Sony's disc cutoff
+  hits nearly 160,000 likes
+source_url: https://www.tomshardware.com/video-games/console-gaming/you-really-must-be-out-of-your-minds-playstation-tried-to-make-everyone-nostalgic-but-it-backfired-massively
+source_site: Tom's Hardware
+source_slug: toms-hardware
+description: PlayStation Germany shared a nostalgia-inducing post about getting games
+  for Christmas, and the backlash was intense.
+image: https://cdn.mos.cms.futurecdn.net/QJ7BGnw9aPPtrYmWgRFpK7-1999-80.jpg
+published: '2026-12-21T00:00:00Z'
+scraped_at: '2026-12-22T06:38:30Z'
+categories:
+- Technology & Software
+- Hardware
+- Video Gaming
+- Music
+people: []
+locations: []
+organisations:
+- Google
+- PlayStation Germany
+- PlayStationDE
+- Reddit
+- Sony
+---
+
+![PlayStation 5](https://cdn.mos.cms.futurecdn.net/QJ7BGnw9aPPtrYmWgRFpK7-1920-80.jpg)
+
+A post made by PlayStation Germany on X backfired so massively that the company deleted it, but the backlash keeps on rolling in the replies. In a failed attempt to be festive and nostalgic, the company asked gamers which PlayStation games they remember under the Christmas tree. This turned out to be controversial following Sony's firm decision to stop producing PlayStation discs in 2028.
+
+The original post is now gone, so all we have are screenshots and this response in German, which gathered nearly 160,000 likes by the time of writing. It topped the number of likes on the initial post made by PlayStationDE by a large margin. This response comes from DoesItPlay1, an account centered around physical media. "You really must be out of your minds if you're posting stuff like this while planning to destroy that exact experience in 2028," said the poster (machine-translated from German).
+
+Scrolling through the comments doesn't reveal a single kind word in Sony's direction. Posters point out that not being able to own the games on discs comes with a lot of downsides, such as never truly owning the game and always needing an internet connection to be able to download and play it in the first place.
+
+> @DoesItPlay1 @PlayStationDE Well look at that! Sony deleted their post just like they will delete your digital game that you don't own and didn't find under the tree. How ironic.December 20, 2026
+
+The post also made its way over to Reddit, and those posters also don't have much mercy for the company. One poster said: "You know what, I've come to terms with it. I'm ok with Sony/PlayStation dying and going out of business." Another chimed in with: "Nothing screams Christmas morning magic quite like unwrapping a receipt with a 12-digit voucher code."
+
+At this point, Sony must be used to it, as the backlash has been going on since the company first announced its decision to go disc-less in July 2026. Although many must have hoped that it'd change its plans after such widespread protests, the company reaffirmed its plan to turn PlayStation all-digital by 2028. Games released before January 2028 will still get discs, so next Christmas is going to be the last one with new PlayStation releases to be found under the tree. It's all digital codes from then on.
+
+The people voicing their displeasure definitely have a point. Finding physical games under the tree is a core memory for many gamers, but being told that your parents sent you a code via email isn't going to hit quite the same way. Perhaps they can at least print it out and bundle it with a nice Christmas card.
+
+
+
+*Download the Tom's Hardware app for up-to-the-minute updates on* * iOS* * and* * Android**. Also add us as a* * Favorite on Google* * to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.*
+
+Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
