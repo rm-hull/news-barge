@@ -1,0 +1,108 @@
+---
+title: Parents pleading with boy over Blaina murder of Lilly Jones shown on bodycam
+source_url: https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss
+source_site: BBC News
+source_slug: bbc
+description: The boy will be sentenced next year after being found guilty of Lilly
+  Jones' murder.
+image: https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/a320/live/0c017b70-fd2f-11f1-b462-6bbda1ac84cb.jpg
+published: '2026-12-22T00:00:00Z'
+scraped_at: '2026-12-22T16:43:19Z'
+categories:
+- UK
+- News & Politics
+- True Crime
+people:
+- Jonathan Pryce
+- Justice Stacey
+- Lilly Jones
+- Raymond Morris
+locations:
+- Blaina
+- Bodycam
+- Duffryn Park
+organisations:
+- BBC
+- CCTV
+- Newport Crown Court
+---
+
+Bodycam shows mum plead with boy, then aged 14, who murdered teen
+
+**Warning: This article contains details readers may find distressing**
+
+Police footage shown in the trial of a teenage boy convicted of murdering Lilly Jones captured the moment his mother begged him to tell police what happened to her.
+
+Lilly, 14, from Blaina, was stabbed more than 50 times by the teenage boy in a frenzied attack in June, just minutes after they met close to the town's library.
+
+He was found guilty of murder by a jury at Newport Crown Court earlier this month after just over two hours of deliberations and will be sentenced next year.
+
+The footage shows police at the boy's home hours after Lilly was reported missing by her family as his parents plead with him to unlock his phone for the officers.
+
+It was released following a legal challenge by media organisations, including the BBC.
+
+![A teenage girl with long dark hair, wearing a pink top and smiling as she looks sideways at the camera.](https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a320/live/0c017b70-fd2f-11f1-b462-6bbda1ac84cb.jpg)
+
+Lilly Jones' body was found in Blaina after she was stabbed multiple times
+
+Officers became suspicious after the boy told them he had not seen her on the day she disappeared despite CCTV cameras showing Lilly meeting the boy in town, before walking along the main street as he followed.
+
+He was 14 at the time of Lilly's murder and turned 15 earlier this month. He cannot legally be identified because of his age.
+
+In the footage, his mother tells him he needed to be "open and honest" and that it was his "only chance" to tell them everything.
+
+She said if he had "done something", now was the time to say.
+
+The boy's mother and father then tried to persuade him to let the police examine his mobile phone. The exchange was captured on the body-worn camera.
+
+His mother asks him to unlock his phone, saying she wanted "to have a look at the messages" before his father told him "they can get into your phone either way".
+
+A barely audible "no" can be heard from the boy before his mother said: "That's the thing, it gives me that horrible sickening feeling that you're hiding something."
+
+He had met Lilly just three months earlier and they were in what was described at Newport Crown Court as "some kind of relationship".
+
+But Lilly told friends he was abusive and made her do things she did not want to do.
+
+Lilly's body was discovered face down in woodland two days after she was last seen alive.
+
+As well as the police body-worn camera, CCTV images and photographs of the small camping knife used to murder Lilly were released. The BBC has chosen not to show the photographs of the knife.
+
+The defendant told his parents and the police he had not seen Lilly on the day she disappeared, but later changed his story saying they had arranged to meet, but she did not turn up.
+
+But she was seen on CCTV cameras waiting for him in the small square opposite the town library before walking through Blaina towards Duffryn Park with him following behind. It captures her as she walks up a grassy embankment towards the nearby park.
+
+Just after 22:00 BST that night her family had called police to report her missing.
+
+The following day the police arrived at the boy's home. Lilly's friends told them the two had arranged to meet, which he denied.
+
+The footage shows the moment his parents and police realised he was lying as the officers show him CCTV images of the two.
+
+He changed his story, claiming he was frightened of telling the police they had met, before lying again, saying Lilly had left him to meet an unnamed friend.
+
+"She never told me where she was going. She said she was going to a friend," he added.
+
+## Parents fight with son to unlock phone
+
+In the footage, his parents can be heard telling police they physically fought with their son as they tried to get him to unlock his mobile phone.
+
+The police ask about two scratches on the boy's left arm. His father says the marks could have been the result of the fight while the teenager says the scratches were caused by brambles.
+
+A post-mortem examination would later discover his DNA under Lilly's fingernails, showing that the scratches were defensive wounds as Lilly tried to fight him off.
+
+Among the other material released by order of the judge Mrs Justice Stacey is the body-worn footage of the moment the teenager was arrested at school on suspicion of Lilly's murder hours after her body was found in undergrowth by a member of the public who volunteered to look for her.
+
+He is seen sitting calmly and quietly at a table in a meeting room as school staff wipe away tears.
+
+He is expressionless, nodding his head when police ask him if he understands he has been arrested.
+
+Images of the small camping knife used in the attack have also been released along with CCTV of the boy walking home from the park after killing Lilly.
+
+He refused to give evidence in his defence and the motive for Lilly's murder remains unknown.
+
+He is due to be sentenced in February.
+
+## More top stories
+
+* ![Close up photo of Raymond Morris looking at the camera and smiling.  He's wearing a red jumper and a baseball cap](https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b19e/live/60265c20-fd25-11f1-adc9-23e6e114da34.jpg)
+* + Published1 day ago![Jonathan Pryce looking off camera in a dressing room. He's wearing a white shirt and dark suit](https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6ed4/live/0687ac70-fd28-11f1-83aa-1be806eb3ef7.jpg)
+* ![A female donkey protects her two babies shortly after their birth. They stand next to their mother in a field, with a hedge to the side.](https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/5cf5/live/129ffde0-f860-11f1-a177-cdd300155b36.jpg)

@@ -1,0 +1,67 @@
+---
+title: Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander
+  the Great
+source_url: https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece
+source_site: The Guardian
+source_slug: guardian
+description: Officials in Greece say the 150 sq metre floor at Mieza is one of the
+  finest surviving artworks of the classical era
+image: https://i.guim.co.uk/img/media/be1e6ba8d13b0b40faf4cf271f049846ff15de4e/430_0_2387_1909/master/2387.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1e3427979dad1edf30a50b66e9c53b78
+published: '2026-12-22T00:00:00Z'
+scraped_at: '2026-12-22T16:40:49Z'
+categories:
+- UK
+- News & Politics
+- Arts & Culture
+- History
+people:
+- Alexander the Great
+- Angeliki Kottaridi
+- Aristotle
+- Lina Mendoni
+- Philip II
+locations:
+- Aigai
+- Babylon
+- Greece
+- India
+- Macedon
+- Mieza
+- Naousa
+- Vergina
+organisations: []
+---
+
+Archaeologists working at the royal gymnasium in northern Greece where Aristotle once taught Alexander the Great have unearthed a remarkable mosaic that officials have described as one of the finest surviving artworks of the classical era.
+
+Uncovered at Mieza near modern-day Naousa, the 150 sq metre floor is made of thousands of tiny natural pebbles and once adorned a fourth century BC banquet hall where Aristotle and the Macedonian elite dined with Alexander.
+
+The newly revealed artwork is “by far the largest and one of the finest, if not the finest, of the rare artworks of this kind from the classical period”, the Greek culture minister, Lina Mendoni, said in a statement announcing the find on Monday.
+
+![Ancient mosaic floor with swirling floral patterns, partly damaged](https://i.guim.co.uk/img/media/21987305c35c15ecbcaa8fee9380e89248b33bdd/0_59_1800_2637/master/1800.jpg?width=445&dpr=1&s=none&crop=none)
+
+Mendoni said the find was “exceptionally important”, describing the gymnasium at Mieza as “not merely a place for education, physical exercise, noble companionship, solidarity and intellectual cultivation. It was the world’s first university.”
+
+King Philip II of Macedon established the school in 343BC, recruiting Aristotle – the “gymnasiarch” – to educate his 13-year-old son as well as those of the kingdom’s nobles who would form Alexander’s lifelong inner circle of generals and statesmen.
+
+Away from the distractions of the court, the boys were taught philosophy, rhetoric, science and statecraft. Alexander would later go on to carve out a vast empire stretching from Greece to India before his death in Babylon in 323BC, aged 32.
+
+Designed for up to 24 diners on reclining couches, the *andron*, or men’s banquet hall, hosted gatherings known as* symposia* that were about much more than eating and drinking, incorporating philosophical debate and practice in the art of rhetoric.
+
+Unlike later Roman mosaics built from cut stone cubes, the natural river pebbles were collected and laid one by one to form what the ministry described as “an entire paradise garden”, drawn according to the “laws and harmony of sacred geometry”.
+
+The composition features a white flower at the centre and gold-adorned nymphs in the corners, with the grey, off-white, red, terracotta and yellow pebbles creating a shading effect that gives it a rare three-dimensional volume and naturalism, it said.
+
+The ministry added that the same nymph motif appeared in a banquet hall at the royal palace at Aigai in modern-day Vergina, the first capital of Macedon, where Philip was assassinated in 336BC and Alexander proclaimed king.
+
+That suggests both floors were designed by the same master artist, although they were most probably executed by different teams of mosaicists, and the Mieza floor is roughly three times the size of its Aigai counterpart.
+
+![Archaeologists kneel under a tent, uncovering an ancient pebble mosaic](https://i.guim.co.uk/img/media/d928700cab3580fe727289370faae83f906bc452/0_1326_2362_1888/master/2362.jpg?width=445&dpr=1&s=none&crop=none)
+
+That it survived at all is remarkable: the Roman army ransacked and destroyed the Mieza gymnasium in 148BC. The resulting rubble in effect sealed and protected the mosaic for more than two millennia.
+
+When archaeologists reached the surface, shortly before the 2026 excavation season was due to end, they came across the artwork buried beneath a layer of soil and what the ministry described as a “thin, very hard crust of ash and salts”.
+
+The dig, led by the archaeologist Angeliki Kottaridi, had already confirmed the gymnasium’s structure earlier this autumn, uncovering a central vestibule, stone benches, two banquet rooms and numerous writing styluses.
+
+Conservators have so far cleared roughly half the floor of the *andron*, lifting away the hardened crust, with the remaining half due to be excavated next year.
