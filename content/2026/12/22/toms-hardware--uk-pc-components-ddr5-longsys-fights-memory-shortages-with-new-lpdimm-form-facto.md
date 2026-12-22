@@ -1,0 +1,92 @@
+---
+title: Longsys fights memory shortages with new LPDIMM form factor — LPDDR5X comes
+  to SODIMM-style modules
+source_url: https://www.tomshardware.com/uk/pc-components/ddr5/longsys-fights-memory-shortages-with-new-lpdimm-form-factor-lpddr5x-comes-to-sodimm-style-modules
+source_site: Tom's Hardware
+source_slug: toms-hardware
+description: Longsys' new LPDIMM uses LPDDR5/5x in a SODIMM form factor, combining
+  the convenience of SODIMM with the performance and lower cost of low-power memory.
+image: https://cdn.mos.cms.futurecdn.net/owgr9S8x3CNJmCC23wHdGL-1500-80.jpg
+published: '2026-12-22T00:00:00Z'
+scraped_at: '2026-12-22T23:00:54Z'
+categories:
+- Technology & Software
+- Hardware
+people:
+- Akimbojoe
+- Jhet Borja
+locations:
+- Alder Lake-N
+- Longsys
+- Wildcat Lake
+organisations:
+- Alder Lake-N
+- CAMM
+- CES
+- CMS
+- DDR5
+- Dell
+- Get Tom's Hardware
+- Google
+- JEDEC
+- LPCAMM
+- LPCAMM2 LPDDR5
+- LPDDR5X
+- Lenovo
+- Longsys
+- Longsys' LPDIMM
+- Micron
+- SOCAMM
+- SODIMM
+---
+
+![](https://cdn.mos.cms.futurecdn.net/owgr9S8x3CNJmCC23wHdGL-1500-80.jpg)
+
+Longsys just launched its new LPDIMM today, putting LPDDR5 memory into a SODIMM form factor. Low-power LPDDR5/5X RAM is usually soldered or screwed in with the LPCAMM2 system, while SODIMMs have been exclusive to regular DDR5. Longsys' LPDIMM aims to combine the low power and high bandwidth of LPDDR5/5X with the replaceable and upgradable SODIMM form factor. In its press release, Longsys says it is "designed for next-generation laptops, high-performance Mini PCs, and Edge AI inference devices."
+
+Until now, LPDDR5 and LPDDR5X could only be found soldered on motherboards or in the less common LPCAMM2 screw-in system, with only Lenovo, Dell, and Framework producing some laptops that use it. While the LPCAMM2 system is upgradable, standard DDR5 SODIMMs are the most common upgradable option. However, DDR5 has a lower data rate, typically topping out at 5600 MT/s, and draws more power. Micron claims LPDDR5X uses up to 43-58% less active power than DDR5 at the same speed.
+
+Longsys' LPDIMM offers the easy removal and installation of SODIMMs, with the power savings and higher bandwidth of LPDDR5. Longsys claims that its LPDIMMs perform about 20% better than standard DDR5 SODIMMs, consume about 60% less power, and, best of all, cut overall system cost by more than 20% at equivalent capacities.
+
+Soldered and LPCAMM2 LPDDR5 offer capacities of 16-64GB and can reach data rates between 7500 and 8533 MT/s, with LPCAMM2 having a 128-bit bus width. LPDIMM won't match those capacities, with Longsys offering 8-32GB on a 64-bit bus and a lower data rate of 5600-7500 MT/s. However, that range starts where most standard DDR5 SODIMMs, at 4800-5600 MT/s, top out.
+
+LPDIMM sits between soldered/LPCAMM2 and standard DDR5 SODIMM, but with SODIMM's more familiar form factor. LPDIMM will physically fit in SODIMM slots, but the two are not electrically identical, making them incompatible. Buyers will need to know whether their device uses LPDIMM or standard SODIMM RAM before upgrading.
+
+In Longsys' own AIDA64 testing, a dual-channel 32GB LPDIMM setup at 6400 MT/s performed about 20% better than a 5600 MT/s DDR5 SODIMM setup. While the LPDIMM has a higher data rate, the difference is only 14.3%, meaning there is more to it than data rate alone.
+
+Because LPDIMM shares SODIMM's form factor, it won't require a niche connector like LPCAMM2 and will just use the more common SODIMM connector. However, manufacturers will need to customize the motherboard design, pin mapping, and BIOS to support it. Even so, its familiar form factor could help it overshadow LPCAMM2. Longsys will showcase LPDIMM at CES 2027.
+
+Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
+
+
+
+*Download the Tom's Hardware app for up-to-the-minute updates on* * iOS* * and* * Android**. Also add us as a* * Favorite on Google* * to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.*
+
+![Jhet Borja](https://cdn.mos.cms.futurecdn.net/niBNJTDN6c99Ri7HD5zNZ8-140-80.png)
+
+Jhet Borja is a serial hobbyist who was taking apart toys from childhood and sketching inventions. He now loves doing DIY projects ranging from designing custom 3D-printed parts, building PCs and keyboards, all the way to woodworking. If he's not getting his hands dirty, he's probably brainstorming his next project.
+
+* Fascinating news but many questions remain.  
+  For example, can this feat be repeated with LPDDR6 over 10.6 GT/s... even before consumer DDR6 launches? If so, we could have laptops and mini PCs with faster SODIMMs than the fastest desktop DDR5 on the market.  
+  If not, and it's not a market failure, it could still offer a decent option for LPDDR5 devices, which will be relevant for many years to come.
+  > Soldered and LPCAMM2 LPDDR5 offer capacities of 16-64GB and can reach data rates between 7500 and 8533 MT/s, with LPCAMM2 having a 128-bit bus width. LPDIMM won't match those capacities, with Longsys offering 8-32GB on a 64-bit bus and a lower data rate of 5600-7500 MT/s.
+
+  Devices with 2 slots can get to 64 GB.  
+  Devices with 1 slot (single-channel like Alder Lake-N and Wildcat Lake) would be limited to 32 GB. That's generally enough, but Alder Lake-N has been demonstrated to support 48-64 GB, with maybe even 96 GB coming in the future if such a module gets made. Reply
+* The article said:However, DDR5 has a lower data rate, typically topping out at 5600 MT/s, and draws more power. Micron claims LPDDR5X uses up to 43-58% less active power than DDR5 at the same speed.You neglected to mention that LPDDR memory is*also* **higher latency** than its DDR cousin. This is chiefly because it multiplexes address and data over the same pins, whereas they're separate in DDR memory.  
+  The article said:Longsys claims that its LPDIMMs perform about 20% better than standard DDR5 SODIMMsThat's surely limited to very specific memory benchmarks. Not overall system performance and*certainly* not game performance!  
+  BTW, here's a closer look at the surface-mount components:  
+  Reply
+* usertests said:can this feat be repeated with LPDDR6 over 10.6 GT/s... even before consumer DDR6 launches? If so, we could have laptops and mini PCs with faster SODIMMs than the fastest desktop DDR5 on the market.But why would you? The entire value proposition of this remains in question, considering that it's not pin-compatible with standard SODIMMs and that LPCAMM and now SOCAMM standards exist for newer designs. Reply
+* bit\_user said:BTW, here's a closer look at the surface-mount components:  
+  [https://cdn.mos.cms.futurecdn.net/owgr9S8x3CNJmCC23wHdGL.jpgDid](https://cdn.mos.cms.futurecdn.net/owgr9S8x3CNJmCC23wHdGL.jpgDid) they provide this pic or is it a stock photo? I don't see it in the press release and it looks different than the design images.  
+  bit\_user said:The entire value proposition of this remains in question, considering that it's not pin-compatible with standard SODIMMs and that LPCAMM and now SOCAMM standards exist for newer designs.Every value proposition is in question. It's all up in the air, everyone is throwing their hat in the ring. This may actually be the best time to experiment with form factors, when the memory pricing is stratospheric. If we had mid-2025 pricing, an expensive newcomer would probably fizzle out and die. Reply
+* usertests said:Did they provide this pic or is it a stock photo? I don't see it in the press release and it looks different than the design images.It's what the article used. The CMS (Content Management System) by the site shrinks & recompresses the non-carousel images, so that even if you open them in another tab, you aren't seeing them at native resolution & quality. I just edited the link, so it resolves to the original.  
+  usertests said:Every value proposition is in question. It's all up in the air, everyone is throwing their hat in the ring.But you understand my point, right? This new DIMM type requires design changes in the physical motherboard. At that point, why not just switch to LPCAMM? Does LPCAMM only support CPUs with a 128-bit memory interface? Maybe that's the real reason, here. However, I'd have to ask why they went with SODIMM instead of a new CAMM variant. Maybe it was just because the company lacks the resources to do that, or perhaps there's just a glut of SODIMM connectors and tooling available?  
+  Whatever the case, I think this isn't going to be a long-lived thing. If it*really* makes sense to have a removable memory form factor that's narrower than the existing CAMMs, JEDEC will simply create a new CAMM variant.
+  Reply
+* Just gonna say up front, it might be more affordable now but if adoption of the new format takes off...  
+  Having said that, I just bought a mini pc for my brother with 32 gb of shared (with the gpu/apu) LPDDR5 in it and learned all about the differences between it and regular ddr5. Was kind of shocked honestly that it was so affordable and impressed by the performance to watt ratio, 40-46 FPS average on Red Dead Redemption 2 natively for less that 40 watts. Incredible. He uses it primarily for game streaming but it's nice that it can run stuff at usable rates when that's not an option. Anyhow, after learning all about LPDDR5 being soldered in suddenly we're breaking the rules with another memory form factor? Ok, sure. Why not. With memory prices being what they are I'm all for trying anything to make it more affordable, however I do fear that if this becomes mass adopted that the value proposition on LPDDR5 will decline as demand goes up.  
+  Also I had never heard of the CAMM system, and now I have to look into that and learn about it. It sounds really interesting. Reply
+* Akimbojoe said:Anyhow, after learning all about LPDDR5 being soldered in suddenly we're breaking the rules with another memory form factor?Akimbojoe said:Also I had never heard of the CAMM system, and now I have to look into that and learn about it. It sounds really interesting.CAMM/LPCAMM was designed to deliver DDR5 or LPDDR5(X) memory chips on a removable module, so not a new idea. Though the connector is different, trading board space for less thickness.  
+  [https://en.wikipedia.org/wiki/CAMM\_(memory\_module](https://en.wikipedia.org/wiki/CAMM\_(memory\_module)) Reply

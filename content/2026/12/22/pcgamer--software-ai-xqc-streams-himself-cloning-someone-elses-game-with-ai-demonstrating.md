@@ -1,0 +1,52 @@
+---
+title: xQc streams himself cloning someone else's game with AI, demonstrating why
+  some indies no longer release demos
+source_url: https://www.pcgamer.com/software/ai/xqc-streams-himself-cloning-someone-elses-game-with-ai-demonstrating-why-some-indies-no-longer-release-demos/
+source_site: PC Gamer
+source_slug: pcgamer
+description: Indie dev, who also uses AI, says it was "discouraging" to watch the
+  streamer attempt to copy their game with AI.
+image: https://cdn.mos.cms.futurecdn.net/EseeswoR9VzDrHJkKe8LmU-1920-80.jpg
+published: '2026-12-22T00:00:00Z'
+scraped_at: '2026-12-22T22:59:22Z'
+categories:
+- Technology & Software
+- Video Gaming
+people:
+- AI
+- Lucas Pope
+- Valve
+locations:
+- Reddit
+- Sky
+organisations:
+- PC Gamer
+- Papers Please
+- Sky
+- Steam
+- SteamDB
+- Valve
+- xQc
+---
+
+"OK, but what if I stole this guy's game, I'd feel terrible about it," streamer xQc said while browsing the Steam page for rocket engineering game Basement to the Sky on a recent stream. "I really enjoyed the game whenever I played the demo."
+
+Responding to someone in chat, the streamer then decided it would be alright to copy the game with AI if he doesn't release it, and later attempted to prompt out a hobby rocket engineering game of his own.
+
+"I'm well aware that game ideas can't be copyrighted, and legally there's nothing I can do," Basement to the Sky's developer said of the clip on Reddit. "It's just discouraging knowing that putting out a public demo to build an audience now means risking someone with millions of viewers instantly cloning your concept with AI before you even get to launch."
+
+xQc has not actually released a game based on Basement to the Sky, which is due out next year and is itself labeled "AI-assisted" on itch.io, but the problem of AI cloning is real. Over 35,000 games have been released on Steam in 2026, according to SteamDB, compared to 21,000 last year.
+
+The creator of one viral game, Needle in a Haystack Simulator, has put an "original" badge on their Steam thumbnail to distinguish it from the flood of needle-finding games inspired by it. Its originality is disputed by the developer of another haystack game, but the point is: a lot of needles, a lot of haystacks.
+
+The rise of AI-developed clones on Steam has led some developers to eschew demos, or even avoid discussing their games publicly before launch.
+
+"You don't really talk about stuff when you're working on it," said Papers Please creator Lucas Pope earlier this year. "It's getting slurped up by AI or people are gonna copy it, or something else like that."
+
+Keep up to date with the most important stories and the best deals, as picked by the PC Gamer team.
+
+The influx of AI-generated games has also affected demos in another way: Valve hasn't been able to keep up with the volume of submissions to Steam, and cancelled a planned Next Fest demo event as a result.
+
+"The recent substantial increase in games and their associated content (like demos and DLCs) shipping on Steam has led to significant delays in our review process," Valve wrote. "These delays only [get] worse in the lead up to Next Fest due to the volume of demos seeking review in time to participate."
+
+In a blog post announcing the cancellation, Valve outlined the changes it's working on to support future Next Fest events, including hiring new staff to process submissions.
