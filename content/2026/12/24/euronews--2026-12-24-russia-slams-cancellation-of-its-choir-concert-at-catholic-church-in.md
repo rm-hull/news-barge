@@ -1,0 +1,116 @@
+---
+title: Russia slams cancellation of its choir concert in Rome as 'hostile'
+source_url: https://www.euronews.com/2026/12/24/russia-slams-cancellation-of-its-choir-concert-at-catholic-church-in-rome-over-lobbying-by
+source_site: Euronews
+source_slug: euronews
+description: 'New tensions arose between Russia and Italy after the Sretensky Choir
+  concert in Rome was moved elsewhere following intense lobbying by Ukrainian groups
+  over the group''s ties to the Kremlin. Moscow''s Foreign Ministry denounced the
+  move as ''deplorable''. #EuropeNews'
+image: https://images.euronews.com/articles/stories/10/04/77/43/1200x675_cmsv2_ffbd1c18-957f-5dad-b6fd-f1601f3bcaef-10047743.jpg
+published: '2026-12-24T00:00:00Z'
+scraped_at: '2026-12-24T18:43:29Z'
+categories:
+- Europe
+- News & Politics
+- History
+people:
+- Alexey Paramonov
+- Andrej Poltorukhin
+- Bortnjanskij
+- Igor Boni
+- Ishtvan Udut
+- Ivan Soltanovsky
+- Maria Zakharova
+- Pietro Parolin
+- Rachmaninov
+- Sergio Mattarella
+- Silvja Manzi
+- Vincenzo D'Adamo
+locations:
+- Europe
+- Italy
+- Kremlin
+- Loyola
+- Marseille
+- Prefecture of Rome
+- Russia
+- Saint Ignatius
+- Sretensky Monastery
+- Sretensky Monastery Choir of Moscow
+- St Catherine
+- St Catherine Martyr
+- St Peter's
+- Ukraine
+- Vatican
+- Venice Biennale
+- Vicariate of Rome
+organisations:
+- Christian Association of Ukrainians
+- Church of St Ignatius
+- Der Standard
+- Euro-Mediterranean Province of the Society of Jesus
+- Europa Radicale
+- Foreign Ministry
+- Holy See
+- Jesuits
+- Moscow Conservatory
+- Pro Musica
+- Ria Novosti
+- Sacred Art Foundation
+- Sretensky Choir
+- Sretensky Monastery Choir
+- St Ignatius
+---
+
+## New tensions arose between Russia and Italy after the Sretensky Choir concert in Rome was moved elsewhere following intense lobbying by Ukrainian groups over the group's ties to the Kremlin. Moscow's Foreign Ministry denounced the move as 'deplorable'.
+
+A cultural event has once again put Italy and Russia on a collision course, involving the Vatican and coming in the run-up to Christmas.
+
+The clash has played out over the relocation of a Russian concert in Rome from a Catholic church to an Orthodox one on 20 December, following accusations by Ukrainian associations against the Sretensky Monastery Choir.
+
+"We are facing yet another hostile act against Russia; an attempt to extend a policy of confrontation into a sphere which, by its nature, should remain a space for dialogue, mutual respect and spiritual unity. It is, of course, regrettable that actors linked to the Vatican have been involved in this affair", said Maria Zakharova, the spokesperson for the Russian Foreign Ministry on Thursday.
+
+The concert was initially scheduled at the Roman church of Saint Ignatius of Loyola last Sunday with the approval of the Vicariate of Rome and the Prefecture of Rome.
+
+The organisation of the event had been supported by the Russian ambassador to the Holy See, Ivan Soltanovsky, who then announced that it was cancelled and moved to the Orthodox church of St Catherine, where it did in fact take place.
+
+"Until the very last moment, we found it hard to believe that Russian culture could really face such hostility, especially on the eve of the Christmas and New Year holidays", Soltanovsky said, thanking the organisers of the event, the Pro Musica and Sacred Art Foundation and the rector of the Church of St Ignatius, according to the Russian agency Ria Novosti.
+
+The move was prompted by accusations levelled at the ensemble by the Christian Association of Ukrainians in Italy, which wrote to the Vatican secretary of state, Cardinal Pietro Parolin, asking that the concert be blocked.
+
+According to the association, the choir has on several occasions publicly supported the Kremlin, the Russian establishment and, ultimately, the Russian armed forces engaged in the war in Ukraine.
+
+Since 2005 the choir has in fact regularly accompanied major celebrations of the Patriarch of Moscow, including ceremonies in the Kremlin and official visits in Russia and abroad. In 2014 it took part in the opening ceremony of the Sochi Winter Olympics.
+
+Since Russia's invasion of Ukraine in 2022, the choir is said to have publicly supported the army and even raised funds for soldiers, according to Ishtvan Udut, a deacon of the Greek Catholic Church in Ukraine, quoted by the Austrian outlet Der Standard.
+
+For its part, on 16 December 2026 the Euro-Mediterranean Province of the Society of Jesus (the Jesuits) published an official note distancing itself from the initiative, specifying that its emblem (the IHS monogram) had been used on the poster without authorisation.
+
+## What are the accusations against the Sretensky Monastery Choir?
+
+Two figures from Europa Radicale, Igor Boni and Silvja Manzi, went further, declaring that the Sretensky Monastery Choir of Moscow "has performed in occupied Ukrainian territories and works with institutions hit by European sanctions. This is nothing more and nothing less than propaganda for a criminal regime which for almost five years now has brought war and destruction back to the heart of Europe, and it cannot be tolerated, least of all at Christmas time".
+
+According to accounts in the Italian media, faced with the complaints, the rector of St Ignatius, Father Vincenzo D'Adamo, decided not to host the concert, also in order to avoid possible protests outside the church.
+
+"The political subtext of this decision seems perfectly clear to us. This is not only an episode of 'cancel culture', as they prefer to call it, directed against Russian culture", Zakharova replied on Thursday, when she took an official stance against European sanctions on Russia.
+
+"It is an attempt to turn a space intended for Christian communion into an area subject to political prohibition."
+
+The choir conducted by Andrej Poltorukhin then performed on 20 December at St Catherine Martyr, a short distance from St Peter's, presenting a programme of sacred Christmas music, with works by Bortnjanskij, Rachmaninov and other composers, in the presence of the Russian ambassador to Italy, Alexey Paramonov, as confirmed by the Russian embassy in Rome.
+
+The choir traces its origins back to 1397, the year the Sretensky Monastery in Moscow was founded. The choral tradition developed over the following centuries, gaining particular importance in the seventeenth century, when the singers took part in the city's major religious processions.
+
+Its activity was interrupted during the Soviet period. The monastery was closed in 1925 and the choir ceased to exist. Its revival came in the 1990s, after the monastery reopened and the choir was turned ten years later into a professional ensemble, specialising in a cappella performance, with singers from the Moscow Conservatory and other Russian academies.
+
+The Sretensky Choir has built up a significant international profile in religious and traditional music, with performances abroad, including in 2007 in Rome, again at St Catherine, and this year it celebrated the thirtieth anniversary of the resumption of its artistic activity.
+
+The affair is part of a series of cultural disputes between Moscow and Rome linked to the war in Ukraine, most recently the cancellation of the Russian film festival in Rome last month and the controversy over Russian participation in the Venice Biennale in May this year.
+
+Beyond the cultural sphere, in 2025 Zakharova issued very harsh statements in response to a speech by President Sergio Mattarella in Marseille and after the collapse of a medieval tower in Rome in 2025.
+
+## Read more
+
+![](https://images.euronews.com/articles/stories/10/04/70/51/480x270_cmsv2_bc2ff2ae-28f2-5e7c-8862-f95cd0e0154c-10047051.jpg)
+![](https://images.euronews.com/articles/stories/10/04/61/02/480x270_cmsv2_764a3b13-bd58-5b0a-9989-48343e414a9c-10046102.jpg)
+![](https://images.euronews.com/articles/stories/10/04/59/24/480x270_cmsv2_7a79d07d-497d-5bbd-a594-2bed656dbfdb-10045924.jpg)

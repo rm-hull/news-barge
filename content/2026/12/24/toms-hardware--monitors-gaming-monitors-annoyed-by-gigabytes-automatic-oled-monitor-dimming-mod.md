@@ -1,0 +1,58 @@
+---
+title: Annoyed by Gigabyte's automatic OLED monitor dimming, modder fixes feature
+  with a one-byte AI firmware mod — unlocks Static Control, though bricking and burn-in
+  risks remain
+source_url: https://www.tomshardware.com/monitors/gaming-monitors/annoyed-by-gigabytes-automatic-oled-monitor-dimming-modder-fixes-feature-with-a-one-byte-ai-firmware-mod-unlocks-static-control-though-bricking-and-burn-in-risks-remain
+source_site: Tom's Hardware
+source_slug: toms-hardware
+description: The custom firmware is based on an older release and has only been tested
+  on one monitor, so owners should consider the potential risks before flashing it.
+image: https://cdn.mos.cms.futurecdn.net/kDddZ8tE3QwoEvewaoHyQ3-1280-80.jpg
+published: '2026-12-24T00:00:00Z'
+scraped_at: '2026-12-24T18:42:18Z'
+categories:
+- Technology & Software
+- Hardware
+- Business & Entrepreneurship
+people:
+- Arkitekt78
+- Kunal Khullar
+locations: []
+organisations:
+- AI
+- F07
+- F08
+- Gigabyte
+- GitHub
+- Google
+- OLED Care
+- Static Control
+- Tom’s Hardware
+---
+
+![Gigabyte MO27Q28G](https://cdn.mos.cms.futurecdn.net/kDddZ8tE3QwoEvewaoHyQ3-1280-80.jpg)
+
+A custom firmware for Gigabyte's MO27Q28G OLED gaming monitor addresses an annoying screen brightness dimming issue. A modder used AI to optimize their monitor’s firmware to unlock the Static Control feature, which automatically reduces screen brightness under certain conditions. Similar to other OLED protection features, Static Control helps reduce the risk of OLED burn-in and image retention. However, it can also cause unwanted dimming, even when a user is actively working or playing a game.
+
+The user claims that the problem became noticeable while playing *Path of Exile 2*, where the game's dark early-game environment caused the monitor to gradually reduce its brightness. The issue was also noticeable when viewing content with consistently low brightness for extended periods, including movies, dark-mode websites and software, and even while coding.
+
+The stock firmware on the MO27Q28G OLED gaming monitor has Static Control permanently enabled and greyed out, preventing users from changing it via the monitor’s on-screen menus. The modder investigated the firmware using AI (Claude Opus 5.5) and made a small modification by changing just one byte in the firmware to remove the restriction on the Static Control setting. This change reportedly helped in eliminating unwanted dimming during gaming while everything else in the firmware was left unchanged.
+
+We reviewed the Gigabyte MO27Q28G earlier this year. It offers a punchy 27-inch QHD Tandem OLED panel along with a 280 Hz refresh rate and extremely responsive gaming performance. While it offers several OLED Care options, having better control over its automatic dimming behavior should make it more useful for owners.
+
+The custom firmware is available through the modder's GitHub repository; however, it is worth noting that the custom firmware is based on version F06, rather than Gigabyte's newer firmware releases. Flashing the modified firmware over a newer version essentially downgrades the monitor, removing certain changes introduced with newer updates. The company released F07 earlier this year, where it added the HyperNits feature, followed by F08 in November, which addressed an HDR display error.
+
+Since the project is unofficial, it also comes with significant risks. The firmware has only been tested on the modder's own unit, and flashing the modified firmware could potentially brick the monitor or affect its warranty. Additionally, disabling Static Control itself increases the risk of OLED burn-in and image retention. Given the potential risks, it is highly recommended to think twice before attempting to modify your monitor.
+
+
+
+*Download the Tom's Hardware app for up-to-the-minute updates on* * iOS* * and* * Android**. Also add us as a* * Favorite on Google* * to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.*
+
+Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
+
+![Kunal Khullar](https://cdn.mos.cms.futurecdn.net/NDK3ae3zDxAx2BJnMXxBJV-140-80.jpg)
+
+Kunal Khullar is a contributing writer at Tom’s Hardware. He is a long time technology journalist and reviewer specializing in PC components and peripherals, and welcomes any and every question around building a PC.
+
+* This is where we are now, I guess, when we spend untold resources to find insignificant things like this simply because a person is too lazy or too unskilled to spend the few hours necessary to find it themselves.Reply
+* Arkitekt78 said:This is where we are now, I guess, when we spend untold resources to find insignificant things like this simply because a person is too lazy or too unskilled to spend the few hours necessary to find it themselves.it is exactly what internet search does. AI just do the search better. Reply

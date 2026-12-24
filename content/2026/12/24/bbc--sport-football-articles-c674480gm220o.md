@@ -1,0 +1,116 @@
+---
+title: 'Anthony Barry: Ipswich Town end talks with England assistant manager'
+source_url: https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss
+source_site: BBC News
+source_slug: bbc
+description: Anthony Barry will remain as England assistant manager after talks for
+  him to become the new Ipswich Town head coach were ended.
+image: https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d2a0/live/0fb5d940-ff92-11f1-9dfe-497ae87e6995.jpg
+published: '2026-12-24T00:00:00Z'
+scraped_at: '2026-12-24T18:43:34Z'
+categories:
+- UK
+- News & Politics
+- Sports
+people:
+- Aluko Barry
+- Anthony Barry
+- Carlos Corberan
+- Gareth Southgate
+- Gary O'Neil
+- Gary O'Neil's
+- James Brayne
+- Mark Ashton
+- Nuno Espirito Santo
+- Rene Gilmartin
+- Roberto Martinez
+- Sone Aluko
+- Stuart Lewis
+- Thomas Tuchel
+- Vitor Pereira
+locations:
+- Belgium
+- England
+- Nigeria
+- Portman Road
+- Portugal
+- Town
+organisations:
+- Aberdeen
+- Accrington Stanley
+- Accrington Stanley Under-16s
+- Arsenal
+- BBC Sport
+- Bayern Munich
+- Brentford
+- Chelsea
+- Coventry City
+- Fleetwood Town
+- Hull City
+- Ipswich
+- Nottingham Forest
+- Premier League
+- Rangers
+- Three Lions
+- Townhead
+- Tractor Boys
+- Valencia
+- Wolves
+- Wrexham
+- Yeovil Town
+- ex-West Bromwich Albion
+---
+
+![England assistant manager Anthony Barry](https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d2a0/live/0fb5d940-ff92-11f1-9dfe-497ae87e6995.jpg)
+
+Barry was appointed England assistant manager in October 2024
+
+**Anthony Barry will remain as England assistant manager after talks for him to become the newIpswich Townhead coach were ended.**
+
+Barry had been on a shortlist to replace Gary O'Neil, who was sacked on Sunday after six months at Portman Road.
+
+BBC Sport has been told Barry did not feel the move was right for him, but another source said Ipswich ended their interest after discussions dragged on.
+
+Barry, 40, will remain with England having been appointed, external alongside Thomas Tuchel in October 2024.
+
+Former Wolves and Nottingham Forest manager Vitor Pereira and ex-West Bromwich Albion head coach Carlos Corberan, who left Valencia in September, were also on Ipswich's shortlist.
+
+The Tractor Boys dismissed O'Neil with the club 19th in the Premier League following a 10-game winless run.
+
+The club spent close to £170m in the summer following their promotion from the Championship last season.
+
+First-team coach Sone Aluko will take charge of Ipswich's home game against Brentford on 26 December, assisted by a technical staff of Stuart Lewis, Rene Gilmartin, and James Brayne.
+
+They host Chelsea on 30 December and have a trip to Arsenal on 2 January, before facing Coventry City at Portman Road on Wednesday, 6 January.
+
+Aluko, a former Nigeria international forward whose clubs included Aberdeen, Rangers, Hull City and Ipswich, said on Thursday: "I'll take charge of this special club for as long as I'm asked to.
+
+"I am going to be my own person. I am not making drastic changes because it is a short amount of time, but there will be adjustments that will help the team and I will try to do things my way.
+
+"From the beginning of the week, it was about preparing for Brentford and getting our players ready.
+
+"I could not have asked for anything more from the players and the staff this week."
+
+## What next? - 'Ipswich need to act fast'
+
+Staying in this league is hard - Aluko
+
+Barry was on a shortlist of three, alongside Pereira and Corberan.
+
+He was the choice that was arguably the most exciting, while it carried the most risk being unproven in a managerial role.
+
+Liverpool-born Barry spent 13 years as a midfielder in England's lower tiers, playing for Yeovil Town, Fleetwood Town, Accrington Stanley and Wrexham among others.
+
+After serious injury at the age of 24, he decided to concentrate on his coaching badges and five years later took charge of Accrington Stanley Under-16s in 2015.
+
+He was named as Thomas Tuchel's number two after Gareth Southgate stepped down as Three Lions manager in 2024, having previously worked with the German at Chelsea and Bayern Munich.
+
+Barry also worked under Roberto Martinez with Belgium and Portugal at the 2022 World Cup and 2024 European Championship respectively alongside his club duties.
+
+Supporters were keen on the idea of Pereira, who previously salvaged a season for Wolves following Gary O'Neil's dismissal there.
+
+Corberan is now the bookies' favourite, and no doubt CEO Mark Ashton would have kept both of those plates spinning while Town negotiated with Barry. Nuno Espirito Santo was never in the running.
+
+There is also the possibility that they could pivot in a new direction as the Premier League waits for no-one.
+
+With fixtures against Brentford on 26 December and then Chelsea at Portman Road, followed by a trip to the champions Arsenal in the space of seven days, there's no doubt Town will need to act fast at a crucial time in the season. It is a period where points are precious if you want to survive the drop come the end of the season.

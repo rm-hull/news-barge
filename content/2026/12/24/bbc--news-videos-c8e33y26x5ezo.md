@@ -1,0 +1,35 @@
+---
+title: '''We wish it could last longer'' - Ukrainians enjoy calm during ceasefire'
+source_url: https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss
+source_site: BBC News
+source_slug: bbc
+description: Authorities say a two-day Christmas ceasefire between Russia and Ukraine
+  appears to be holding.
+image: https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3b14/live/d95f6bd0-ff97-11f1-857b-116d6e26972c.jpg
+published: '2026-12-24T00:00:00Z'
+scraped_at: '2026-12-24T18:42:05Z'
+categories:
+- UK
+- News & Politics
+- History
+people:
+- Volodymyr Zelensky
+locations:
+- Russia
+- Ukraine
+organisations: []
+---
+
+# 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire
+
+A two-day Christmas ceasefire between Russia and Ukraine appears to be holding after coming into effect late on Wednesday evening, according to authorities.
+
+At least 16 people were killed in heavy Russian strikes in the hours before the ceasefire took hold.
+
+The US-brokered agreement is the first of three 48-hour temporary truces that both countries have committed to over the festive period.
+
+Ukrainian President Volodymyr Zelensky has called for the three separate truces between now and Orthodox Christmas in January to be combined into one continuous ceasefire.
+
+Meanwhile, Ukrainians have greeted the start of the ceasefire with a mixture of relief and scepticism.
+
+"Silence in the sky," said one woman. "No alerts, no jet drones. It's just silence and tranquillity."

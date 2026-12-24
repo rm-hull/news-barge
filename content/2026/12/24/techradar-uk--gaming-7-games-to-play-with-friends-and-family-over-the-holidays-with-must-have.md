@@ -1,0 +1,106 @@
+---
+title: 'Time to take a break from GTA 6: these 7 multiplayer games are perfect for
+  reconnecting with family and friends over the holidays, with options on Nintendo
+  Switch 2, PS5, mobile, and more'
+source_url: https://www.techradar.com/gaming/7-games-to-play-with-friends-and-family-over-the-holidays-with-must-have-nintendo-switch-exclusives-minigame-packed-party-titles-and-a-hilarious-free-to-play-option
+source_site: TechRadar UK
+source_slug: techradar-uk
+description: These 7 games are sure to be a hit with family and friends over the holidays,
+  with options for multiple platforms and various budgets.
+image: https://cdn.mos.cms.futurecdn.net/UK8rxw2i9WeF9iZXn3viEQ-1920-80.jpg
+published: '2026-12-24T00:00:00Z'
+scraped_at: '2026-12-24T18:43:35Z'
+categories:
+- Technology & Software
+- Video Gaming
+people:
+- Mario Kart
+- Mario Kart World
+- Snowman
+locations:
+- Mario Kart World
+organisations:
+- Mario Party
+- Nintendo Switch Sports Resort
+- Stars
+---
+
+![Screenshots from Overcooked 2, Nintendo Switch Sports Resort, and Mario Party Jamboree all together](https://cdn.mos.cms.futurecdn.net/UK8rxw2i9WeF9iZXn3viEQ-1920-80.jpg)
+
+It's the holiday season — time to reconnect with family and friends, feast together, give presents, and avoid talking about politics with your weird uncle. And what better way to spend the holidays than with some fun and games — no, not the dusty board games your parents bought in the 90s — some fun, interactive experiences that everyone can enjoy?
+
+I’ve compiled a list of seven games that I and my family have played (or will be playing) over the holidays, and there truly is something here for everyone. I’ve included some minigame-packed Nintendo Switch titles, a free-to-play mobile game, and more — whatever your budget or setup, I’ve got you covered.
+
+Of course, these are only my personal favorites, but I’d love to hear some go-to games that you and your loved ones are planning to dive into over the holidays — do let me know in the comments! But first, let’s dive right into my list…
+
+## 1. Nintendo Switch Sports Resort
+
+![Player lands punch in boxing match on Nintendo Switch Sports Resort](https://cdn.mos.cms.futurecdn.net/MqwmoZP4vZjc9wAf8uabJa-1200-80.jpg)
+
+This is the newest title on the list, and for me, one of the must-play party games for the holidays this year. *Nintendo Switch Sports Resort* is perfect for getting everyone on their feet and having a bit of friendly competition — plus its reliance on simple motion controls makes it extremely easy to pick up and play.
+
+There are 12 sports to pick from here: classic stuff like bowling, golf, and tennis; plus new additions like skateboarding and thumb wrestling (yes, really). Every single event controls brilliantly and offers tense, fast-paced gameplay, with the sheer variety on offer sure to keep your holiday party busy.
+
+For me, the highlights are table tennis — which offers much more depth and tactical play than you may expect — plus skateboarding, which makes clever use of the Nintendo Switch 2’s mouse controls. Oh, and on that topic, this one’s a Nintendo Switch 2 exclusive, so if you needed more justification for grabbing one over the holidays, you’re welcome!
+
+## 2. Mario Kart World
+
+![Snowman completing a mission in Mario Kart World](https://cdn.mos.cms.futurecdn.net/cGmSwYfp8DHYYTSdyg7b2f-1200-80.jpg)
+
+Staying with Nintendo Switch 2 now with a game I haven’t put down since it was released: *Mario Kart World*.
+
+Sign up for breaking news, reviews, opinion, top tech deals, and more.
+
+Controversially, I consider this to be the best game in the series for generations, offering that classic chaotic feel that Mario Kart is known for, a thrilling new Knockout Tour Mode, stunning visuals, and an astonishingly huge cast of characters.
+
+There are so many ways to enjoy this title with friends and family over the holidays: race against each other across an interconnected map in Grand Prix, try to survive each section in high-octane Knockout Tour rounds, or simply duke it out in classic three-lap showdowns on VS Race. There are also battle modes available, plus online multiplayer if you want to connect to more distant family members.
+
+## 3. Super Mario Party Jamboree
+
+![A screenshot of a balancing ball minigame in Super Mario Party Jamboree](https://cdn.mos.cms.futurecdn.net/u8LoRMV3EH8VPEzWUQwmMS-1200-80.jpg)
+
+It’s Mario at the double! *Super Mario Party Jamboree* is one of the most well-rounded entries in the series, boasting a fantastic suite of boards, beautifully varied minigames, and a strong character lineup.
+
+As with most Mario Party games, each player will roll the dice and aim to collect the most Stars, with each board offering its own quirks, traps, and secrets. Players will compete against one another in minigames at the end of each turn, and this is where most of the fun lies. Some of my highlights in *Jamboree*include* Tilt-a-Golf*and* Tiny Triathlon*, both of which are sure to result in last-minute twists and shocks.
+
+While there’s a Nintendo Switch 2 edition of *Super Mario Party Jamboree* that adds camera- and microphone-based minigames, I’d hardly call it essential — I’m still rocking the original Switch version and loving it. Also, I take no personal responsibility for any bust-ups over stolen Stars at your holiday get-together…play this one at your own risk.
+
+## 4. 51 Worldwide Games / Clubhouse Games: 51 Worldwide Classics
+
+![Man holding 51 Worldwide Games case](https://cdn.mos.cms.futurecdn.net/r2SUtFc6x9JUNsJAKbMcLW-1200-80.jpg)
+
+If you’re a fan of board or card games, or classic pub games like billiards and darts, then *51 Worldwide Games*(or* Clubhouse Games: 51 Worldwide Classics* as it's known in some regions) is an absolute must-buy.
+
+This Nintendo Switch collection features a huge selection of easy-to-play games from around the globe, with everything from air hockey to shogi to carrom. Although it was released back in 2020, I still find myself coming back to it constantly — the variation and sheer quality of this package are astounding. This one’s an especially nice pick for non-gamers, with basic controls and simple instructions available for each game.
+
+My personal favorite games in the package? It would have to be darts and the Tetris-esque 6-ball puzzle. If you’ve already played this one, I’d love to hear about some of your fave games down in the comments too!
+
+## 5. Gartic Phone
+
+![Screenshot from sentence prompt on Gartic Phone](https://cdn.mos.cms.futurecdn.net/y2prYaZvGQjfz3xNaZjqBK-1200-80.png)
+
+If you’re looking for some stupid fun… that also happens to be free, then *Gartic Phone* is a must-play over the holidays. In this mobile game, everyone enters a room code and can play a bunch of different games involving word prompts and drawing.
+
+The main mode is always an absolute blast — you’ll write a prompt, and then a randomized player will have to draw what they see. After this, another player will have to describe what they think the drawing depicts, and the cycle continues — some of the results are guaranteed to crack you up.
+
+I also want to shout out Exquisite Corpse mode, where your group will create bizarre characters by drawing a head, body, and legs totally independently. This mode can be as wholesome or vulgar as you want, and I have so many memories playing it…some beautiful, most monstrous.
+
+## 6. Jackbox Games
+
+![The Jackbox Party Pack 7](https://cdn.mos.cms.futurecdn.net/6MTp72B6z88uCp4QyRZAvZ-1200-80.jpg)
+
+I’ve been playing Jackbox Games with my family every Christmas since about 2019, and the sheer variety on offer just keeps me coming back. With Jackbox Games, you and your group can all use your phones or tablets to connect to a lobby, where you’ll be able to play a variety of zany party games together.
+
+I’d recommend just about any of the Party Packs, but my personal go-to is *Party Pack 7*. One of my favorite games in Party Pack 7 is* Quiplash 3*, where players have to think up hilarious answers to prompts on the spot and vote for the funniest ones. Another highlight is* Champ'd Up*, where everyone has to draw their fighter before they face off against one another to determine the ultimate victor.
+
+If you want a simple-to-play crowd-pleaser, then Party Pack 7 is a great option — as are just about any of the Jackbox games.
+
+## 7. Overcooked 2
+
+![Overcooked 2](https://cdn.mos.cms.futurecdn.net/RE67B9fqre32zk3b27Qs5C-1200-80.jpg)
+
+Turn the awkwardness around the Christmas dinner table into unbridled rage with this deceptively devilish multiplayer game.
+
+*Overcooked 2* is a co-op game where you’ll have to team up with a partner to prepare and serve a range of dishes as quickly as you can. Sounds simple, right? But when I tell you this is the most stress-inducing game I’ve ever played… I mean it.
+
+That’s not to say it isn’t fun, though — quite the opposite. Traversing floating platforms or unstable ground to pass ingredients to your partner and making sure you have enough clean plates will absolutely get you on the edge of your seat. Be warned, though: you may find that this game starts an argument or two…

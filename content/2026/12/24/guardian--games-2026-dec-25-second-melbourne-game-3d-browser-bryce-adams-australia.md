@@ -1,0 +1,72 @@
+---
+title: What might Grand Theft Auto set in Australia look like? New game Second Melbourne
+  offers a glimpse
+source_url: https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia
+source_site: The Guardian
+source_slug: guardian
+description: Bryce Adams creates a beautiful virtual homage to his home city – just
+  don’t expect missions, a story or GTA’s trademark satire
+image: https://i.guim.co.uk/img/media/91e0d5a58d91ecb4107fe659c20412c807aa2d05/194_0_670_536/master/670.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=66e5630ef2679ab8d890168dcf6f8772
+published: '2026-12-24T00:00:00Z'
+scraped_at: '2026-12-24T18:43:34Z'
+categories:
+- UK
+- News & Politics
+- Technology & Software
+people:
+- Bryce Adams
+locations:
+- Australia
+- Bourke Street
+- Fitzroy
+- Flinders Street
+- Florida
+- Leonida
+- Melbourne Cricket Ground
+- Miami
+- Mornington Peninsula
+- Vice City
+organisations:
+- GTA
+- GTAVI
+- Grand Theft Auto
+- Grand Theft Auto-esque
+- House House
+- Rockstar
+---
+
+A Melbourne developer’s Grand Theft Auto-esque game with a detailed virtual reconstruction of his home city gives a glimpse of what Rockstar could do, should the company ever decide to set a game in Australia.
+
+The latest edition of the long-running Grand Theft Auto series sets the open-world game in the fictional state of Leonida, which is modelled on Florida, and its capital city, Vice City as the fictional Miami.
+
+As part of the 13-year-long development process, the Rockstar developers reportedly travelled to Miami to not only examine the area they were modelling for the setting of the game, but to experience the culture for the vibe of the game.
+
+The game, which has sold more than 60m copies since its release in November, has users noticing some of the smaller details the developers got right about Miami, including one user who found the view from his apartment matched one found in the game.
+
+This week, a Melbourne-based developer, Bryce Adams, released online what he dubbed “Second Melbourne”, a 4,500 sq km explorable 3D map of Melbourne you can play as an animal, car, helicopter, plane or balloon.
+
+Adams said he had spent months building the game, using tools such as Ampcode and ChatGPT in the development.
+
+“How big is it? Basically all of Melbourne and down the coast. Built from real elevation, street and building data,” he said in a post on X.
+
+“10,000s of modelled buildings, parks and sculptures. Every train, tram, bus, and plane is live.”
+
+While there are no missions, and no story, it does get much of the geography and landmarks of Australia’s second-largest city right, while looking like something Rockstar would have released in the late 2000s, playable for free.
+
+In the notes included in the game, Adams says he took information about the streets, parks and railways from open-source maps, and details about the buildings from local councils.
+
+The live transport and traffic information in the game has been taken from the state transport department and, just like GTA, there are local radio stations, playable via the live streams of those Melbourne stations.
+
+after newsletter promotion
+
+Similar to how the hit 2026 game Big Walk from Melbourne-based studio House House felt quintessentially Australian with familiar bird calls and landscape, the sounds of tram dings coupled with the local radio does make Adams’ game feel purely Melbourne.
+
+As you fly around the city, the details may be slightly off here and there, but it does feel instinctively Melbourne to explore, and what we could expect to see if Rockstar ever did make an Australian version of the game.
+
+While the game is a beautiful homage to what some argue is the best city in Australia, you can only fly around Flinders Street station, visit Bourke Street mall, fly across the Melbourne Cricket Ground, visit the Mornington Peninsula, or travel through Fitzroy and imagine what Grand Theft Auto’s trademark satire on American culture could look like with an Australian spin.
+
+Having just lived through an election fought in part on law and order, Melbourne seems ripe for the type of parody Grand Theft Auto is known for on crime, and the government, police and media responses to it.
+
+A 3AW-esque shock-jock radio station would not be hard to parody, nor would the influencers we saw this election posting about every crime they may have witnessed.
+
+If Adams does expand on his concept at some point, given the hundreds of hours gamers are now logging with GTAVI, there would be many Victorians waiting for it.
