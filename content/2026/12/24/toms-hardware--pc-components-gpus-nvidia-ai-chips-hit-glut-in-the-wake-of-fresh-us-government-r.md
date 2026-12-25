@@ -1,0 +1,52 @@
+---
+title: Nvidia AI chips hit glut in the wake of fresh US government restrictions —
+  used market shocked with fewer customers to buy servers
+source_url: https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers
+source_site: Tom's Hardware
+source_slug: toms-hardware
+description: New government restrictions on AI chip exports have created a sudden
+  high-supply window for Nvidia chips, disrupting operations for resellers and brokers
+  who'd export chips to Chinese companies in the wake of Jensen Huang's affair with
+  an alleged Chinese spy.
+image: https://cdn.mos.cms.futurecdn.net/9s4UsdKsEMr8jgYi7ejnqS-2560-80.jpg
+published: '2026-12-24T00:00:00Z'
+scraped_at: '2026-12-25T10:19:30Z'
+categories:
+- Technology & Software
+- Hardware
+- Business & Entrepreneurship
+people:
+- Jack Duhamel
+- Jensen Huang
+- Tim Teter
+locations:
+- China
+- US
+organisations:
+- AI
+- AMD
+- Congress
+- GPU Mart
+- Google
+- NVIDIA Blackwell GPUs
+- Nvidia
+- Senate
+---
+
+![Nvidia CEO Jensen Huang walking alongside Tim Teter.](https://cdn.mos.cms.futurecdn.net/9s4UsdKsEMr8jgYi7ejnqS-1920-80.jpg)
+
+Nvidia CEO Jensen Huang's affair with an alleged Chinese spy has spawned a fresh wave of restrictions in place to limit Chinese firms' access to the company's chips. These new directives limit the export of chips from the US, even through intermediaries and brokers, to serve companies operating in China. These restrictions have sent the emerging market for used GPUs reeling, with several resellers stuck with chips and nowhere to export them legally.
+
+The weekend before Christmas, the US Senate passed five-act legislation last week preventing NVIDIA Blackwell GPUs and AMD chips from landing in Chinese hands, with hopes to stem the flow of AI models, GPUs, and chipmaking tools. Earlier this week, Congress passed that three-bill package unanimously, imposing additional export controls on China's access to AI hardware and production tech developed in the US. Exporters who held chips suddenly don't have t big-ticket spot buyers who can complete these purchases.
+
+Even leading AI chip reseller marketplaces like Los Angeles-based GPU Mart are witnessing sellers sitting on "ready to ship" servers crammed with Nvidia chips or space to put GPUs in "air-cooled" datacenters. In conversation with the *Guardian*, GPU Mart founder Jack Duhamel said, "What we're seeing is there's a supply shock." He also reiterated that the market is dynamic and rapidly evolving. Though Duhamel reportedly vets sellers before they list their chips, there's a thriving market of unverified sellers on more open platforms like X. These range from people pretending to have chips they don't to buyers looking for anything other than spot pricing.
+
+That's pertinent because several institutional investors and pension funds now hold large debt totaling billions of dollars issued against these GPUs as collateral. Understandably, the used market volatility for said collateral is a risky proposition with far-reaching consequences.
+
+Analysts are reportedly confident that the consequences won't boil over because pricing for used hardware rivals that of new silicon, and estimates peg the current resale market at just about $1 billion traded each year. In the grand scheme of things, where titans hold between $25 and $30 billion worth of GPU compute, a $1 billion market facing a glut is a mere blip, not a disruption. There's no telling if and how AI hardware export restrictions will intensify.
+
+If they do, it would be nice to see additional checks to weed out illegitimate sellers and buyers polluting the market. The US government is already pushing for trackable chips, but escrow verification, export compliance audits, and hardware attestation should become the norm in this used market before the next year is up.
+
+
+
+*Download the Tom's Hardware app for up-to-the-minute updates on* * iOS* * and* * Android**. Also add us as a* * Favorite on Google* * to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.*Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.* We need accountability for all of these greedy snake-oil salesmen that are destroying everyone's future. So many problems, like the ecocide, economy, healthcare, and so much more that need to be reined in for the sake of the world.Reply* Air2004 said:The bubble is popping and good riddance....as for the pension funds that are caught holding the bag.... I'll be first in-line to sue them.Most pension funds avoid stocks like these because of volatility. Reply
