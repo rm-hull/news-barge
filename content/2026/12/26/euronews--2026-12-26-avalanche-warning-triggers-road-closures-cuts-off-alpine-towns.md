@@ -1,0 +1,111 @@
+---
+title: Avalanche warning triggers road closures, cuts off Alpine towns
+source_url: https://www.euronews.com/2026/12/26/avalanche-warning-triggers-road-closures-cuts-off-alpine-towns
+source_site: Euronews
+source_slug: euronews
+description: 'More than a metre of fresh snow, severe gale-force winds and the second-highest
+  avalanche warning level: dangerous conditions prevail across large parts of the
+  Alps over Christmas. Roads have been closed, and even an improvement in the weather
+  at the weekend will not mean the danger has passed. #EuropeNews'
+image: https://images.euronews.com/articles/stories/10/04/85/35/1200x675_cmsv2_8e277a37-9294-5e40-a16b-7675a06bcf35-10048535.jpg
+published: '2026-12-26T00:00:00Z'
+scraped_at: '2026-12-26T09:46:31Z'
+categories:
+- Europe
+- News & Politics
+- Travel
+people:
+- Dominik Jung
+locations:
+- Allgäu Alps
+- Arlberg
+- Austria
+- Bavarian Alps
+- Berchtesgaden Alps
+- Europe
+- Garmisch-Partenkirchen
+- Karwendel
+- Kitzsteinhorn
+- Oberstdorf
+- Salzburg
+- South Tyrol
+- Vorarlberg
+- Werdenfelser Land
+- Zugspitze
+organisations:
+- German Alpine Club
+---
+
+## More than a metre of fresh snow, severe gale-force winds and the second-highest avalanche warning level: dangerous conditions prevail across large parts of the Alps over Christmas. Roads have been closed, and even an improvement in the weather at the weekend will not mean the danger has passed.
+
+While many parts of Europe are experiencing a green Christmas, the higher elevations of the Alps are buried in snow.
+
+Between 50 and 80 centimetres of fresh snow are expected in the higher elevations of the Bavarian Alps by Saturday morning, with more than a metre locally in the Berchtesgaden Alps.
+
+Significant amounts of snow are also building up in the Karwendel mountain range, around the Arlberg, in the Allgäu Alps, on the Zugspitze and on the Kitzsteinhorn.
+
+The avalanche warning service in Salzburg is expecting even larger amounts.
+
+On top of this comes stormy weather. On exposed summits, gusts over 100 kilometres per hour are possible. The wind and fresh snow combination is causing drifts that can severely reduce visibility.
+
+Cable cars and ski lifts may also have to be shut down temporarily as a result.
+
+As weather conditions improve on Saturday, the risk of avalanche is particularly high due to a combination of fresh snow, winds, rising temperatures, and a weak snowpack.
+
+## Avalanche warning level 4: life-threatening danger
+
+The Bavarian avalanche warning centre has declared danger level 4 out of 5 above 1,600 metres for Werdenfelser Land, the Berchtesgaden Alps and the central Allgäu Alps.
+
+Avalanche risk is also high across almost all of Tyrol, in parts of Vorarlberg and Salzburg, and in northern South Tyrol.
+
+The combination of large amounts of fresh snow, strong winds and an unstable old snowpack is particularly problematic.
+
+The weight of a single skier or snowboarder can be enough to trigger a slab avalanche.
+
+At danger level 4, large avalanches that release spontaneously, without any external trigger, have to be expected.
+
+In some cases, roads and other exposed routes can also be affected.
+
+"Stay on the open pistes over the holidays, even if the deep powder is tempting. No slope is worth this risk," meteorologist Dominik Jung said.
+
+## First road closures in Austria
+
+The effects of the winter weather are already being felt on the roads.
+
+High-altitude holiday resorts that can only be reached via a single access road are particularly at risk.
+
+As heavy snowfall continues and avalanche danger increases, such places could be temporarily cut off from the outside world.
+
+## Snow in the mountains, persistent rain in the valleys
+
+While huge amounts of snow are piling up at higher altitudes, places further down the valleys such as Garmisch-Partenkirchen, Oberstdorf and Berchtesgaden are seeing mostly rain or wet snow.
+
+Over the course of Christmas Day, the snow line has risen to above 2,000 metres in some regions. The heavy precipitation may cause streams and rivers to swell. Local flooding and landslides are also a risk.
+
+## Weather change on Saturday brings new dangers
+
+Increasingly settled weather is expected on Saturday. Skies will clear from the west, while temperatures will rise significantly even in the high mountains.
+
+This by no means signals an all-clear on the avalanche situation, as rain and rising temperatures further reduce the stability of the snowpack. In addition to slab avalanches, wet-snow and glide-snow avalanches are likely.
+
+Even though untouched deep-snow slopes are enticing, the snowpack is still unstable on the first sunny day after heavy snowfall, making for especially dangerous winter sports conditions.
+
+In view of the current situation, the German Alpine Club advises against ski tours in hazardous open terrain.
+
+## **What Christmas holidaymakers should bear in mind now**
+
+Given the tense avalanche situation, winter sports enthusiasts should only use open, secured ski pistes.
+
+Anyone travelling to the Alps should check the latest avalanche bulletins, road conditions and possible closures before setting off.
+
+Suitable winter tyres and snow chains are just as essential as warm clothing, blankets, plenty of drinks, food supplies and a charged mobile phone. It is always advisable to set off with a full tank of fuel or a fully charged battery so that you can cope with longer waits.
+
+Holidaymakers in high-altitude ski resorts should check with their accommodation in advance whether the access roads are open.
+
+For the return journey, it is advised to allow extra time and, if necessary, plan an additional day of holiday as a buffer.
+
+## Read more
+
+![](https://images.euronews.com/articles/stories/10/04/35/63/480x270_cmsv2_07087285-5508-588c-b341-8ebbe08fa49d-10043563.jpg)
+![](https://images.euronews.com/articles/stories/10/02/06/91/480x270_cmsv2_d78e5eea-60d0-5f3b-ad6e-dbc77ffe81ad-10020691.jpg)
+![](https://images.euronews.com/articles/stories/10/01/28/86/480x270_cmsv2_25106df0-dd01-54b1-bf03-2200796b3ed4-10012886.jpg)
