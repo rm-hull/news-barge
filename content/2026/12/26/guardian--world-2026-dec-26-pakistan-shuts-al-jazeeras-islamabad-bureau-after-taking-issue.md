@@ -1,0 +1,59 @@
+---
+title: Pakistan bans Al Jazeera from operating in country in move that ‘undermines
+  press freedom’
+source_url: https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage
+source_site: The Guardian
+source_slug: guardian
+description: Islamabad bureau closure comes after government anger over broadcaster’s
+  reporting of separatist attack on mining project that killed eight
+image: https://i.guim.co.uk/img/media/2f5e81fa11dcca25d74843fe33dc58f1768158b3/332_0_1666_1333/master/1666.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7237d145f1f648cc39dfb4162e099923
+published: '2026-12-26T00:00:00Z'
+scraped_at: '2026-12-26T17:38:39Z'
+categories:
+- UK
+- News & Politics
+people:
+- Al Jazeera
+- Attaullah Tarar
+locations:
+- Balochistan
+- Islamabad
+- Kashmir
+- Pakistan
+- Reko Diq
+organisations:
+- Al Jazeera
+- Balochistan Liberation Front
+- CCTV
+- Reporters Without Borders Press Freedom
+---
+
+Al Jazeera has said the Pakistani government has closed down its bureau in Islamabad, after authorities took issue with the Qatari-owned network’s coverage of a recent separatist attack.
+
+The government announced the ban on Friday, and Al Jazeera published CCTV footage showing Pakistani security officers entering its office to implement the shutdown.
+
+Al Jazeera condemned the closure in a statement and called for the decision’s immediate reversal. The network called the act a “serious escalation that undermines press freedom and the independence of journalism”.
+
+The move came as the Pakistani government imposed new restrictions on journalists in the country. The country is ranked 153 out of 180 countries in the Reporters Without Borders Press Freedom list.
+
+The Pakistani government said it was shutting down the network’s office for what it said were regulatory issues, claiming Al Jazeera had not filed the correct paperwork to keep the legal authorisation of its Islamabad bureau.
+
+However, the decision to close the bureau came after anger from authorities over Al Jazeera’s coverage of an attack on the Reko Diq mining project in the Balochistan region of south-western Pakistan earlier this month.
+
+The Balochistan Liberation Front, a separatist group, claimed the attack on the mining project which killed eight hostages, including three foreigners.
+
+Pakistani authorities have struggled for years against Baloch separatists who want autonomy for the Balochistan province.
+
+The minister of information, Attaullah Tarar, criticised Al Jazeera’s coverage of the attack in his announcement of the bureau’s closure on Friday, saying it played down the gravity of the “acts of terrorism”.
+
+“Terrorists must be called terrorists wherever they are in the world. Al Jazeera’s portrayal of terrorists as ‘fighters’ and ‘separatists’ in its coverage of the terrorist attack at Reko Diq is highly condemnable and unacceptable,” the ministry of information said in a statement.
+
+It insisted the regulatory issues were separate from the government’s criticism of Al Jazeera’s coverage.
+
+The ministry of information said a government body had warned the network on 24 December that it had not filed the right paperwork to keep operating in Pakistan.
+
+It had previously asked Al Jazeera to issue a public apology for its coverage, warning that if the network failed to address the ministry’s concerns, a regulatory review of the network’s presence in Pakistan could be triggered.
+
+Al Jazeera said it started experiencing disruptions to its broadcasts and website in Pakistan shortly after the attack. Its English-language website had already been inaccessible in Pakistan since 3 August, after tensions began between the network and the government over its coverage of election unrest in Pakistan-administered Kashmir.
+
+In August, Pakistan issued new rules which mandate that any journalists working for foreign media must seek permission to report outside the country’s largest three cities. In 2025, the Pakistani parliament also passed a cybercrime bill which critics said could suppress free speech.
