@@ -1,0 +1,53 @@
+---
+title: Indie dev runs full neural path tracing at 60 FPS on an RTX 4070 — Neushade
+  engine shades 3D scenes with tiny 10,000-weight neural networks
+source_url: https://www.tomshardware.com/uk/video-games/pc-gaming/indie-dev-runs-full-neural-path-tracing-at-60-fps-on-an-rtx-4070-neushade-engine-shades-3d-scenes-with-tiny-10-000-weight-neural-networks
+source_site: Tom's Hardware
+source_slug: toms-hardware
+description: Game dev shows off a neural path tracing renderer running a full scene
+  at 60 FPS on an RTX 4070 — studio creating custom game engine with neutral networks
+  for shading
+image: https://cdn.mos.cms.futurecdn.net/HLWKxy22ZxcARpV3YfCuoD-1280-80.png
+published: '2026-12-27T00:00:00Z'
+scraped_at: '2026-12-27T13:04:37Z'
+categories:
+- Technology & Software
+- Hardware
+- Video Gaming
+people:
+- Bruno Ferreira
+locations:
+- Amazon Lumberyard
+- Neushade
+organisations:
+- AMD
+- FPG
+- FrostPunchGames
+- GPU
+- Get Tom's Hardware
+- Neushade
+- Nvidia
+- PC
+- Tom's Hardware
+- WCCFTech
+---
+
+![FrostPunchGames neural path tracing demo](https://cdn.mos.cms.futurecdn.net/HLWKxy22ZxcARpV3YfCuoD-1280-80.png)
+
+Using neural networks to speed up performance-intensive path tracing lighting in raytraced games, aka Radiance Cache, is still a fairly novel technique, first researched by Nvidia in early 2021, with AMD following suit not too long after. No full game engines had integrated that optimization until now, when indie developer FrostPunchGames (FPG) demoed what appears to be its own take on the subject. The realistic-looking video shows an entire scene being rendered at a claimed 60 FPS on an RTX 4070 with full path-traced lighting, using the dev's Neushade renderer.
+
+The demo scene itself is the Bistro from Amazon Lumberyard, an environment previously used by Nvidia for showing off its path tracing SDKs. It contains both indoor and outdoor lighting, as well as numerous reflecting and refractive objects — combinations that are exceedingly slow to render using conventional techniques. At around 00:12, the video shows off refraction from wine bottles and glass that is darn convincing and not too dissimilar from real-life video if it wasn't for the relatively low polygon counts.
+
+> Real-time Neural Path Tracing is in. This is Neushade. A game engine I'm building from scratch that strictly uses tiny neural networks to shade a 3D scene. Usually normal path tracing takes tens of seconds to generate one frame. This runs in real-time at 60fps on my RTX 4070. it supports everything a path tracer supports, from real refraction to path traced reflections. more info soon!! #gamedev #gamedevelopment #indiedevDecember 25, 2026
+
+FPG's main developer says that the demo was taken from their own upcoming game engine, and remarks that "normal path tracing takes tens of seconds to generate one frame." They stopped short of revealing the target and render resolutions, upscaling or frame generation settings, or what kind of GPU budget is left for the rest of the game. Yet the demo is still quite the accomplishment on a mid-range graphics card. The dev says that Neushade supports "everything a path tracer supports," including refractions and path-traced reflections.
+
+In a statement to WCCFTech, FPG said that it's using neural networks with approximately 10,000 weights each, a tiny size by most standards. There's no GPU programmer on our staff, so the best we can make out is that this compact size makes them viable to be implemented directly into compute or ray-tracing pixel shaders, making for both speedy processing while simultaneously avoiding expensive trips to VRAM and back — all this as opposed to being a separate lighting pass that would be far dearer performance-wise.
+
+In an earlier December 22 tweet, they'd said their renderer is a "hybrid [design], similar in spirit to AMD's," seemingly a reference to AMD's FSR Radiance Cache, and by extension, Nvidia's earlier RTX Neural Radiance Cache, first published with the RTXGI 2.0 SDK, in 2024. A couple of Nvidia RTX Remix titles, *Portal*and* Half-Life 2 RTX*, do use Radiance Cache, but graphics mods do a rendering engine make. As far as we can tell, the technology is conspicuously absent from Unreal Engine and other similar software, although at this rate, there will be a* GTA VI* PC mod for it.
+
+Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
+
+![Bruno Ferreira](https://cdn.mos.cms.futurecdn.net/ZQiPPaXaAuQ4VrVEYnnR7G-140-80.png)
+
+Bruno Ferreira is a contributing writer for Tom's Hardware. He has decades of experience with PC hardware and assorted sundries, alongside a career as a developer. He's obsessed with detail and has a tendency to ramble on the topics he loves. When not doing that, he's usually playing games, or at live music shows and festivals.
