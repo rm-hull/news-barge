@@ -1,0 +1,51 @@
+---
+title: Popular torrent site EZTV hijacked with Windows malware — 498 of 500 tested
+  listings affected, some antivirus tools fail to flag it
+source_url: https://www.tomshardware.com/uk/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it
+source_site: Tom's Hardware
+source_slug: toms-hardware
+description: Torrent site EZTV has been compromised, with magnet and .torrent links
+  swapped for malicious .zip files carrying a Windows executable. TorrentFreak found
+  498 of 500 listings affected, including 'Game of Thrones' torrents dating back to
+  2016.
+image: https://cdn.mos.cms.futurecdn.net/e3faGJG6wCb2Kaeofk6ydH-1920-80.jpg
+published: '2026-12-27T00:00:00Z'
+scraped_at: '2026-12-27T19:41:06Z'
+categories:
+- Technology & Software
+- Hardware
+- Business & Entrepreneurship
+people: []
+locations: []
+organisations:
+- Censys
+- EZTV
+- Google
+- Lair
+- Tomshardware
+- TorrentFreak
+- Vimm
+- Windows Defender
+- Ziperto
+---
+
+![Photo of the EZTV website in a browser on a computer screen.](https://cdn.mos.cms.futurecdn.net/e3faGJG6wCb2Kaeofk6ydH-1920-80.jpg)
+
+Torrents on EZTV, a popular platform for video piracy, have been almost completely replaced with malicious Windows executables. The incident follows a series of recent attacks on piracy websites such as Vimm's Lair and Ziperto, which were targeted by Russian-language threat actors utilizing AI-assisted penetration testing tools, according to a Censys report. It's unclear whether the EZTV attack is related to other attacks on piracy websites. In any case, EZTV remains compromised.
+
+Users on the EZTV forum began ringing alarm bells when they noticed that almost all magnet links on the website led to a torrent for a .zip archive disguised as the anime series *Devils' Crest*. This .zip archive contained a malicious Windows executable, which, when run, grabs and executes a second file from a remote server. The function of the second file is unknown at this time.
+
+Evidently, the party behind this attack realized that redirecting every magnet link to a seemingly unrelated *Devils' Crest*torrent may discourage potential victims from downloading the malicious file. Compromised torrents on EZTV now list the "correct" series name and episode number for whatever file they're impersonating.* TorrentFreak*tested 500 torrents on EZTV and found that 498 of them were compromised. It also discovered that EZTV mirror websites were affected by the attack. VirusTotal scans performed by* TorrentFreak* suggest that the malicious executable may not be recognized by some antivirus tools, though some users on the EZTV forum report that Windows Defender successfully detected it.
+
+Anyone who downloaded and launched the executable should consider their PC compromised and perform a scan or clean Windows install after disconnecting from the internet. Because the full threat of this malicious executable is unknown, victims should also change important passwords and keep an eye out for suspicious activity on their home network. Linux and macOS users may be in the clear, though this hasn't been verified by security researchers.
+
+EZTV's maintainers haven't commented on the situation. Users on the EZTV forum say that new uploads are safe, but TorrentFreak found that new uploads only remain safe for a few minutes. Regardless of EZTV's current status, the recent compromise of it and other popular piracy sites suggests a trend. Pirates should refrain from visiting these types of websites, and at the very least, they should know that suspicious executable files are never trustworthy. Those who automate torrents with an arr stack should also consider pausing their setup.
+
+
+
+*Download the Tom's Hardware app for up-to-the-minute updates on* * iOS* * and* * Android**. Also add us as a* * Favorite on Google* * to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.*Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.* Well, the good news is, if you know a bit about this, video files are almost impossible to infect with malware, virus or trojan.  
+  You need an executable since a video is mainly soundtracks and images packed.  
+  So basically, infected video files are usually in two separate files with one containing an executable. If you have a single MP4 or MKV file, then you are safe.  
+  It is sad that a site like Tomshardware is not able to have basic tech knowledge to inform people properly about the reality of the situation. Anyway, now you know.  
+  LvnjQQKj11M*View: [https://youtu.be/LvnjQQKj11M?si=0U-mn\_xgNncuIyu0*](https://youtu.be/LvnjQQKj11M?si=0U-mn\_xgNncuIyu0*)
+  Reply
