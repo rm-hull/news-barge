@@ -1,0 +1,98 @@
+---
+title: VietJet puts Qantas and Virgin on notice as it seeks to ‘shake up’ domestic
+  flights in Australia
+source_url: https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights
+source_site: The Guardian
+source_slug: guardian
+description: New airline’s first plane arrives as it makes pitch of putting fun back
+  in air travel – but it needs regulatory approval
+image: https://i.guim.co.uk/img/media/3b0314fe789b3cd8cd0de79a629ba12e697bb1de/798_48_4961_3970/master/4961.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=250239d58da4f0882164ee03df5a8c97
+published: '2026-12-28T00:00:00Z'
+scraped_at: '2026-12-28T11:14:12Z'
+categories:
+- UK
+- News & Politics
+- Travel
+people:
+- Bonza
+- Covid
+- David May
+- Nguyen Thi Phuong Thao
+- Rex
+- Simon Westaway
+locations:
+- Adelaide
+- Brisbane
+- Gold Coast
+- Melbourne
+- Sunshine Coast
+- US
+- VietJet Australia
+- Western Sydney
+organisations:
+- ABC RN
+- Air Australia
+- Australian Airports Association
+- Australian Financial Review
+- Bonza
+- Cherrie Aviation
+- Civil Aviation Safety Authority
+- Compass Airlines
+- Impulse Airlines
+- Jetstar
+- OzJet
+- Qantas
+- Rex
+- Tigerair Australia
+- VietJet Air
+- VietJet Australia
+- Virgin
+---
+
+The next challenger to Australia’s domestic airline duopoly has entered the field, with VietJet Australia’s first plane landing in the country on Christmas Eve and a second due to arrive in January.
+
+The new airline, backed by Vietnamese carrier VietJet Air, is hoping to pass regulatory hurdles in time to offer capital city flights in Australia in the new year.
+
+“It’s going to be about trying to put a bit more fun back into air travel,” said Simon Westaway, the chief of government and corporate affairs at VietJet’s Australian subsidiary, operated by Cherrie Aviation.
+
+Owned by the billionaire Nguyen Thi Phuong Thao, VietJet has courted controversy in the past with stunts including bikini-clad flight attendants and racy calendars.
+
+Westaway told ABC RN on Monday fun would be part of its pitch to passengers in Australia, but in terms of business, “we’re a very serious player”.
+
+“We’ve got some very experienced people around this. We know what we’re about, but we also know that Australians aren’t fools. They need to see what you’re about,” he said.
+
+Westaway, formerly chief executive of the Australian Airports Association, said the airline’s pitch to passengers was going to be “about value” and “competition”.
+
+“A lot of the competition that’s occurred in the Australian market, particularly since Covid, has all been about international flying. We think the domestic market needs a shake-up,” he said.
+
+![A VietJet-branded passenger jet touches down on the runway at Brisbane airport](https://i.guim.co.uk/img/media/ce0cfdcf9fcdae76a763dcf570b0552eefcd1673/113_0_6782_4694/master/6782.jpg?width=445&dpr=1&s=none&crop=none)
+
+VietJet Australia expected to have a a fleet of a dozen new Boeing 737 Max 8s running in a year’s time, Westaway said.
+
+However, it was still awaiting clearance from the Civil Aviation Safety Authority.
+
+VietJet had intended to take off in Australia earlier this year, but was stymied by the company’s assets being frozen and planes grounded overseas by the British high court over US$251m (A$386m) in unpaid leases to a London-based investment firm. The dispute was eventually settled.
+
+Westaway said it was “obviously an important hurdle that was overcome” as a deal allowed the aircraft to start moving again.
+
+“We, as an Australian company, weren’t directly part of that, but obviously there was an interrelationship with VietJet. And what we’ve seen is that we have now received the first of what will be numbers of aircraft coming into Australia,” he said.
+
+Cherrie Aviation’s chief executive David May, a former Jetstar executive, told the Australian Financial Review earlier this year VietJet intended to fly between east coast airports including Melbourne, Sydney, Western Sydney, Brisbane, the Gold Coast and Sunshine Coast, and later Adelaide.
+
+Westaway acknowledged the domestic market was “a pretty tough nut to crack”.
+
+“We think those circumstances continue to have changed since perhaps the last couple of attempts. We have more people flying than ever before,” he said.
+
+About a dozen airlines have tried and failed to break the Qantas-Virgin and previously Qantas-Ansett duopolies since the sector was deregulated in 1990.
+
+The first was Compass Airlines, which launched in December 1990 and collapsed a year later. It relaunched under new management in 1992 and then collapsed again in March 1993. Its deputy chair was later convicted for fraud offences relating to its operations.
+
+The regional carrier Impulse Airlines tried to pick up east-coast routes in 2000, but was taken over by Qantas in 2001.
+
+The short-lived carrier OzJet, offering only business class flights, took off in 2005 and lasted just three months before falling apart.
+
+The budget airline Air Australia, a rebranded charter operator, ran domestic and international routes from 2011 until the following year, when it ran out of money and went into voluntary administration, immediately grounding flights and stranding passengers.
+
+The ultra-budget airline Tigerair Australia launched in 2007 and ran for 13 years, but lost its independence when it was bought by Virgin in 2014 for $1 after struggling to make a profit, and permanently shut down after pressures of the Covid pandemic.
+
+The regional operator Rex and US private-equity backed Bonza both attempted to enter the main domestic market in the years after the pandemic. They both went into administration in 2024, with Rex shutting down its intercity routes and sticking to regional flights, and Bonza’s entire fleet of planes being summarily repossessed.

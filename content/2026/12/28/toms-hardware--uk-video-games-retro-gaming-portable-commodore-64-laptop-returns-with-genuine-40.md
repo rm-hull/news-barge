@@ -1,0 +1,62 @@
+---
+title: Portable Commodore 64 "laptop" returns with genuine 40-year-old hardware —
+  new Portable 64 video series shows the process of gutting and modifying C64 around
+  a USB power bank
+source_url: https://www.tomshardware.com/uk/video-games/retro-gaming/portable-commodore-64-laptop-returns-with-genuine-40-year-old-hardware-new-portable-64-video-series-shows-the-process-of-gutting-and-modifying-c64-around-a-usb-power-bank
+source_site: Tom's Hardware
+source_slug: toms-hardware
+description: Industrial designer Kevin Noki is rebuilding his custom Portable 64 laptop
+  around original Commodore 64 hardware instead of Raspberry Pi emulation. A new video
+  series outlines the process, including modifications to the original motherboard,
+  a keyboard deep-clean, and sparky power bank mishaps.
+image: https://cdn.mos.cms.futurecdn.net/r3oVHHJYHxMtQRZ5NiCe6a-1920-80.jpg
+published: '2026-12-28T00:00:00Z'
+scraped_at: '2026-12-28T11:14:06Z'
+categories:
+- Technology & Software
+- Hardware
+people:
+- Kevin Noki
+locations:
+- Computermuseum Cologne
+- Germany
+- USB-C
+organisations:
+- C64
+- Computermuseum Cologne
+- Google
+- Linux
+- Noki
+- PCB
+- PS5
+- Pi 5
+- Pi Pico
+- Raspberry Pi
+- SBC
+- Sony
+- USB
+- USB-C
+- VICE
+---
+
+![Man carrying the custom Portable 64 retro computer.](https://cdn.mos.cms.futurecdn.net/r3oVHHJYHxMtQRZ5NiCe6a-1920-80.jpg)
+
+In December 2025, industrial designer Kevin Noki made waves with a portable, period-correct Commodore 64 "laptop" based on a Raspberry Pi 5 SBC and Pi Pico microcontroller. The prototype love letter to the C64, dubbed Portable 64 by Noki, is now on display in Germany's Computermuseum Cologne. But Noki couldn't leave the project alone. In a new video series, the designer takes on the challenge of building a Portable 64 using genuine vintage C64 hardware, a feat that would have blown computer nerds' collective minds in the '80s and '90s.
+
+The first episode of the series, uploaded on Christmas Eve 2026, traces Noki's process of tearing apart an original C64 and modifying its motherboard to take 12V power from a USB power bank. He bought a $30 C64 that was covered in cigarette ash (maybe the previous owner tried to replicate Sony's PS5 cigarette torture test), gave its keyboard and motherboard a much-needed cleaning, and designed custom power and clock solutions to make battery-powered C64 hardware a reality.
+
+![The Portable 64 Is Getting REAL Hardware! – Part 1 - YouTube](https://img.youtube.com/vi/aD8qVpBIjtw/maxresdefault.jpg)
+
+Noki's custom power system relies on a pair of voltage converters, which generate different voltages for the motherboard, a microcontroller that provides time-of-day clock signals for the computer, plus a USB-C port. The voltage converters and microcontroller are installed on a separate PCB and connected to the motherboard with wires, while the USB-C port, set to 12V, replaces the C64's original 7-pin power jack.
+
+Curiously, the designer also built a DIY SD cartridge adapter to test the C64's time-of-day clock. Noki didn't have an original cartridge or Kung Fu Flash multi-cart on hand, so he wired together something that looks both impressive and horrifying.
+
+The video ends with Noki's disassembled, modified C64 running on USB battery power. Evidently, the next video in the series will focus on the process and challenges of building a chassis that can house the hardware while maintaining the Portable 64 ethos. Noki also hints that a Raspberry Pi 4 will still find its way into this build despite massive price hikes. His original Portable 64 used a Pi 5 running Linux to emulate the C64, but he later ported the VICE emulator to run bare-metal on a Pi 4.
+
+Computermuseum Cologne is aware of Noki's newest Portable 64 project. The museum left a comment on the first video of the designer's new series, thanking him for his work and complimenting his "creative spirit." It's unclear whether the new Portable 64 project will be donated to the museum.
+
+
+
+*Download the Tom's Hardware app for up-to-the-minute updates on* * iOS* * and* * Android**. Also add us as a* * Favorite on Google* * to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.*
+
+Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
