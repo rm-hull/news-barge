@@ -1,0 +1,65 @@
+---
+title: Burnham should ensure 99% of people live within a mile of free community space,
+  says thinktank
+source_url: https://www.theguardian.com/society/2026/dec/29/andy-burnham-10-year-plan-free-community-space
+source_site: The Guardian
+source_slug: guardian
+description: People in England hit by ‘double whammy’ of ‘shrinking social worlds’,
+  particularly in deprived areas, say experts
+image: https://i.guim.co.uk/img/media/b81ee230bc510db32a0f1e55664bc2ac31a0cce0/560_0_5600_4480/master/5600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=6b5c5f5974ffe844aeba75f82f33c374
+published: '2026-12-29T00:00:00Z'
+scraped_at: '2026-12-29T06:58:21Z'
+categories:
+- UK
+- News & Politics
+- Society & Culture
+people:
+- Andy Burnham
+- India Gerritsen
+- Zoë Billingham
+locations:
+- England
+- London
+organisations:
+- Hope for Britain
+- IPPR North
+- State of the North
+---
+
+Andy Burnham’s pledge to reverse the “social vandalism” of austerity should ensure that 99% of people live within a mile of a library, youth club or green space, a leading thinktank has said.
+
+The prime minister promised as part of his 10-year plan that England’s most deprived areas would have access to all three facilities by 2030, with every community getting them by 2036.
+
+However, the 206-page Hope for Britain plan did not explain how this would be measured or funded, beyond a commitment to more money at the spending review in autumn 2027.
+
+IPPR North, the thinktank that helped to inspire Burnham’s promise on community facilities, said the closure of libraries and other free spaces was “deepening a wider sense of distrust and decline”.
+
+Zoë Billingham, the director of IPPR North, said the government should commit to ensuring that 99% of people live within 1 mile of a free community space, or 3 miles for rural areas. This would be modelled on the rule that 99% of people should live within 3 miles of a post office.
+
+She said people in England, particularly in deprived areas, were being hit by a “double whammy” of “shrinking social worlds” as free spaces disappeared while privately owned settings such as cafes and pubs became harder to afford.
+
+Billingham said: “If essential services are being ebbed away, people know something is wrong.”
+
+Research by IPPR North found the north of England was disproportionately affected by the closure of community spaces between 2010 and 2024.
+
+Councils in deprived areas suffered the worst hits from austerity and have tightened budgets owing to statutory duties such as social care, meaning these facilities – termed social infrastructure – are often the first to be cut.
+
+The north experienced a net decline of 119 libraries during this period, compared with 55 in the rest of England, the research found. It accounted for more than two-thirds of library losses despite having only one-third of England’s population.
+
+When other free facilities such as youth centres and green spaces were counted, the north had the fewest of any large English region outside London, with 63 centres per 100,000 people compared with 72 in the south outside the capital, according to IPPR analysis of Ordnance Survey data.
+
+Researchers said if the north had the same provision of community facilities per head as the south, it would have 1,425 more facilities.
+
+India Gerritsen, a researcher at IPPR North, said: “The places we go to socialise in our communities mark the difference between someone existing and truly living.
+
+after newsletter promotion
+
+“That’s why the loss of the local library or the pub down the road is felt so deeply. A space to socialise isn’t a luxury, it’s a necessity.”
+
+IPPR North found the north lost libraries 40% faster than the rest of England based on population size. The north-west suffered the biggest loss per head at 22.2%.
+
+The lowest falls per head were in the east of England and the south-west (both 9.4%). New libraries in these areas gave them a net gain of 16 libraries overall.
+
+In its 34-page State of the North report, IPPR North urged ministers to speed up a review of councils’ nearly 1,300 statutory duties and include greater protections for libraries and other community facilities.
+
+It said the government’s “hope on the high street” strategy should reimagine town centres around social infrastructure and public services, turning empty units into places where people meet.
