@@ -1,0 +1,71 @@
+---
+title: Early Moore Threads S180 RT performance falls short of its paper potential
+  — new Chinese flagship card trades blows with the RTX 5060 in ray-traced 3DMark
+  Speed Way test
+source_url: https://www.tomshardware.com/uk/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test
+source_site: Tom's Hardware
+source_slug: toms-hardware
+description: Moore Threads' brand-new S180 GPU trades blows with the RTX 5080 on paper,
+  but an early performance result from the ray-traced 3DMark Speed Way benchmark puts
+  its RT performance closer to that of the entry-level RTX 5060.
+image: https://cdn.mos.cms.futurecdn.net/kSbQpykndLrFG8jzCna5Ff-1920-80.jpg
+published: '2026-12-30T00:00:00Z'
+scraped_at: '2026-12-30T21:17:09Z'
+categories:
+- Technology & Software
+- Hardware
+- Business & Entrepreneurship
+people:
+- Jeff Kampman
+- Jeffrey Kampman
+locations: []
+organisations:
+- AMD
+- Arc
+- GPU Hierarchy
+- Get Tom's Hardware
+- Google
+- HXL
+- Intel
+- Moore Threads
+- Nvidia Blackwell
+- RT
+- S180
+- Tom's Hardware
+---
+
+![A Moore Threads MTT S180 graphics card](https://cdn.mos.cms.futurecdn.net/kSbQpykndLrFG8jzCna5Ff-1920-80.jpg)
+
+Moore Threads' brand-new S180 graphics card impresses on paper, thanks to a massive 96GB VRAM pool and theoretical compute throughput that would seem to put it in the ballpark of Nvidia's GeForce RTX 5080. But making GPUs that deliver on all the theoretical performance they're capable of is a steep challenge for new contenders in this market, as both Moore Threads' past cards and Intel's Arc products have demonstrated. And if early performance results are any indication, the S180 may not have overcome those challenges.
+
+In a result shared on X by HXL, the S180 put up a score of 3462, or 34.62 FPS, in the 3DMark Speed Way test. For reference, Speed Way is a 2560x1440 ray-traced benchmark that came out in 2022.
+
+That result pales in comparison to the RTX 5080, which puts up a score of 9071, or 90.72 FPS, in the same benchmark according to a new run we produced just this morning. We had to pull the entry-level RTX 5060 off the shelf to produce a comparable result. The 5060 delivers a score of 3525, or 35.25 FPS. And AMD's flagship RX 9070 XT is a little under twice as fast, at 6364.
+
+![Moore Threads MTT S180 performance results](https://cdn.mos.cms.futurecdn.net/Zagr5bXpUJKsCMkufkGk7e-1200-80.png)
+
+Of course, we should take this early result with a truckload of salt, as low performance in this one benchmark could stem from any number of causes. For one, Speed Way is a ray-traced test, and the S180's RT performance may lag its raster capabilities. That’s not an unprecedented state of affairs in today’s GPU market.
+
+Making an effective RT core that works well in tandem with the rest of the GPU is hard work. Even AMD's latest RDNA 4 cards trail their comparable Nvidia Blackwell competition in our GPU Hierarchy despite putting up impressive raster results. And AMD has been making DirectX 12 Ultimate-ready graphics cards for just over six years at this point, on top of its decades of prior experience making GPUs. Moore Threads has only been around for six years in total, and its first products launched just four years ago.
+
+For two, we don't know how mature the S180's drivers are at this point. Shipping GPU silicon itself is just the start of a gaming card’s life cycle. Ensuring broad compatibility and the best performance with the untold thousands of games out there across all the possible graphics APIs one might encounter is an enormous task, one that Intel had to shoulder when it launched its Arc A-series products.
+
+The S180 seems to be a major revamp of Moore Threads’ GPU and instruction set architectures, so whatever software work went into optimizing its older gaming products might not be transferable to this new generation. And its apparent dual-die design and consequent reliance on an on-package interconnect might present performance challenges that monolithic chips aren’t subject to.
+
+Get Tom's Hardware's best news and in-depth reviews, straight to your inbox.
+
+All that said, 3DMark is a prime target for vendor optimization work because of its stature in the industry, and in my own experience with the development process of early graphics silicon, driver optimizations are unlikely to produce massive performance increases for a given workload unless they fix something that was extremely broken to begin with. I wouldn’t expect miracles from further driver refinement.
+
+In any event, we’ll need to see a broader range of real-world gaming results across raster and RT titles before making a final verdict on the S180’s standing in the modern GPU market. But this early result suggests Moore Threads has a long way to go on the RT side to catch up with the latest and greatest from Nvidia and AMD.
+
+
+
+*Download the Tom's Hardware app for up-to-the-minute updates on* * iOS* * and* * Android**. Also add us as a* * Favorite on Google* * to see more of our content in Discover and to get our latest news, analysis, & reviews in your feeds.*
+
+![Jeffrey Kampman](https://cdn.mos.cms.futurecdn.net/8JCjGs5yVZds2YdKmzjUDE-140-80.jpg)
+
+As the Senior Analyst, Graphics at Tom's Hardware, Jeff Kampman covers everything that has to do with graphics cards, gaming performance, and more. From integrated graphics processors to discrete graphics cards to the hyperscale installations powering our AI future, if it's got a GPU in it, Jeff is on it.
+
+* If it has 96 GB by default with no other configurations, then the gaming performance doesn't matter that much, as it's an AI card and will be very expensive.  
+  It could be better in raster performance, as the article notes.  
+  If it's compared extensively to the RTX 5060, it should come out ahead in many areas. Ray-tracing is supposed to be Nvidia's strong suit, after all, and the 5060 only has 8 GB VRAM and 448 GB/s of bandwidth. So 96 GB VRAM and 920 GB/s of bandwidth is going to remove any VRAM-related gaming constraints. Reply
