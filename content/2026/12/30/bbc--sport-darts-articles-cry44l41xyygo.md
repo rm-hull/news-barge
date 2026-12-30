@@ -1,0 +1,137 @@
+---
+title: 'Beau Greaves: Darts trailblazer inspiring more than women and girls'
+source_url: https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo?at_medium=RSS&at_campaign=rss
+source_site: BBC News
+source_slug: bbc
+description: Twenty-two-year-old Beau Greaves is inspiring young girls and boys after
+  making history with her run to the fourth round of the PDC World Championship.
+image: https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/30e3/live/72500140-044f-11f2-b858-7d969661e661.jpg
+published: '2026-12-30T00:00:00Z'
+scraped_at: '2026-12-30T14:09:58Z'
+categories:
+- UK
+- News & Politics
+- History
+- Arts & Culture
+people:
+- Andrea Billard
+- Archie Self
+- Beau Greaves
+- Beau Greaves Greaves
+- Fallon Sherrock
+- Gabriel Clemens
+- Gerwyn Price
+- Jack Drayton
+- James Wade
+- Laura Turner
+- Luke Littler
+- Matt Porter
+- Michael Smith
+- Michael van Gerwen
+- Rob Cross
+- Steve Brown
+locations:
+- Alexandra Palace
+- Doncaster
+- UK
+organisations:
+- Ally Pally
+- BBC Sport
+- Billard's
+- Google
+- Greaves
+- JDC
+- Junior Darts Corporation
+- PDC
+- South Yorkshire Darts Academy
+---
+
+![Beau Greaves, wearing a black shirt with a blue diamond pattern and glasses, with hair in a ponytail, raises a clenched left fist](https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/30e3/live/72500140-044f-11f2-b858-7d969661e661.jpg)
+
+Greaves won the final six events of the 2026 Women's Series plus three of the past four Women's Matchplay titles
+
+**Beau Greaves. Trailblazer.**
+
+The 22-year-old might not have got her hands on the PDC World Championship trophy – her historic run at the Alexandra Palace ended in the fourth round – but hers is the name on everyone's lips as the sport's rising star.
+
+Greaves made history as the first woman to reach the last 16 at the World Championship, going one step further than Queen of the Palace Fallon Sherrock, who became the first woman to win at the event when she reached round three in 2020.
+
+She brushed aside eighth seed James Wade, completed a remarkable comeback to down Gabriel Clemens, and overpowered Jack Drayton before former world champion and 24th seed Rob Cross denied her a mouth-watering last-eight encounter with defending champion Luke Littler.
+
+Even in defeat, Greaves had the Ally Pally crowd in the palm of her hand, bouncing back from losing the opening 10 legs to set up a nerve-jangling finale, with Cross eventually completing a deserved 4-2 victory.
+
+## 'Creating her own legacy' – what next for Greaves?
+
+Greaves is no stranger to success, winning her first women's world title aged 18 in 2022 and going on to dominate the women's tour. Since then, she has won 63 of the 100 Women's Series events she has played in, including a run of 17 consecutive titles across 2025 and 2026.
+
+But after climbing to 54th in the provisional world rankings, she will no longer be able to compete in the Women's Series as top-64 players are prohibited from competing on the secondary tour.
+
+"It is standard for our secondary tours," explained PDC chief executive Matt Porter. "Beau is a professional player, she is more than capable of playing at pro-tour level and actually, we want to help the secondary tours develop from the bottom up.
+
+"Beau has been so dominant at Women's Series level, it is not really going to progress her career by continuing to play there."
+
+![Beau Greaves, standing side on in a black shirt with blue diamond pattern, wearing glasses and with a ponytail, throws a dart with her right arm extended](https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2131/live/095a14e0-0450-11f2-b858-7d969661e661.jpg)
+
+Greaves has 'one of the most beautiful and natural throws' former player Laura Turner has 'ever seen'
+
+Instead, she will concentrate solely on the PDC Tour, where she has made accumulating achievements appear routine since earning her first tour card in 2025.
+
+In February, she became the first woman to hit a nine-darter on the main tour while in April, she became the first to claim a PDC ranking title when she beat former world champion Michael Smith to win the Players Championship 11 event.
+
+In a BBC video in 2016, just two years after she had started playing darts, Greaves was tipped to become the first women's player to earn £1m.
+
+Pocketing £60,000 after reaching the fourth round, her career earnings stand at just over £425,000, including more than £165,000 since earning her tour card.
+
+"She is doing things that women's players haven't done before – got further at the World Championship, done things on the pro tour and European tour," Porter said. "She is writing her own story and creating her own legacy with every single tournament she plays in."
+
+"I still don't think we've seen her ceiling," adds former player Laura Turner. "I don't think we've seen the very best of her up on the stage but as she is becoming more confident and more used to the surroundings and media, I think we might start to see some of the very best.
+
+"I really do think the sky is the limit for Beau."
+
+## 'Not a gimmick' – Greaves an inspiration for all darts players
+
+In 2024, a darts boom followed then 16-year-old Luke Littler's shock run to the World Championship final – a tournament he would win in each of the next two years.
+
+The number of junior darts academies doubled and Luke Littler-branded magnetic dartboards dominated Christmas lists while Google reported he was the most searched-for athlete online in the UK that year.
+
+The World Championship is always a bumper period for interest in the sport. But South Yorkshire Darts Academy director Andrea Billard is anticipating a similar 'Beau Greaves effect' to take darts by storm.
+
+Four new girls have already signed up for taster sessions next week at the academy, which launched in November 2024 and caters for players aged eight to 18, and Billard is fielding regular telephone enquiries.
+
+"We've currently got five girls out of about 80 kids," Billard told BBC Sport. "Until about six months ago, we couldn't get any girl players and suddenly we've had an influx of girls and they do reference Beau Greaves.
+
+"The first girl that joined us had been wanting to join for a few months but going into a room full of teenage boys can be a little bit intimidating. Now it seems to be turning. It's almost like a Luke Littler moment.
+
+"Littler made darts not seem like a pub sport or an adult sport. We had a massive influx of kids when he came on the scene. Beau is breaking down even more barriers – girls can do it, it's not a boys' sport or a men's sport."
+
+When Michael van Gerwen met Beau Greaves
+
+Greaves' impact goes beyond just inspiring young girls. Her performances have earned the "respect" of male fans while her connection to the local area – she was raised in nearby Doncaster – has made the professional dream "attainable" for all at the academy, something that is evidenced by her arrows flying off the shelves at Billard's shop.
+
+"It's bridging quite a big gap. Before, it you'd said this is a female player's darts, they'd have said 'I'm not having those, I want Luke Littler or Gerwyn Price'. Even grown men have come in to buy Beau Greaves darts because they respect her as a player. The boys in the academy take her seriously," Billard said.
+
+"They see beyond gender, it's about the player. She's proved she can do it, she's proved she's got that natural talent and she's not a gimmick. It's not a case of wheeling out a female player and saying 'we've got a female player in the World Championship'. She's worthy of a place and her record speaks for itself.
+
+"She's an absolute gem for sport."
+
+While Greaves is the only female currently ranked inside the top 100, Billard is confident a woman will win the PDC World Championship, which launched in 1994, within the next five years.
+
+"If you had asked me 18 months ago, I'd have said 10 years. But looking at the progress she's made and the impact she's had on darts – all positive – I would say the next two to five years, easy. She'll be the one who does it. If not next year, the year after she'll be really pushing.
+
+"I think only because Rob Cross was playing one of the best games of his career, other than that I think she could have gone much further in the competition – even to the final."
+
+## 'Many more rungs to climb'
+
+In Littler, Greaves and 17-year-old Archie Self – who reached the third round on his debut – darts has a new generation of heroes inspiring the players of the future.
+
+According to the Junior Darts Corporation, which was founded by former professional player Steve Brown in 2010, there are now as many as 260 academies worldwide.
+
+From here, there is a clear pathway from competing on the JDC foundation and advanced tours to PDC's challenge and development tours and a shot at a main-tour card.
+
+"We've seen so many inquiries from around the world, it's been such a boom. It took us 14 years to get 1,600 members and within 12 months we have over 3,000, and waiting lists," said Brown in 2024.
+
+But while the sport's popularity among younger people has skyrocketed in recent years, this shift in momentum has been "10-15 years" in the making.
+
+"We wanted darts to become more mainstream, we wanted it to appeal to younger people, we wanted it to be more gender neutral," said Porter.
+
+"This is the result of that investment and development that has been put in place. And actually, when I say result, we think it is one of the first steps on the ladder – we think there are many more rungs for it to climb."

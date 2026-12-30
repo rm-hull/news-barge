@@ -1,0 +1,136 @@
+---
+title: Luxury group Kering’s shares fall after CEO says top customers are milked like
+  cows – business live
+source_url: https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates
+source_site: The Guardian
+source_slug: guardian
+description: Kering’s shares hit 10-year low after CEO says highest-spending customers
+  are ‘crazies’
+image: https://i.guim.co.uk/img/media/b6413c58a7eebac07ada6d5c0e094766d9840dfd/519_435_6025_4823/master/6025.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=7ffd01453a3ace8148514a579a392b1c
+published: '2026-12-30T00:00:00Z'
+scraped_at: '2026-12-30T14:09:03Z'
+categories:
+- UK
+- News & Politics
+- Business & Entrepreneurship
+- Personal Finance & Investing
+- Technology & Software
+people:
+- Brioni.**De Meo
+- De Meo
+- Jenny Davidson
+- Kathleen Brooks
+- Luca De Meo
+- Luca Solca
+- Luca de Meo
+- Mead Johnson
+- Pinault
+- Saint Laurent
+- Stefano Gabbana
+- de Meo
+locations:
+- Africa
+- Asia Pacific
+- City
+- Europe
+- Iran
+- London
+- Middle East
+- UK
+- US
+- United States
+organisations:
+- AI
+- Al Taweelah
+- Associated Press
+- Balenciaga
+- Bernstein
+- Bottega Veneta
+- Dolce
+- EMEA
+- Financial Times
+- Google
+- Gucci / Kering
+- London Metal Exchange
+- McQueen
+- Mead Johnson
+- Microsoft
+- NEC
+- RS Group
+- Reckitt Benckiser
+- Renault
+- Reuters
+- Scottish Widows
+- XTB
+- attack.RS Group
+---
+
+## Kering shares fall after CEO says top luxury customers are milked like cows
+
+**Shares in luxury goods group Kering have fallen 4% today to a 10-year low after its chief executive compared its top luxury customers to cows that are milked to exhaustion.** Leaked footage showed**Kering’s** CEO ⁠**Luca de Meo** telling a town hall meeting with Gucci staff that highest-spending customers were “crazies” and people whom “you milk like cows.“
+
+As well as Gucci, **Kering’s** brands include Saint Laurent, Bottega Veneta, Balenciaga, McQueen and Brioni.**De Meo** was startlingly blunt of the group’s highest-spending customers, saying:
+
+> “I ‌mean, there must be some kind of ‌pathology to do such a thing, but we like them very much... they become almost friends, those same 20 or 30 that you know and you milk ‌like cows until exhaustion.”
+
+**De Meo’s** unvarnished remarks may hamper his efforts to revive Gucci’s fortunes – he’s a former boss of Renault.
+
+One high-spending **Gucci** client has told the Financial Times that the comments were “deeply offensive and show how much the label really cares about us”.**Elsewhere in the financial markets, the price of aluminium has hit an 18-month low.**
+
+Benchmark three-month aluminium on the London Metal Exchange dropped as low as $2,511 a metric ton today, its lowest since June 2025.
+
+Aluminium prices fell after the largest smelter in the Middle East, the Al Taweelah smelter, resumed full output following an attack during the Iran war.
+
+The **Pinault** family, ⁠which controls ⁠luxury ​group Kering, retains ⁠confidence in chief ⁠executive ​**Luca ‌De ‌Meo** after ‌leaked comments in which he referred to top ‌customers as “crazies” who ​could be “milked” like ⁠cows, a ​family spokesperson ​has said (*via Reuters*)**The penultimate trading day of the year is, unsurprisingly, fairly quiet during the European session, even if there are rumblings under the surface, reports Kathleen Brooks, research director at XTB:**
+
+> The AI trade continues to cause investors a rethink, the oil price is lower, and European stock indices are close to record highs.
+
+> US index futures are drifting lower this morning, and the Nasdaq is expected to fall 0.5% later today, as big hitters like Google and Microsoft are under pressure.
+
+**Luca Solca**, a global luxury analyst at investment research firm** Bernstein**, has called** de Meo’s**comments “self-damaging” and expressed surprise at the language used,** Associated Press** reports.
+
+“I can only think the backlash on Gucci / Kering would be quite negative. Never a good idea to badmouth one’s own clients, as Stefano Gabbana vividly demonstrated,” **Solca** said, referring to a boycott against Dolce + Gabbana after remarks disparaging Chinese clients in 2018.
+
+## Kering shares fall after CEO says top luxury customers are milked like cows
+
+**Shares in luxury goods group Kering have fallen 4% today to a 10-year low after its chief executive compared its top luxury customers to cows that are milked to exhaustion.** Leaked footage showed**Kering’s** CEO ⁠**Luca de Meo** telling a town hall meeting with Gucci staff that highest-spending customers were “crazies” and people whom “you milk like cows.“
+
+As well as Gucci, **Kering’s** brands include Saint Laurent, Bottega Veneta, Balenciaga, McQueen and Brioni.**De Meo** was startlingly blunt of the group’s highest-spending customers, saying:
+
+> “I ‌mean, there must be some kind of ‌pathology to do such a thing, but we like them very much... they become almost friends, those same 20 or 30 that you know and you milk ‌like cows until exhaustion.”
+
+**De Meo’s** unvarnished remarks may hamper his efforts to revive Gucci’s fortunes – he’s a former boss of Renault.
+
+One high-spending **Gucci** client has told the Financial Times that the comments were “deeply offensive and show how much the label really cares about us”.**UK financial advisers aren’t confident that stock markets will continue to rise next year.**
+
+A new poll from Scottish Widows has found that just 31% of UK-based financial advisers expect equity markets to rise over the next 12 months, down from 39% last year.
+
+A quarter of advisers expect markets to fall over the coming year, and 37% expect markets to remain broadly flat.
+
+**Jenny Davidson,** intermediary wealth director at**Scottish Widows,** says:
+
+> **“** Despite the resilience of equity markets through much of 2026, geopolitical instability, renewed inflationary pressures and growing scrutiny of technology valuations have given investors plenty to contend with.
+
+> “One of the biggest questions heading into 2027 will be whether the scale of investment in AI can deliver the earnings needed to justify current valuations, particularly given how reliant global equity markets have become on a handful of US technology companies.
+
+Financial advisers are more confident about longer-term prospects, though; 76% expect markets to rise over the next five years.
+
+**UK-listed distribution company RS Group are facing a sales hit of up to £100m from a cyber attack.RS Group**, who supplies almost 900,000 different industrial products to customers, told the City this morning that a cyber security incident had affected its operations in the EMEA (Europe, the Middle East and Africa) and Asia Pacific regions.
+
+It says it has taken immediate action to contain and manage the attack, including directing customers to “alternative ordering channels”.
+
+RS warns that adjusted profit before tax this financial year is now expected to come in towards the lower end of the current range of analysts’ forecasts, as the “one-off revenue impact is unlikely to be greater than £100m”.
+
+Shares in RS Group have fallen 8% this morning, the biggest faller on the FTSE 250 index of medium-sized companies.
+
+## Reckitt to pay up to $425m to settle major US baby formula claims
+
+**Consumer goods maker Reckitt Benckiser are the top riser on London’s FTSE 100 this morning, up 1.5%, after settling legal claims over its baby formula.Reckitt** told the City this moring that it has reached an agreement to resolve more than 15,000 claims against its subsidiary**Mead Johnson** in the necrotizing enterocolitis (NEC) litigation in the United States.
+
+Under the agreement, **Mead Johnson**will pay up to $425m (£335m) to settle claims that its formula had caused NEC, a serious, life-threatening gut condition, in babies.** Mead Johnson**expressly denies any liability or wrongdoing, though.** Reckitt** says:
+
+> While Reckitt strongly rejects any assertion that Mead Johnson’s products cause NEC, the Agreement is in the long-term best interest of the company and its shareholders.
+
+> It also represents a constructive step towards ultimately resolving the financial uncertainty and distraction of protracted litigation. In the NEC cases that remain, however, Mead Johnson will continue to defend itself vigorously.
+
+This deal means there are still roughly 600 remaining cases pending in federal and state courts involving approximately 2,600 separate claims.
