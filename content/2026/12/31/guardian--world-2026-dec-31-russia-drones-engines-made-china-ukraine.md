@@ -1,0 +1,118 @@
+---
+title: Chinese engines are powering new wave of Russian drones, experts say
+source_url: https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine
+source_site: The Guardian
+source_slug: guardian
+description: Many of latest jet-powered drones wreaking havoc in Ukraine appear to
+  include Chinese dual-use technologies
+image: https://i.guim.co.uk/img/media/3a3ca0a6e8e047c963d9ec4f00441a38d8a4029b/330_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=026da18011d77d207ffb9d8be1953628
+published: '2026-12-31T00:00:00Z'
+scraped_at: '2026-12-31T06:06:52Z'
+categories:
+- UK
+- News & Politics
+- Technology & Software
+- Business & Entrepreneurship
+people:
+- Catarina Buchatskiy
+- Guy Gratton
+- Maj Gen
+- Mark Mueller
+- Oleksandr Iosipovich Melnyk
+- Putin
+- Robert Tollast
+- Shelly Shih
+- Swiwin
+- Telefly
+- Vadym Skibitsky
+- Volodymyr Zelenskyy
+- Xi
+- Yu-chen Li
+locations:
+- Alabuga
+- Australia
+- Baoding
+- Beijing
+- China
+- Kyiv
+- Moscow
+- Russia
+- UK
+- Ukraine
+organisations:
+- ASPI
+- Australian Strategic Policy Institute
+- Baoding
+- Buchatskiy
+- Cranfield University
+- Department of Defence
+- Geran-4
+- Guardian
+- Royal United Services Institute
+- Serpens Center for International Security
+- Swiwin Turbine
+- Telefly
+- UC Berkeley
+---
+
+A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts.
+
+Russia’s latest model of attack drone can reach speeds of up to 370mph (600km/h), making it extremely difficult for Ukraine’s air defences to intercept.
+
+China claims to be neutral in the Russia-Ukraine conflict and places export controls on sensitive drone technology. It says it does not provide lethal weapons to Russia, but many of the engines powering Russia’s deadly new generation of drones appear to come from Chinese companies.
+
+In January, Ukraine’s military intelligence agency published details of a Russian Geran-5 missile that had been recovered with a jet engine allegedly made by the Shenzhen-based company Telefly. Several other Chinese companies advertise engines that appear to be designed for military use.
+
+The devastating impact of these new weapons was evident on the afternoon of 2 December when Russia launched 29 jet-powered attack drones towards Kyiv, according to Ukraine’s air force. At least nine people died in that day’s attacks, including a musician from the orchestra of Ukraine’s national opera – Oleksandr Iosipovich Melnyk, 80, a double bass player – killed when a drone landed near its building less than 100 metres from the German embassy.
+
+Ukraine has been pummelled by Russian strikes again this week ahead of a planned ceasefire. Ukraine’s president, Volodymyr Zelenskyy, said Moscow had launched more than 50 missiles and about 350 drones to damage Ukraine’s key infrastructure hours before a new year truce.
+
+Catarina Buchatskiy, the director of analytics at the Serpens Center for International Security, a Ukrainian thinktank, said: “Jet-powered Shaheds [drones] have probably had the biggest impact on the war this year in terms of technologies.” The ultra-fast drones had caused “unparalleled destruction” in Ukraine’s major cities, she said, “Russia basically can just do whatever it wants because we don’t have an effective way to counter this.”
+
+![A downed Russian Geran-5 drone on display at an exhibition](https://i.guim.co.uk/img/media/43b68730176f202ae467f6a6ec93347ee0d35983/341_0_3413_2731/master/3413.jpg?width=445&dpr=1&s=none&crop=none)
+
+Buchatskiy and other experts point to China as the source of this technology. No western country has “cheap, affordable, mass-produced, readily available jet engines that you can just purchase and scale”, Buchatskiy said.
+
+Several Chinese companies produce turbojet engines for drones. A few make equipment that has repeatedly been found in the debris of deadly drone strikes in Ukraine.
+
+In May 2025, Ukrainian authorities identified a Chinese-made engine in a Russian S8000 Banderol cruise missile. The engine was allegedly made by Swiwin Turbine, a company based in Baoding, a city about 95 miles from Beijing.
+
+Less than two weeks before the Ukrainian revelation, Swiwin had published a statement saying its products were “exclusively for use in recreational and civil applications”. (One YouTube video shows its engines being used to make a jet-powered backpack, enabling the wearer to briefly propel themselves through the air.) But a review of Chinese official documents suggests that Swiwin’s engines do have military uses.
+
+In June 2025, a Baoding government report described Swiwin as holding a “leading position as a domestic supplier of engines for military target drones”. The following month, the company registered a project to develop loitering munitions and target drones.
+
+In October 2025, Swiwin was officially designated as a “little giant”, a Chinese government classification that entitles a business to tax breaks and other benefits if it supports national priorities. Swiwin’s “little giant” status was reported by the Australian Strategic Policy Institute (ASPI), a thinktank partly funded by Australia’s Department of Defence.
+
+The presence of a Swiwin engine in a Russian missile does not prove that the company sold its technology directly to the Russian military. But it does suggest that turbojet engines that can be used in deadly drones are being exported from China, despite government restrictions.
+
+![Flames engulf burnt-out cars and black smoke billows into the sky next to the opera building](https://i.guim.co.uk/img/media/7f9c2d0d4fe677a15252e5e399c1c0518c9d8f0c/341_0_4095_3276/master/4095.jpg?width=445&dpr=1&s=none&crop=none)
+
+China restricts the export of sensitive drone technologies, including turbojet engines with a thrust of more than 400 newtons, that have not been issued with a licence. The export restrictions were tightened in November this year. According to China’s ministry of commerce, all the items covered by the rules “have clear dual-use characteristics”.
+
+The Swiwin and Telefly engines found in Russian attack drones exceed the 400-newton licensing threshold, and experts expressed doubt about whether they could plausibly have civilian uses.
+
+“It’s a stretch,” said Mark Mueller, an associate professor of mechanical engineering at UC Berkeley, who reviewed several of the engine specifications for the Guardian.
+
+after newsletter promotion
+
+One engine that was found in a Russian Geran-4 drone this year was advertised for sale in China as being for use in a snow-removal machine. “A good way to burn a lot of money on fuel to remove very little snow,” Mueller said. “I cannot imagine anyone does that seriously.” The same listing said the Telefly engine was “expertly crafted for use in high subsonic drones and unmanned target drones”.
+
+On its English-language website, Telefly describes itself as a telecommunications company specialising in graphics cards. But until recently its German-language website advertised a turbojet engine found in Russian weapons and said it was designed for “unmanned aerial vehicles, cruise missiles and high-speed reconnaissance systems”. The webpage has since been removed.
+
+Guy Gratton, a professor at Cranfield University in the UK, said that in his opinion “unmanned aircraft would be the primary use case” for the engines discovered in the Russian weapons.
+
+Swiwin and Telefly did not respond to requests for comment.
+
+Russia may buy the engines from third countries, a common method for avoiding export controls. In August, Maj Gen Vadym Skibitsky, the deputy chief of Ukraine’s military intelligence service, said Russia was “completely dependent on China for the supply of such engines”.
+
+![Putin and Xi stand next to each other, near the Russian and Chinese flags](https://i.guim.co.uk/img/media/98f06329fc87e0309edc46cbb090adf0280e7e61/141_96_1147_918/master/1147.jpg?width=445&dpr=1&s=none&crop=none)
+
+Shelly Shih, a researcher at ASPI, who studies China’s “little giants”, said: “We have not found any signals suggesting an intention by the Chinese authorities to curb Russia’s abilities to continue its war against Ukraine, including through the use of drones.”
+
+Moscow is increasingly trying to localise production of Chinese-designed engines. In October, Ukraine’s intelligence services published a report about the new generation of Russian Geran-4 jet-powered drones. It said the Chinese Telefly turbojet engine normally found in that model of weapon had been replaced by a Russian-made equivalent produced in Alabuga, a Russian special economic zone that is an industrial hub for arms manufacturing.
+
+Robert Tollast, a research fellow at the UK-based Royal United Services Institute thinktank, said: “Russia is working hard to localise production of jet engines, even if they will likely remain permanently dependent on China for key inputs.”
+
+China’s ministry of commerce did not respond to a request for comment. A spokesperson for China’s ministry of foreign affairs said: “China has always strictly controlled exports of dual-use items based on its own laws and regulations and international obligations. We oppose using war-related matters to smear China.”
+
+*Additional research by Yu-chen Li*
