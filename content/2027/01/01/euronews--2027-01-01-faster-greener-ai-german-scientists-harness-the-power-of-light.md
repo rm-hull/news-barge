@@ -1,0 +1,122 @@
+---
+title: Faster, greener AI? German scientists harness the power of light
+source_url: https://www.euronews.com/2027/01/01/faster-greener-ai-german-scientists-harness-the-power-of-light
+source_site: Euronews
+source_slug: euronews
+description: Researchers in Germany are exploring how light could be used to perform
+  artificial intelligence calculations, potentially making the technology faster,
+  cheaper and more energy-efficient.
+image: https://images.euronews.com/articles/stories/10/05/50/91/1200x675_cmsv2_3b270ef6-6076-516d-bb53-6165afd74855-10055091.jpg
+published: '2027-01-01T00:00:00Z'
+scraped_at: '2027-01-01T17:21:13Z'
+categories:
+- Europe
+- News & Politics
+- Science
+- Technology & Software
+people:
+- Clara Wanjura
+- Florian Marquardt
+- Wolfram Pernice
+locations:
+- Bavaria
+- Erlangen
+- Europe
+- Germany
+- Heidelberg
+organisations:
+- AI
+- Heidelberg University
+- IEA
+- International Energy Agency
+- Kirchhoff Institute for Physics
+- LI Labs
+- Luminous Intelligence Labs
+- MIT
+- Massachusetts Institute of Technology
+- Max Planck Institute
+- Max Planck Institute for the Science of Light
+- Wolfram Pernice
+---
+
+## Researchers in Germany are exploring how light could be used to perform artificial intelligence calculations, potentially making the technology faster, cheaper and more energy-efficient.
+
+As artificial intelligence (AI) becomes increasingly sophisticated, its growing appetite for electricity is emerging as one of the industry's biggest challenges.
+
+Scientists in Germany are exploring an alternative that could fundamentally change how AI systems operate: using light instead of electrical signals to perform complex calculations.
+
+On December 23, the Max Planck Institute for the Science of Light in Erlangen, Bavaria, announced the establishment of Luminous Intelligence Labs (LI Labs), a research centre dedicated to developing light-based AI technologies.
+
+The initiative brings together three scientists specialising in the field: Wolfram Pernice, a professor at Heidelberg University, Florian Marquardt, a director at the Max Planck Institute, and Clara Wanjura, a research group leader at the same institute.
+
+Their research aims to develop an alternative to conventional electronic computing hardware, which is coming under increasing pressure as AI models grow in size and complexity.
+
+## Why does AI need so much energy?
+
+Training a single cutting-edge AI model can require as much electricity as around 100,000 German households consume in an entire year, according to estimates cited by the Max Planck Institute.
+
+Running these models also requires considerable computing power, while additional electricity is needed to keep data centre equipment cool.
+
+According to the International Energy Agency (IEA), electricity consumption by AI-focused data centres rose by 50 per cent in 2025 alone.
+
+The agency expects global electricity consumption by all data centres to nearly double between 2025 and 2030.
+
+## How does light-based computing work?
+
+Light is already widely used to transmit information. Fibre-optic cables, for example, carry internet traffic across continents and oceans.
+
+However, processing this information remains largely the domain of conventional electronics.
+
+Researchers now want to use light not only to transmit data but also to perform the calculations themselves – an approach known as photonic computing.
+
+Much like conventional microchips, photonic chips can be made from silicon. However, they contain microscopic channels through which light is guided and manipulated.
+
+The brightness of a light signal can represent a number. For example, if it represents the number 10, reducing its brightness by half produces the equivalent of multiplying 10 by 0.5. In this way, light itself can be used to perform mathematical calculations.
+
+Different wavelengths, or colours, of light can also carry separate streams of information simultaneously, allowing multiple calculations to be performed in parallel.
+
+This could significantly accelerate some of the mathematical operations on which modern AI systems rely while reducing their energy requirements.
+
+## How close is the technology to becoming a reality?
+
+Researchers have already demonstrated that light-based processors can perform certain AI tasks.
+
+In 2024, scientists at the Massachusetts Institute of Technology (MIT) presented a photonic chip capable of performing key calculations in less than half a billionth of a second. In an experiment involving the recognition of vowel sounds, the system achieved an accuracy rate of 92.5 per cent, matching the performance of a comparable conventional computing model.
+
+Meanwhile, at Heidelberg University's Kirchhoff Institute for Physics, a research team led by Wolfram Pernice is developing experimental photonic chips to identify which materials are best suited to processing information using light.
+
+One area of research involves so-called phase-change materials, whose internal structure can be altered using short pulses of light or electricity.
+
+These materials can retain their modified state without a continuous power supply, potentially allowing information needed for AI calculations to be stored more efficiently.
+
+Another challenge is connecting optical fibres to the chips. Even a misalignment of a few micrometres – a fraction of the width of a human hair – can affect how efficiently light enters the processor.
+
+To address this problem, the Heidelberg researchers have developed a plug-in connection using high-resolution 3D printing, which allows optical fibres to be precisely aligned and easily disconnected and reconnected.
+
+Initial experiments have already demonstrated successful image recognition using optical processors. The next challenge is to scale up the technology to support large language models, such as those behind popular AI chatbots.
+
+Potential applications also extend beyond data centres. The Heidelberg researchers are already working with partners on applications for self-driving electric vehicles.
+
+Processing camera images and sensor data more quickly could improve vehicle response times, while reducing the energy needed for these calculations could help extend driving range.
+
+However, light-based computing would not eliminate the need for electricity. Generating light, converting signals and operating supporting electronic components would still require power.
+
+Rather than replacing conventional electronics entirely, the Heidelberg researchers are therefore exploring hybrid chips that combine the strengths of both electronic and optical computing.
+
+## An opportunity for Europe?
+
+The development comes as Europe seeks to strengthen its position in the global semiconductor industry and reduce its technological dependence on other regions.
+
+Separately, Europe is investing in the development of photonic chips through PIXEurope, a €400 million initiative involving 20 institutions from 11 European countries.
+
+Launched under the European Chips Act framework, the initiative aims to bridge the gap between scientific research and large-scale industrial production.
+
+Whether light-based processors can compete with conventional AI chips at the scale required by today's largest AI models remains to be seen.
+
+If successful, however, the technology could help address one of the most pressing challenges facing the AI industry: how to deliver increasingly powerful artificial intelligence without a corresponding surge in energy consumption.
+
+## Read more
+
+![](https://images.euronews.com/articles/stories/10/05/50/40/480x270_cmsv2_f44d3253-1cc4-55f9-88b6-4d108ee27b7a-10055040.jpg)
+![](https://images.euronews.com/articles/stories/10/05/48/69/480x270_cmsv2_13f87247-754e-50f9-87dd-072319578b9b-10054869.jpg)
+![](https://images.euronews.com/articles/stories/10/05/47/92/480x270_cmsv2_8c41124c-79e9-5204-9360-94aa8b31c118-10054792.jpg)
