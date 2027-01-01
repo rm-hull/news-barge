@@ -1,0 +1,54 @@
+---
+title: Virginia governor declares state of emergency to tackle cyber threats
+source_url: https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats
+source_site: The Guardian
+source_slug: guardian
+description: Abigail Spanberger makes Virginia fifth state to move to combat AI-powered
+  attacks on agencies in past month
+image: https://i.guim.co.uk/img/media/48c56a811bf6d62062d36dff2069cf0cbc155856/250_0_2500_2000/master/2500.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=297ccc9bae57aec864e56571f4253ca4
+published: '2027-01-01T00:00:00Z'
+scraped_at: '2027-01-01T23:30:17Z'
+categories:
+- UK
+- News & Politics
+- Business & Entrepreneurship
+people:
+- Abigail Spanberger
+- Donald Trump
+- Laura Kelly
+- Mike Kehoe
+- Wes Moore
+locations:
+- Kansas
+- Maryland
+- Missouri
+- US
+- Virginia
+- Wyoming
+organisations:
+- AI
+- Microsoft
+---
+
+Virginia’s governor, Abigail Spanberger, has declared a state of emergency in response to “escalating cyber threats”, making it the fifth state in the US to combat AI-powered attacks on government agencies in the past month.
+
+The Democrat issued the declaration on 31 December, and stated in a press release that the action “ensures Virginia can rapidly deploy resources, coordinate across all levels of government, and strengthen our defenses against bad actors and AI agents working to disrupt essential services”.
+
+Spanberger’s executive order referenced two cyber-attacks that took place between 24 and 25 December, affecting the state’s department of social services and department of wildlife resources. The 45-day state of emergency authorizes the use of up to $12m in emergency funding and the deployment of the Virginia national guard to help support cybersecurity efforts.
+
+Maryland, Missouri, Kansas and Wyoming also declared states of emergency in December, with state leaders across the aisle warning of the growing threat that AI-powered attacks pose to the government and private citizens.
+
+Maryland became the first state to issue a state of emergency to combat cyber threats, with Governor Wes Moore announcing the move on 11 December in response to AI-driven cyber incidents, including one that forced the state’s unemployment insurance portal to go offline temporarily.
+
+In Missouri, Governor Mike Kehoe, a Republican, issued a state of emergency on 15 December, which calls on state officials to assess which resources are needed to strengthen cybersecurity measures across the state.
+
+“As cyber threats grow more sophisticated and more relentless, we cannot afford to be reactive,” Kehoe said in a press release. “Now more than ever, state government must take aggressive action to identify, contain, investigate, defend, and remediate cyber threats across the state before they can impact Missouri citizens and government operations.”  
+The governor’s press release stated that while Missouri has not experienced recent data breaches, there was suspicious activity detected on the state’s unemployment insurance portal. Missouri’s state of emergency lasts through 31 March 2027.
+
+Governor Laura Kelly of Kansas issued a disaster declaration on 21 December due to a cyber-attack that also affected the state’s unemployment insurance program.
+
+As governors across the country take action to protect their states from the threats of AI, the federal government has been reluctant to take major action. Donald Trump brushed off concerns related to the grounding of all US flights and a series of outages affecting Microsoft services in November.
+
+“It’s life. When you’re big and powerful and you have all the money, things like that happen,” Trump told reporters.
+
+However, Trump did issue a memo on 12 December directing federal agencies to take inventory of technology systems and calculate risks, deploy AI-enabled defenses, and identify opportunities to connect infrastructure funding to the adoption of minimum cybersecurity measures.
